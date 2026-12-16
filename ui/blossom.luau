@@ -843,15 +843,24 @@ local function lucideData(name)
 	return nil
 end
 
+-- Built-in names that map to a matching Lucide icon. Used when Lucide is loaded so every icon has the same look.
+local IconAliases = {
+	home = "house", layout = "panels-top-left", gear = "settings", reset = "rotate-ccw", cube = "box",
+	alert = "triangle-alert", coin = "coins", robot = "bot", pulse = "activity", navigate = "navigation",
+}
+
 local function pickIcon(name)
-	if type(name) == "string" and not string.find(name, "rbxasset", 1, true) and not string.find(name, "lucide:", 1, true) and lucideData(name) then
-		return "lucide:" .. name
-	end
+	if type(name) ~= "string" then return name end
+	if string.find(name, "rbxasset", 1, true) or string.sub(name, 1, 7) == "lucide:" then return name end
+	if lucideData(name) then return "lucide:" .. name end
+	local alias = IconAliases[name]
+	if alias and lucideData(alias) then return "lucide:" .. alias end
 	return name
 end
 
 local function makeIcon(parent, name, size, color, hole, props)
 	props = props or {}
+	name = pickIcon(name)
 	local root = new("Frame", { Name = "Icon", Size = Offset(size, size), Position = props.Position, AnchorPoint = props.AnchorPoint, ZIndex = props.ZIndex }, parent)
 	local icon = { Root = root, Parts = {} }
 	local sprite = type(name) == "string" and string.sub(name, 1, 7) == "lucide:" and lucideData(string.sub(name, 8))
@@ -4804,8 +4813,9 @@ end
 local function blossomIcon(name)
 	if type(name) ~= "string" or name == "" then return "cube" end
 	if string.find(name, "rbxasset", 1, true) then return name end
-	if lucideData(name) then return "lucide:" .. name end
-	if Icons[name] then return name end
+	local picked = pickIcon(name)
+	if string.sub(picked, 1, 7) == "lucide:" then return picked end
+	if Icons[picked] then return picked end
 	return LucideIcons[name] or LucideIcons[string.lower(name)] or "cube"
 end
 
