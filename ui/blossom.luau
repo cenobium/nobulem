@@ -140,7 +140,6 @@ local SeasonalTheme = seasonalTheme()
 local DefaultTheme = SeasonalTheme or "Obsidian"
 local NOBULEM_LOGO_ID = "138831083704120"
 local CHRISTMAS_LOGO_URL = "https://raw.githubusercontent.com/cenobium/nobulem/main/assets/nobulem-christmas.png"
-local CHRISTMAS_LOGO_FILE = "nobulem_assets/nobulem-christmas-v1.png"
 
 local Current = table.clone(Themes[DefaultTheme])
 local Casing = "Lower Case"
@@ -2309,11 +2308,7 @@ function Window:ApplyTheme(name, silent)
 	end
 	for inst in Bound do refresh(inst, not hidden[inst] and "Soft" or false) end
 	for _, row in self.ThemeRows do row.Color:Set(Current[row.Key], nil, true) end
-	if name == "Christmas" then
-		self:_loadChristmasLogo()
-	else
-		self.ChristmasLogo = nil
-	end
+	self:_applyThemeLogo(name)
 	self:_refreshLogo()
 	if not silent then self:Notify(('Applied "%s" theme.'):format(name)) end
 end
@@ -2347,6 +2342,13 @@ end
 function Window:SetFont(name)
 	FontFamily = Fonts[name] or name
 	applyTextSettings()
+end
+
+local function currentFontName()
+	for name, value in pairs(Fonts) do
+		if value == FontFamily then return name end
+	end
+	return "Builder Sans"
 end
 
 function Window:SetTextWeight(name)
@@ -4191,7 +4193,7 @@ function Window:BuildSettings(tab)
 	menu:Toggle({ Name = "Snowfall", Default = self.SnowLayer ~= nil and self.SnowLayer.Visible, NoSave = true, Callback = function(value) self:SetSnow(value) end })
 	menu:Toggle({ Name = "Silent Execute", Default = readSilent(), NoSave = true, Callback = writeSilent })
 	menu:Slider({ Name = "Auto Close Next Execute", Min = 0, Max = 60, Default = readAutoClose(self), Suffix = "s", NoSave = true, Callback = function(value) writeAutoClose(self, value) end })
-	menu:Dropdown({ Name = "Font", Options = FontOrder, Default = "Builder Sans", NoSave = true, Callback = function(value) self:SetFont(value) end })
+	menu:Dropdown({ Name = "Font", Options = FontOrder, Default = currentFontName(), NoSave = true, Callback = function(value) self:SetFont(value) end })
 	menu:Dropdown({ Name = "Text Weight", Options = WeightOrder, Default = BodyWeight.Name, NoSave = true, Callback = function(value) self:SetTextWeight(value) end })
 
 	local closeAfter = readAutoClose(self)
@@ -4321,30 +4323,77 @@ local function customAsset(path)
 	return ok and type(asset) == "string" and asset ~= "" and asset or nil
 end
 
-local ChristmasLogoAsset, ChristmasLogoLoading
-local function christmasLogo(onReady)
-	if ChristmasLogoAsset then return ChristmasLogoAsset end
-	if not hasFileApi() then return nil end
-	local ok, cached = pcall(isfile, CHRISTMAS_LOGO_FILE)
-	if ok and cached then
-		ChristmasLogoAsset = customAsset(CHRISTMAS_LOGO_FILE)
-		return ChristmasLogoAsset
+local ThemeLogoAssets, ThemeLogoLoading = {}, {}
+local ImageSignatures = {
+	{ "png", function(body) return string.sub(body, 2, 4) == "PNG" end },
+	{ "jpg", function(body) return string.sub(body, 1, 3) == "\255\216\255" end },
+	{ "gif", function(body) return string.sub(body, 1, 4) == "GIF8" end },
+	{ "webp", function(body) return string.sub(body, 1, 4) == "RIFF" and string.sub(body, 9, 12) == "WEBP" end },
+}
+
+local function isAssetUri(value)
+	return type(value) == "string" and string.find(value, "rbxasset", 1, true) ~= nil
+end
+
+local function logoSlug(text)
+	local slug = string.lower(tostring(text)):gsub("[^%w]+", "-"):gsub("^%-+", ""):gsub("%-+$", "")
+	return slug ~= "" and slug or "theme"
+end
+
+local function logoChecksum(text)
+	local value = 5381
+	for index = 1, #text do
+		value = (value * 33 + string.byte(text, index)) % 4294967296
 	end
-	if ChristmasLogoLoading then
-		table.insert(ChristmasLogoLoading, onReady)
+	return tostring(math.floor(value))
+end
+
+local function cachedLogoAsset(base)
+	if not hasFileApi() then return nil end
+	for _, entry in ipairs(ImageSignatures) do
+		local path = base .. "." .. entry[1]
+		local ok, exists = pcall(isfile, path)
+		if ok and exists then
+			local asset = customAsset(path)
+			if asset then return asset end
+		end
+	end
+	return nil
+end
+
+local function themeLogoAsset(themeName, url, onReady)
+	if isAssetUri(url) then return url end
+	local cached = ThemeLogoAssets[url]
+	if cached then return cached end
+	local base = "nobulem_assets/nobulem-" .. logoSlug(themeName) .. "-" .. logoChecksum(url)
+	local existing = cachedLogoAsset(base)
+	if existing then
+		ThemeLogoAssets[url] = existing
+		return existing
+	end
+	if not hasFileApi() or typeof(isfile) ~= "function" or typeof(writefile) ~= "function" then return nil end
+	if ThemeLogoLoading[url] then
+		if onReady then table.insert(ThemeLogoLoading[url], onReady) end
 		return nil
 	end
-	ChristmasLogoLoading = { onReady }
+	ThemeLogoLoading[url] = onReady and { onReady } or {}
 	task.spawn(function()
-		local fetched, body = pcall(function() return game:HttpGet(CHRISTMAS_LOGO_URL) end)
-		local waiting = ChristmasLogoLoading
-		ChristmasLogoLoading = nil
-		if not fetched or type(body) ~= "string" or string.sub(body, 2, 4) ~= "PNG" then return end
+		local fetched, body = pcall(function() return game:HttpGet(url) end)
+		local waiting = ThemeLogoLoading[url]
+		ThemeLogoLoading[url] = nil
+		if not fetched or type(body) ~= "string" then return end
+		local ext
+		for _, entry in ipairs(ImageSignatures) do
+			if entry[2](body) then ext = entry[1] break end
+		end
+		if not ext then return end
 		ensureFolder("nobulem_assets")
-		if not pcall(writefile, CHRISTMAS_LOGO_FILE, body) then return end
-		ChristmasLogoAsset = customAsset(CHRISTMAS_LOGO_FILE)
-		if not ChristmasLogoAsset then return end
-		for _, callback in waiting do task.spawn(callback, ChristmasLogoAsset) end
+		local path = base .. "." .. ext
+		if not pcall(writefile, path, body) then return end
+		local loaded = customAsset(path)
+		if not loaded then return end
+		ThemeLogoAssets[url] = loaded
+		for _, callback in ipairs(waiting) do task.spawn(callback, loaded) end
 	end)
 	return nil
 end
@@ -4360,18 +4409,49 @@ end
 
 function Window:_refreshLogo()
 	if not self.Logo then return end
-	local image = self.ChristmasLogo or self.Logo
+	local image = self.ThemeLogo or self.Logo
 	for _, inst in self.LogoImages do
 		if inst.Parent then inst.Image = image end
 	end
 end
 
-function Window:_loadChristmasLogo()
-	if self.ChristmasLogo or not self.Logo or not string.find(self.Logo, NOBULEM_LOGO_ID, 1, true) then return end
-	self.ChristmasLogo = christmasLogo(function(asset)
-		self.ChristmasLogo = asset
-		if self.ThemeName == "Christmas" and self.Screen.Parent ~= nil then self:_refreshLogo() end
+function Window:GetThemeLogo(themeName)
+	if type(themeName) ~= "string" then return nil end
+	if self.ThemeLogos[themeName] then return self.ThemeLogos[themeName] end
+	if themeName == "Christmas" and self.Logo and string.find(self.Logo, NOBULEM_LOGO_ID, 1, true) then
+		return CHRISTMAS_LOGO_URL
+	end
+	return nil
+end
+
+function Window:_applyThemeLogo(themeName)
+	self.ThemeLogoToken = (self.ThemeLogoToken or 0) + 1
+	local token = self.ThemeLogoToken
+	self.ThemeLogo = nil
+	local logo = self:GetThemeLogo(themeName)
+	if not logo or not self.Logo then return end
+	local immediate = themeLogoAsset(themeName, logo, function(asset)
+		if self.ThemeLogoToken ~= token or self.ThemeName ~= themeName then return end
+		self.ThemeLogo = asset
+		if self.Screen and self.Screen.Parent ~= nil then self:_refreshLogo() end
 	end)
+	if immediate then self.ThemeLogo = immediate end
+end
+
+function Window:SetThemeLogo(themeName, url)
+	if type(themeName) ~= "string" or themeName == "" then return false end
+	if url == nil or url == "" then
+		self.ThemeLogos[themeName] = nil
+	elseif type(url) == "string" then
+		self.ThemeLogos[themeName] = url
+	else
+		return false
+	end
+	if self.ThemeName == themeName then
+		self:_applyThemeLogo(themeName)
+		self:_refreshLogo()
+	end
+	return true
 end
 
 function Window:_buildSnow(enabled)
@@ -4439,7 +4519,7 @@ function Blossom.new(options)
 		Title = options.Title or "Blossom", Tabs = {}, Sections = {}, Columns = {}, Index = {}, Binds = {}, Colors = {}, Flags = {},
 		ThemeRows = {}, HotkeyEntries = {}, HotkeyOrder = {}, WheelBlockers = setmetatable({}, { __mode = "k" }), NotifyStack = {}, Connections = {}, Jobs = {}, Moved = {}, PendingThemeKeys = {}, FlagOwners = {},
 		ThemeClock = 0, SidebarY = Metrics.FirstCategory, SidebarHasTabs = false, SidebarAfterCategory = false,
-		Visible = true, ThemeName = startTheme, LogoImages = {}, ConfigFolder = options.ConfigFolder or "Blossom", CloudUrl = options.CloudUrl, ManualAutoload = options.ManualAutoload == true, MenuKey = options.MenuKey or Enum.KeyCode.Delete,
+		Visible = true, ThemeName = startTheme, LogoImages = {}, ThemeLogos = {}, ThemeLogo = nil, ThemeLogoToken = 0, ConfigFolder = options.ConfigFolder or "Blossom", CloudUrl = options.CloudUrl, ManualAutoload = options.ManualAutoload == true, MenuKey = options.MenuKey or Enum.KeyCode.Delete,
 		LastPopupTime = 0, DropdownClosedAt = 0,
 		OverlayOn = { Watermark = true, Hotkeys = true }, OverlayChosen = {}, HotkeysPending = options.HotkeysWhenUsed == true,
 		Quiet = readSilent() and (options.TouchButton == true or not touchOnly()),
@@ -4450,6 +4530,20 @@ function Blossom.new(options)
 		win.LogoColor = options.LogoTint and "Accent" or function() return Color3.new(1, 1, 1) end
 	else
 		win.LogoColor = "Accent"
+	end
+	local function addThemeLogos(source)
+		if type(source) ~= "table" then return end
+		for name, url in pairs(source) do
+			if type(name) == "string" and name ~= "" and type(url) == "string" and url ~= "" then
+				win.ThemeLogos[name] = url
+			end
+		end
+	end
+	addThemeLogos(options.ThemeLogos or options.EventLogos)
+	if type(options.EventLogo) == "string" and options.EventLogo ~= "" then
+		win.ThemeLogos[startTheme] = options.EventLogo
+	else
+		addThemeLogos(options.EventLogo)
 	end
 	ensureLoop()
 	LastWindow, Focus = win, win
@@ -4532,8 +4626,8 @@ function Blossom.new(options)
 	if options.Resizable ~= false then win:_buildResize() end
 	win:_placeOverlays()
 	win.WatermarkLayout()
+	win:_applyThemeLogo(startTheme)
 	win:_refreshLogo()
-	if startTheme == "Christmas" then win:_loadChristmasLogo() end
 	table.insert(win.Connections, screen:GetPropertyChangedSignal("AbsoluteSize"):Connect(function() win:_placeOverlays() end))
 
 	win:_makeDraggable(root, holder, function(point) return not win:_overControl(point) end)
@@ -4813,7 +4907,11 @@ function Blossom.Obsidian(defaults)
 	function Library:SetDPIScale() end
 	function Library:SetNotifySide(side) self.NotifySide = side end
 	function Library:SetCornerRadius() end
-	function Library:SetFont() end
+	function Library:SetFont(name)
+		if type(name) ~= "string" or name == "" then return end
+		defaults.Font = name
+		if win then win:SetFont(name) end
+	end
 	function Library:GetCustomIcon() return nil end
 	function Library:OnUnload(callback) table.insert(unloadCallbacks, callback) end
 
@@ -5588,6 +5686,7 @@ function Blossom.Obsidian(defaults)
 		win = Blossom.new({
 			Title = defaults.Title or info.Title or "Blossom", Logo = defaults.Logo or info.Icon,
 			Script = defaults.Script or info.Title or "Blossom", Build = build, Theme = defaults.Theme, Snow = defaults.Snow,
+			Font = defaults.Font or info.Font, ThemeLogos = defaults.ThemeLogos or defaults.EventLogos, EventLogo = defaults.EventLogo,
 			ConfigFolder = defaults.ConfigFolder, CloudUrl = defaults.CloudUrl, ManualAutoload = true, MenuKey = parseKey(defaults.MenuKey),
 			TouchButton = true, HotkeysWhenUsed = true, LateConfigFolder = defaults.ConfigFolder == nil,
 			Size = Vector2.new(width, height), MinSize = Vector2.new(math.min(520, width), math.min(380, height)),
@@ -5605,6 +5704,12 @@ function Blossom.Obsidian(defaults)
 		WindowObject = { Blossom = win }
 		function WindowObject:SetFooter(text)
 			win:SetWatermarkBuild(text)
+		end
+		function WindowObject:SetThemeLogo(themeName, url)
+			return win:SetThemeLogo(themeName, url)
+		end
+		function WindowObject:SetFont(name)
+			win:SetFont(name)
 		end
 		function WindowObject:AddCategory(name)
 			lastCategory = name

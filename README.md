@@ -24,7 +24,7 @@ The original loader fetched two files from outside repositories. Both are copied
 
 | Original URL | Now loaded from | Used for |
 |---|---|---|
-| `https://raw.githubusercontent.com/Emplic/nobulem-v3/main/assets/nobulem-christmas.png` | `https://raw.githubusercontent.com/cenobium/nobulem/main/assets/nobulem-christmas.png` | Christmas logo. It loads when the `Christmas` theme is active and `Logo` contains the Nobulem logo id `138831083704120`. It is cached as `nobulem_assets/nobulem-christmas-v1.png` when the executor has file APIs and `getcustomasset`. |
+| `https://raw.githubusercontent.com/Emplic/nobulem-v3/main/assets/nobulem-christmas.png` | `https://raw.githubusercontent.com/cenobium/nobulem/main/assets/nobulem-christmas.png` | Built-in default logo for the `Christmas` theme. It loads when that theme is active and `Logo` contains the Nobulem logo id `138831083704120`. You can map a logo to any other theme with `ThemeLogos` / `SetThemeLogo` (see below). URL logos are cached as `nobulem_assets/nobulem-<theme>-<hash>.<ext>` when the executor has file APIs and `getcustomasset`. |
 | `https://raw.githubusercontent.com/notpoiu/lucide-roblox-direct/refs/heads/main/source.lua` | `https://raw.githubusercontent.com/cenobium/nobulem/main/assets/lucide.luau` | Lucide icon pack. The library loads it once with `loadstring` and caches it in `getgenv().NobulemLucide`. Built-in vector icons still work if Lucide cannot load. |
 
 Other external values that stay live (not static files):
@@ -56,6 +56,35 @@ local Group = Tab:AddLeftGroupbox("General", "gear")
 Group:AddToggle("MyToggle", { Text = "Enabled", Default = false, Callback = print })
 ```
 
+## Theme / event logos
+
+A logo can be set for any built-in theme, or for a custom event theme you add yourself:
+
+```lua
+-- Custom event theme with its own logo
+Blossom.Themes.Halloween = table.clone(Blossom.Themes.Afterglow)
+Blossom.Themes.Halloween.Accent = Color3.fromRGB(255, 140, 0)
+table.insert(Blossom.ThemeOrder, 4, "Halloween")
+
+local Window = Blossom.new({
+    Title = "Nobulem",
+    Logo = "138831083704120",
+    Theme = "Halloween",
+    ThemeLogos = {
+        Halloween = "https://example.com/nobulem-halloween.png",
+        Christmas = "https://raw.githubusercontent.com/cenobium/nobulem/main/assets/nobulem-christmas.png",
+    },
+})
+
+-- Change or remove a theme logo at runtime
+Window:SetThemeLogo("Halloween", "rbxassetid://123456789")
+Window:SetThemeLogo("Halloween", nil)
+```
+
+- `Logo` must be set. The theme logo replaces that base logo image in the sidebar and watermark while the matching theme is active.
+- URL logos load once, then cache on disk as `nobulem_assets/nobulem-<theme>-<hash>.<ext>`. PNG, JPEG, GIF and WebP are accepted. `rbxasset://` and `rbxassetid://` strings are used directly with no download.
+- The built-in `Christmas` logo still loads by itself when `Logo` contains the Nobulem id `138831083704120`.
+
 ## API: `Blossom.new(options)`
 
 Creates and returns a Blossom window.
@@ -72,8 +101,9 @@ Creates and returns a Blossom window.
 | `Size` | `Vector2` | `586 x 466` | Window size. |
 | `MinSize` | `Vector2` | `520 x 380` | Minimum window size. |
 | `Resizable` | boolean | `true` | Set `false` to hide resize handles. |
-| `Logo` | string | built-in logo icon | Roblox logo id (prefixed with `rbxassetid://`) or `rbxasset` asset string. Nobulem id: `138831083704120`. |
+| `Logo` | string | built-in logo icon | Roblox logo id (prefixed with `rbxassetid://`) or `rbxasset` asset string. Nobulem id: `138831083704120`. Required for theme logos to show. |
 | `LogoTint` | boolean | `false` | Tint the logo with the accent color. |
+| `ThemeLogos` | table | `{}` | Map of theme name to logo. Value is a URL (PNG, JPEG, GIF or WebP, cached on disk) or an `rbxasset` / `rbxassetid://` string. The logo swaps in while that theme is active. Alias: `EventLogos` or `EventLogo` (string sets the current theme, table works like `ThemeLogos`). |
 | `Snow` | boolean | `true` for `Christmas` on desktop | Show snowfall. |
 | `MenuKey` | key or input enum | `Enum.KeyCode.Delete` | Toggle key. |
 | `ConfigFolder` | string | `"Blossom"` | Config folder name. |
@@ -96,6 +126,7 @@ Creates and returns a Blossom window.
 | `Window:SetThemeColor(key, color)` | Overrides one theme color (`Background`, `Tab`, `Outline`, `Inline`, `Text`, `InactiveText`, `Accent`, `Element`, `Gradient`, `Shadow`, `HoveredElement`). |
 | `Window:SetCasing(name, silent)` | `Normal`, `Lower Case`, `Upper Case`, `Bold Case`. |
 | `Window:SetFont(name)` / `Window:SetTextWeight(name)` | Font key/asset and `Regular`, `Medium`, `SemiBold`, `Bold`. |
+| `Window:SetThemeLogo(theme, source)` / `Window:GetThemeLogo(theme)` | Sets, changes or clears (pass `nil`) the logo for a theme. A URL string, or an `rbxasset` / `rbxassetid://` string. Applies at once if that theme is active. |
 | `Window:SetSnow(enabled)` | Shows or hides snowfall. |
 | `Window:SetWatermarkBuild(text)` | Updates the watermark build text. |
 | `Window:Notify(options)` | `Text` or string, `Type` (`success`, `error`, `warning`, `info`), `Error = true`, `Duration`, `Icon`, `Action`, `OnAction`. |
@@ -149,7 +180,7 @@ Notes:
 
 Returns `Library, ThemeManager, SaveManager` and exposes the classic Obsidian-style API.
 
-Defaults: `Title`, `Script`, `Build`, `Theme`, `Logo`, `Snow`, `ConfigFolder`, `CloudUrl`, `MenuKey`, `Width` (max 700), `Height` (max 540), `Parent`, `Categories` (tab name to category name map), `SettingsTab` (default `"Settings"`).
+Defaults: `Title`, `Script`, `Build`, `Theme`, `Font`, `Logo`, `ThemeLogos` / `EventLogo`, `Snow`, `ConfigFolder`, `CloudUrl`, `MenuKey`, `Width` (max 700), `Height` (max 540), `Parent`, `Categories` (tab name to category name map), `SettingsTab` (default `"Settings"`).
 
 Example: `local Library = Blossom.Obsidian({ Title = "Script", Script = "script.luau", Build = "v1.0", Theme = "Blossom" })`.
 
@@ -168,11 +199,12 @@ Fields: `Options`, `Toggles`, `Registry`, `Scheme`, `Window`, `ScreenGui`, `Keyb
 | `Library:SafeCallback(callback, ...)` | Runs a callback inside `pcall`. |
 | `Library:AddToRegistry(inst, props)` / `RemoveFromRegistry(inst)` | Theme binding helpers. |
 | `Library:SetNotifySide(side)` | Notification side. |
+| `Library:SetFont(name)` | Sets the font for the window. Also saved for a later `CreateWindow`. |
 | `Library:AddDraggableMenu(title)` | Creates a floating draggable menu. Returns `holder, container`. |
 | `Library:AddDraggableLabel(info)` | Compatibility stub that returns a proxy with `:SetVisible` and `:SetText`. |
 | `Library:AddOutline(inst)` / `MakeLine(parent, props)` | Creates an outline or divider frame. |
 | `Library:UpdateDependencyBoxes()` | Rechecks wrapper dependency boxes. |
-| `Library:UpdateColorsUsingRegistry()`, `SetDPIScale()`, `SetCornerRadius()`, `SetFont()`, `GetCustomIcon()` | Compatibility no-ops. |
+| `Library:UpdateColorsUsingRegistry()`, `SetDPIScale()`, `SetCornerRadius()`, `GetCustomIcon()` | Compatibility no-ops. |
 
 ### WindowObject
 
@@ -181,6 +213,7 @@ Fields: `Blossom` (the core window).
 | Method | Notes |
 |---|---|
 | `Window:SetFooter(text)` | Updates watermark build text. |
+| `Window:SetThemeLogo(theme, source)` / `Window:SetFont(name)` | Theme logo and font shortcuts on the wrapper. |
 | `Window:AddCategory(name)` | Adds a sidebar category. |
 | `Window:AddTab(name, icon)` | Adds a tab. Accepts a table `{ Name, Icon }`. Tab name `"Misc"` returns a proxy to the settings tab. Uses `defaults.Categories` when set. |
 | `Window:AddKeyTab(name, icon)` | Alias of `AddTab`. |
