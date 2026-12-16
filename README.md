@@ -24,7 +24,8 @@ Read this first if you are an AI agent writing or editing a script that uses thi
 |---|---|
 | `ui/blossom.luau` | Full Blossom UI library. |
 | `example.luau` | Delta test script. It loads `ui/blossom.luau` from GitHub and builds a window with the main elements. |
-| `assets/nobulem-christmas.png` | Copy of the original external Christmas logo (512 x 512 PNG). |
+| `assets/nobulem-christmas.png` | Copy of the original external Christmas logo (512 x 512 PNG, pink eagle with Santa hat). |
+| `assets/nobulem-eagle.png` | Base white eagle logo (420 x 420 transparent PNG), copied from Roblox image asset id `138831083704120`. Use it as the reference image for AI event logo edits. |
 | `assets/lucide.luau` | Copy of the original external Lucide icon source. |
 
 Raw URLs:
@@ -32,6 +33,7 @@ Raw URLs:
 - `https://raw.githubusercontent.com/cenobium/nobulem/main/ui/blossom.luau`
 - `https://raw.githubusercontent.com/cenobium/nobulem/main/example.luau`
 - `https://raw.githubusercontent.com/cenobium/nobulem/main/assets/nobulem-christmas.png`
+- `https://raw.githubusercontent.com/cenobium/nobulem/main/assets/nobulem-eagle.png`
 - `https://raw.githubusercontent.com/cenobium/nobulem/main/assets/lucide.luau`
 
 ## External loader content
@@ -199,6 +201,48 @@ Image:
 - Colored image (for example a pink eagle) with `LogoTint = false` (the default): the original colors stay.
 - The success notification checkmark is not a logo. It is the notification icon `Icon = "check"`.
 
+Where the eagle logo comes from:
+
+- Base eagle: Roblox image asset id `138831083704120` (`https://create.roblox.com/store/asset/138831083704120`). It is a white eagle with wings, five stars and a shield on a transparent background.
+- Repo copy of the base eagle: `assets/nobulem-eagle.png` (420 x 420 transparent PNG). Attach this file to an AI image tool as the reference.
+- Christmas example: `assets/nobulem-christmas.png` (512 x 512 transparent PNG). It is the same eagle colored pink with a Santa hat, small stars, snowflakes and a soft glow.
+
+#### Make an event eagle variant with an AI image tool
+
+Use an AI tool that accepts an attached reference image and can edit that image. A text-only prompt will not keep the same eagle shape.
+
+1. Attach `assets/nobulem-eagle.png` as the reference. Attach `assets/nobulem-christmas.png` too if you want the tool to copy that event style.
+2. Paste this prompt and replace the bracketed parts with your event:
+
+```text
+Use the attached eagle emblem as the exact reference. Keep the eagle pose, wing feathers, five stars and shield shape the same. Recolor the emblem to [orange and gold] with a soft [orange] outer glow. Add [a black pointed witch hat with an orange band] on the eagle's head. Keep the emblem centered with the same margins and bold shape. Output a square image on a pure solid white background. No text. No extra objects.
+```
+
+3. Generate 2–4 versions. Pick the one that keeps the eagle shape and stays readable at small size.
+4. Remove the background. AI tools usually return a solid background, not transparency. Use a background remover or a photo editor, then fix the edges by hand. Keep the soft glow by keeping a feathered edge.
+5. Resize to 512 x 512. Zoom out to 16 px and check the logo on both a dark and a light background. Keep the file under about 200 KB.
+6. Save it as `assets/nobulem-<event>.png` in this repository, or upload it to Roblox and use `rbxassetid://<id>`.
+7. Wire it with `ThemeLogos` in the game script (examples below). Do not edit `ui/blossom.luau`.
+
+Prompt tips:
+
+- Keep “exact reference”, “same eagle pose”, “same shield shape” in every prompt.
+- Ask for one color palette and one accessory per event. More changes make the AI redraw the eagle.
+- Keep the art inside the center 80% of the square so no wing or hat touches the edge.
+- If the AI distorts the eagle, keep the original eagle and recolor it in an editor. Generate only the accessory and place it on top.
+- For white silhouette logos used with `LogoTint = true`, do not use an AI generator. Recolor `assets/nobulem-eagle.png` in an editor. White art on a white background is hard to cut out.
+
+Event prompt ideas:
+
+| Event | Palette | Accessory | Prompt fragment |
+|---|---|---|---|
+| Halloween | orange, gold, black | witch hat or small pumpkin | `Add a black pointed witch hat with an orange band on the eagle's head.` |
+| Easter | pastel pink, mint, yellow | bunny ears or painted egg | `Add pastel bunny ears on the eagle's head and small painted eggs around the shield.` |
+| Summer | cyan, yellow, coral | sunglasses or flower lei | `Add black sunglasses on the eagle and a flower lei around its neck.` |
+| Valentine | red, pink, white | hearts or bow | `Add a red ribbon bow on the shield and small hearts around the stars.` |
+| New Year | gold, silver, black | crown or fireworks | `Add a small gold crown on the eagle's head and gold sparkles around the shield.` |
+| Nobulem base | white only | none | Recolor `assets/nobulem-eagle.png` to pure white on transparent; do not generate. |
+
 Hosting, two choices:
 
 | Choice | How to host | Use as | Download and cache |
@@ -225,9 +269,9 @@ Set a colored base logo and one event override:
 ```lua
 local Window = Blossom.new({
     Title = "Nobulem",
-    Logo = "rbxassetid://1234567890",   -- base logo, for example a pink eagle
-    LogoTint = false,                    -- keep the original colors
+    Logo = "138831083704120",           -- base eagle logo (white silhouette)
     Theme = "Halloween",
+    LogoTint = false,                    -- keep the event art colors
     ThemeLogos = {
         Halloween = "https://raw.githubusercontent.com/cenobium/nobulem/main/assets/nobulem-halloween.png",
     },
@@ -239,7 +283,7 @@ In `Blossom.Obsidian`, pass the same values in the defaults table. The wrapper f
 ```lua
 local Library = Blossom.Obsidian({
     Title = "Nobulem",
-    Logo = "rbxassetid://1234567890",
+    Logo = "138831083704120",
     Theme = "Halloween",
     ThemeLogos = {
         Halloween = "https://raw.githubusercontent.com/cenobium/nobulem/main/assets/nobulem-halloween.png",
