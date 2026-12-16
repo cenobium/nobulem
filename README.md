@@ -2,6 +2,21 @@
 
 Single-file Blossom UI library for Roblox and the Delta executor. This copy comes from the UI library used by the Nobulem loader. It keeps the original Nobulem features, themes, icons, cloud configs and the Obsidian-compatible API.
 
+## AI quick reference
+
+Read this first if you are an AI agent writing or editing a script that uses this UI.
+
+- Load: `local Blossom = loadstring(game:HttpGet("https://raw.githubusercontent.com/cenobium/nobulem/main/ui/blossom.luau"))()`
+- Entry points: `Blossom.new(options)` returns a native `Window`. `Blossom.Obsidian(defaults)` returns `Library, ThemeManager, SaveManager` and wraps the same window.
+- Module exports: `Blossom.new`, `Blossom.Obsidian`, `Blossom.Themes`, `Blossom.ThemeOrder`, `Blossom.Fonts`, `Blossom.Metrics`, `Blossom.Current`, `Blossom.SeasonalTheme`.
+- Icons on tabs, sections and notifications: `Icon = "home"` (built-in), `Icon = "settings"` (Lucide), `Icon = "rbxasset://..."` or `Icon = "rbxassetid://..."`. Unknown names fall back to `cube`.
+- Event or theme logo: set `Logo` and `ThemeLogos = { ThemeName = "<url or rbxasset>" }` in `Blossom.new`, or call `Window:SetThemeLogo(theme, source)`. See "How to set an icon and an event logo".
+- Custom event theme: copy an existing theme into `Blossom.Themes`, edit its colors, add the name to `Blossom.ThemeOrder`, then use `Theme = "Name"` or `Window:ApplyTheme("Name")`.
+- Font: `Font = "Ubuntu"` in options, or `Window:SetFont(name)` and `Window:SetTextWeight(name)`. Casing: `Window:SetCasing(name)`.
+- Element flags: `Flag` defaults to `Tab/Section/Name`. Set `NoSave = true` to keep an element out of saved configs.
+- Global hooks: `getgenv().NobulemLucide` (preloaded Lucide table), `getgenv().NobulemCloudUrl` (cloud server URL), `getgenv().NobulemSilentExecute` (quiet load), `getgenv().__BlossomWindow` (last created window).
+- Every option, method, element and wrapper call is listed below.
+
 ## Files
 
 | Path | What it is |
@@ -56,34 +71,98 @@ local Group = Tab:AddLeftGroupbox("General", "gear")
 Group:AddToggle("MyToggle", { Text = "Enabled", Default = false, Callback = print })
 ```
 
-## Theme / event logos
+## How to set an icon and an event logo
 
-A logo can be set for any built-in theme, or for a custom event theme you add yourself:
+There are two separate things:
+
+- An **icon** is a small glyph on a tab, a section or a notification. It uses the `Icon` field.
+- An **event logo** is the image at the sidebar corner and on the watermark. It replaces the `Logo` image while a chosen theme is active. It uses `ThemeLogos` or `Window:SetThemeLogo`.
+
+### 1. Set an icon on a tab, section or notification
 
 ```lua
--- Custom event theme with its own logo
+Window:Category("Main")
+local Tab = Window:Tab({ Name = "Home", Icon = "home" })                      -- built-in vector icon
+local Section = Tab:Section({ Name = "General", Icon = "settings", Side = 1 }) -- Lucide name
+
+Window:Notify({ Text = "Done", Type = "success", Icon = "check" })
+```
+
+`Icon` accepts three kinds of value:
+
+1. A built-in vector icon name from the list in "Themes, fonts and icons" (for example `home`, `gear`, `robot`, `flame`).
+2. A Lucide icon name from `assets/lucide.luau` (for example `store`, `settings`, `zap`, `map-pin`). The library loads Lucide once and caches it in `getgenv().NobulemLucide`.
+3. An `rbxasset://...` or `rbxassetid://...` string. It becomes an `ImageLabel` and takes the theme icon color.
+
+Rules:
+
+- `Icon` works on `Window:Tab`, `Tab:Section` and `Window:Notify`. Toggles, sliders, buttons, dropdowns and textboxes have no `Icon` option.
+- An unknown name falls back to `cube`.
+- In the `Blossom.Obsidian` wrapper, pass the icon as the second argument of `Tab:AddLeftGroupbox(name, icon)`, `Tab:AddRightGroupbox(name, icon)`, `Window:AddTab(name, icon)` or `holder:AddTab(name, icon)`.
+
+### 2. Set an event or theme logo
+
+Steps:
+
+1. Set `Logo` in the window options. It is the base logo and must be present. Use a Roblox image id such as `"138831083704120"` (the library adds `rbxassetid://`) or an `rbxasset://` / `rbxassetid://` string.
+2. Add `ThemeLogos = { ThemeName = source }` in the window options. `source` is a URL (PNG, JPEG, GIF or WebP) or an `rbxasset://` / `rbxassetid://` string.
+3. Select that theme with `Theme = "ThemeName"` or `Window:ApplyTheme("ThemeName")`. The theme logo shows while that theme is active. Other themes show `Logo`.
+
+Built-in theme logo example:
+
+```lua
+local Window = Blossom.new({
+    Title = "Nobulem",
+    Logo = "138831083704120",
+    Theme = "Christmas",
+    ThemeLogos = {
+        Christmas = "https://raw.githubusercontent.com/cenobium/nobulem/main/assets/nobulem-christmas.png",
+    },
+})
+```
+
+Custom event theme example (any event name, for example Halloween):
+
+```lua
+-- 1. Add a custom theme by copying a built-in one
 Blossom.Themes.Halloween = table.clone(Blossom.Themes.Afterglow)
 Blossom.Themes.Halloween.Accent = Color3.fromRGB(255, 140, 0)
 table.insert(Blossom.ThemeOrder, 4, "Halloween")
 
+-- 2. Use it and map its logo
 local Window = Blossom.new({
     Title = "Nobulem",
     Logo = "138831083704120",
     Theme = "Halloween",
     ThemeLogos = {
         Halloween = "https://example.com/nobulem-halloween.png",
-        Christmas = "https://raw.githubusercontent.com/cenobium/nobulem/main/assets/nobulem-christmas.png",
     },
 })
-
--- Change or remove a theme logo at runtime
-Window:SetThemeLogo("Halloween", "rbxassetid://123456789")
-Window:SetThemeLogo("Halloween", nil)
 ```
 
-- `Logo` must be set. The theme logo replaces that base logo image in the sidebar and watermark while the matching theme is active.
-- URL logos load once, then cache on disk as `nobulem_assets/nobulem-<theme>-<hash>.<ext>`. PNG, JPEG, GIF and WebP are accepted. `rbxasset://` and `rbxassetid://` strings are used directly with no download.
-- The built-in `Christmas` logo still loads by itself when `Logo` contains the Nobulem id `138831083704120`.
+Change or remove the logo at runtime:
+
+```lua
+Window:SetThemeLogo("Halloween", "rbxassetid://123456789") -- set or replace
+Window:SetThemeLogo("Halloween", nil)                      -- remove; falls back to Logo
+local source = Window:GetThemeLogo("Halloween")             -- read the configured source
+```
+
+Options and aliases:
+
+- `ThemeLogos = { [theme] = source }` is the main option.
+- `EventLogos = { ... }` works the same as `ThemeLogos`.
+- `EventLogo = "<source>"` sets the logo for the start theme. `EventLogo = { ... }` works the same as `ThemeLogos`.
+- In `Blossom.Obsidian`, pass `Logo`, `ThemeLogos`, `EventLogos` or `EventLogo` in the defaults table. The wrapper window also has `Window:SetThemeLogo(theme, source)` and `Window:SetFont(name)`.
+
+Loading and caching:
+
+- A URL logo is fetched once with `game:HttpGet`, checked by file signature, written to `nobulem_assets/nobulem-<theme>-<hash>.<ext>`, then loaded with `getcustomasset` (or `getsynasset`).
+- The hash is made from the URL, so a new URL gets a new cache file.
+- This path needs the executor to provide `isfile`, `writefile` and `getcustomasset`. Without them, the base `Logo` shows and URL logos do not load. `rbxasset://` and `rbxassetid://` sources never download.
+- The built-in `Christmas` logo loads by itself when `Theme` is `Christmas` and `Logo` contains the Nobulem id `138831083704120`. No `ThemeLogos` entry is needed for it.
+- `LogoTint = true` tints the logo with the theme accent color. Otherwise the image is white.
+- The theme logo replaces the logo image in the sidebar and watermark. It also updates the wrapper's mobile menu button when that button uses `Logo`.
 
 ## API: `Blossom.new(options)`
 
@@ -287,7 +366,8 @@ Inline picker options:
 - **Text weights**: `Regular`, `Medium`, `SemiBold`, `Bold`.
 - **Built-in vector icons** (`Icons`): `logo`, `target`, `bullet`, `smile`, `globe`, `bomb`, `file`, `gear`, `robot`, `wrench`, `cube`, `search`, `user`, `key`, `grip`, `check`, `cross`, `alert`, `info`, `layout`, `reset`, `eye`, `home`, `users`, `shield`, `bolt`, `list`, `heart`, `coin`, `car`, `sword`, `fish`, `skull`, `snowflake`, `wind`, `flag`, `pin`, `bird`, `dumbbell`, `flame`, `moon`, `swords`, `compass`, `trophy`, `pulse`, `navigate`.
 - **Lucide icon names** also work when `assets/lucide.luau` loads (for example `store`, `settings`, `zap`, `map-pin`). If Lucide is unavailable, names map to the closest built-in vector icon.
-- **Icon option** accepts a built-in name, a Lucide name, or an `rbxasset` / `rbxassetid://` string.
+- **Icon option** accepts a built-in name, a Lucide name, or an `rbxasset` / `rbxassetid://` string. It is used on tabs, sections and notifications.
+- **Theme keys** (`Background`, `Tab`, `Outline`, `Inline`, `Text`, `InactiveText`, `Accent`, `Element`, `Gradient`, `Shadow`, `HoveredElement`) are the fields of each theme table. Copy a theme with `table.clone(Blossom.Themes.Obsidian)` to make a new one.
 
 ## Test script
 
