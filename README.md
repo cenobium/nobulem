@@ -11,7 +11,7 @@ Read this first if you are an AI agent writing or editing a script that uses thi
 - Module exports: `Blossom.new`, `Blossom.Obsidian`, `Blossom.Themes`, `Blossom.ThemeOrder`, `Blossom.Fonts`, `Blossom.Metrics`, `Blossom.Current`, `Blossom.SeasonalTheme`.
 - Icons on tabs, sections and notifications: `Icon = "home"` (built-in), `Icon = "settings"` (Lucide), `Icon = "rbxasset://..."` or `Icon = "rbxassetid://..."`. Unknown names fall back to `cube`.
 - ⚠️ **Strict icon rule:** never edit `ui/blossom.luau` for game icons. Pass `Icon` values from the game script. Edit the icon code only to add a new icon pack that the library cannot draw yet. Read "⚠️ Strict icon rule" below before you touch any icon code.
-- Event or theme logo: set `Logo` and `ThemeLogos = { ThemeName = "<url or rbxasset>" }` in `Blossom.new`, or call `Window:SetThemeLogo(theme, source)`. See "How to set an icon and an event logo".
+- Event or theme logo: set `Logo` and `ThemeLogos = { ThemeName = "<url or rbxasset>" }` in `Blossom.new`, or call `Window:SetThemeLogo(theme, source)`. The same active logo shows in the sidebar, watermark and wrapper touch panel button. See "Make and host a new event logo image". No library edit needed.
 - Custom event theme: copy an existing theme into `Blossom.Themes`, edit its colors, add the name to `Blossom.ThemeOrder`, then use `Theme = "Name"` or `Window:ApplyTheme("Name")`.
 - Font: `Font = "Ubuntu"` in options, or `Window:SetFont(name)` and `Window:SetTextWeight(name)`. Casing: `Window:SetCasing(name)`.
 - Element flags: `Flag` defaults to `Tab/Section/Name`. Set `NoSave = true` to keep an element out of saved configs.
@@ -112,7 +112,7 @@ Window:Notify({ Text = "Done", Icon = "check" })
 There are two separate things:
 
 - An **icon** is a small glyph on a tab, a section or a notification. It uses the `Icon` field.
-- An **event logo** is the image at the sidebar corner and on the watermark. It replaces the `Logo` image while a chosen theme is active. It uses `ThemeLogos` or `Window:SetThemeLogo`.
+- An **event logo** is the image at the sidebar corner, on the watermark and on the `Blossom.Obsidian` touch panel button. It replaces the base `Logo` image while a chosen theme is active. It uses `ThemeLogos` or `Window:SetThemeLogo`.
 
 ### 1. Set an icon on a tab, section or notification
 
@@ -186,6 +186,68 @@ Window:SetThemeLogo("Halloween", nil)                      -- remove; falls back
 local source = Window:GetThemeLogo("Halloween")             -- read the configured source
 ```
 
+### 3. Make and host a new event logo image
+
+⚠️ A new event logo needs no edit to `ui/blossom.luau`. Make the image, host it, then set `Logo` and `ThemeLogos` in the game script.
+
+Image:
+
+- Square transparent PNG, 256 x 256 or 512 x 512. Use transparency, not a white or colored box.
+- Keep the shape bold, centered and inside a safe margin. It shows at 16 px on the watermark, 20–26 px in the sidebar corner and 32 px inside the 44 px panel button. Thin details disappear at these sizes.
+- Keep the file small (under about 200 KB).
+- White shape on transparent for `LogoTint = true`: the theme accent color tints it.
+- Colored image (for example a pink eagle) with `LogoTint = false` (the default): the original colors stay.
+- The success notification checkmark is not a logo. It is the notification icon `Icon = "check"`.
+
+Hosting, two choices:
+
+| Choice | How to host | Use as | Download and cache |
+|---|---|---|---|
+| Repo file URL | Add `assets/nobulem-<event>.png` to this repository | `https://raw.githubusercontent.com/cenobium/nobulem/main/assets/nobulem-<event>.png` | Yes, once into `nobulem_assets/` |
+| Roblox image asset | Upload the PNG as a Roblox image asset | `rbxassetid://<id>` | No |
+
+Base `Logo` vs `ThemeLogos`:
+
+- `Logo` is the base logo. It shows when the active theme has no theme logo. It must be a Roblox image id (the library adds `rbxassetid://`) or an `rbxasset://` / `rbxassetid://` string.
+- `ThemeLogos = { [theme] = source }` is the override for one theme. It accepts a raw URL or an `rbxasset` / `rbxassetid://` string. It shows only while that theme is active.
+- ⚠️ Do not put a raw URL in `Logo`. The library turns it into `rbxassetid://https://...`, which is broken. Put raw URLs in `ThemeLogos`. To use a URL as the base logo for every theme, add that URL under each theme name in `ThemeLogos`, or upload the base logo to Roblox and use its id.
+- `Window:SetThemeLogo(theme, nil)` removes the override, so `Logo` shows again.
+- For a repo-hosted event logo, add the PNG under `assets/` and set its raw URL in `ThemeLogos` in the game script. Do not hard-code the event logo in the library.
+
+Where the active logo shows:
+
+- The sidebar corner and the watermark. If `Logo` is missing, they show the built-in vector `logo` icon.
+- The panel button on touch devices in `Blossom.Obsidian`. It has no separate logo setting. It uses the same active logo as the sidebar and watermark. When `Logo` is missing, it shows the built-in vector `logo` icon.
+- `Window:SetThemeLogo(theme, source)` and `Window:ApplyTheme(theme)` update all of these places at once.
+
+Set a colored base logo and one event override:
+
+```lua
+local Window = Blossom.new({
+    Title = "Nobulem",
+    Logo = "rbxassetid://1234567890",   -- base logo, for example a pink eagle
+    LogoTint = false,                    -- keep the original colors
+    Theme = "Halloween",
+    ThemeLogos = {
+        Halloween = "https://raw.githubusercontent.com/cenobium/nobulem/main/assets/nobulem-halloween.png",
+    },
+})
+```
+
+In `Blossom.Obsidian`, pass the same values in the defaults table. The wrapper forwards `Logo` and `ThemeLogos` (or `EventLogos` / `EventLogo`) to the window and its panel button:
+
+```lua
+local Library = Blossom.Obsidian({
+    Title = "Nobulem",
+    Logo = "rbxassetid://1234567890",
+    Theme = "Halloween",
+    ThemeLogos = {
+        Halloween = "https://raw.githubusercontent.com/cenobium/nobulem/main/assets/nobulem-halloween.png",
+    },
+})
+local Window = Library:CreateWindow({ Title = "Nobulem" })
+```
+
 Options and aliases:
 
 - `ThemeLogos = { [theme] = source }` is the main option.
@@ -199,8 +261,8 @@ Loading and caching:
 - The hash is made from the URL, so a new URL gets a new cache file.
 - This path needs the executor to provide `isfile`, `writefile` and `getcustomasset`. Without them, the base `Logo` shows and URL logos do not load. `rbxasset://` and `rbxassetid://` sources never download.
 - The built-in `Christmas` logo loads by itself when `Theme` is `Christmas` and `Logo` contains the Nobulem id `138831083704120`. No `ThemeLogos` entry is needed for it.
-- `LogoTint = true` tints the logo with the theme accent color. Otherwise the image is white.
-- The theme logo replaces the logo image in the sidebar and watermark. It also updates the wrapper's mobile menu button when that button uses `Logo`.
+- `LogoTint = true` multiplies the image by the theme accent color. Use a white shape on transparent for this. With `LogoTint = false` (default), the image keeps its own colors, so colored logos work.
+- The theme logo replaces the logo image in the sidebar, the watermark and the wrapper's touch panel button (when that button uses `Logo`).
 
 ## API: `Blossom.new(options)`
 
@@ -218,7 +280,7 @@ Creates and returns a Blossom window.
 | `Size` | `Vector2` | `586 x 466` | Window size. |
 | `MinSize` | `Vector2` | `520 x 380` | Minimum window size. |
 | `Resizable` | boolean | `true` | Set `false` to hide resize handles. |
-| `Logo` | string | built-in logo icon | Roblox logo id (prefixed with `rbxassetid://`) or `rbxasset` asset string. Nobulem id: `138831083704120`. Required for theme logos to show. |
+| `Logo` | string | built-in logo icon | Roblox logo id (prefixed with `rbxassetid://`) or `rbxasset` asset string. Nobulem id: `138831083704120`. Required for theme logos to show. Raw URLs go in `ThemeLogos`, not here. |
 | `LogoTint` | boolean | `false` | Tint the logo with the accent color. |
 | `ThemeLogos` | table | `{}` | Map of theme name to logo. Value is a URL (PNG, JPEG, GIF or WebP, cached on disk) or an `rbxasset` / `rbxassetid://` string. The logo swaps in while that theme is active. Alias: `EventLogos` or `EventLogo` (string sets the current theme, table works like `ThemeLogos`). |
 | `Snow` | boolean | `true` for `Christmas` on desktop | Show snowfall. |
