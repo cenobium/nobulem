@@ -1,0 +1,2312 @@
+# unique decoded strings from stage 3 (first occurrence order)
+# unique: 2309
+# format: <count>\t<first-owner>\t@<first-offset>\t<decoded string>
+7	proto:1013	@199	PartCrate
+5	proto:1013	@264	Collectibles Workspace
+7	proto:1013	@292	Crate Workspace
+44	proto:1013	@441	Model
+16	proto:10629	@704	Packages
+16	proto:10629	@731	Knit
+1	proto:13977	@1821	currentGun
+4	proto:13977	@1844	activeGuns
+8	proto:13977	@1871	allSettings
+117	proto:13977	@1925	Instance
+6	proto:13977	@2119	controller
+25	proto:13977	@2132	vehicle
+8	proto:13977	@2160	gun
+12	proto:13977	@2166	settings
+2	proto:13977	@2177	smoke
+10	proto:6620	@2468	fragment
+1	proto:6620	@2479	Daily research cap reached; waiting
+1	proto:6620	@2552	CosmicFragment
+14	proto:6620	@2697	Claimed
+8	proto:6620	@2735	Disabled
+1	proto:6620	@2956	Waiting for a Cosmic Fragment
+1	proto:6620	@3066	Pickup CosmicFragment
+1	proto:6620	@3111	Collecting Cosmic Fragment
+23	proto:6620	@3175	owner
+8	proto:6620	@3192	snap
+6	proto:6620	@3202	direct
+11	proto:6620	@3214	loadedTarget
+1	proto:6620	@3294	Cosmic Fragment travel interrupted
+1	proto:6620	@3834	Cosmic Fragment pickup not accepted
+1	proto:6620	@4283	Collected: 
+1	proto:6620	@4335	 | +
+1	proto:6620	@4349	 RP
+101	proto:6620	@4356	
+18	proto:358	@4474	Game Systems
+1	proto:3102	@4772	%s (%s)
+1	proto:3102	@4842	Staff in server: none
+1	proto:3102	@4867	Staff in server: 
+7	proto:3102	@4899	, 
+27	proto:53	@5083	Tool
+19	proto:1798	@5717	Owner
+4	proto:1798	@5743	LastClaimedPlayer
+39	proto:1798	@5781	string
+1	proto:1798	@5818	SkipOwnCrates
+1	proto:1798	@5926	CrateWhitelistPlayers
+1	proto:1798	@6002	CrateWhitelistTeams
+1	proto:1798	@6070	CrateSkipTeammates
+1	proto:1798	@6173	CrateSkipFriends
+1	proto:1798	@6414	CrateType
+9	proto:1798	@6444	Type
+1	proto:1798	@6485	air
+2	proto:1798	@6501	Air
+1	proto:1798	@6516	naval
+2	proto:1798	@6534	Naval
+3	proto:1798	@6543	Land
+1	proto:1798	@6559	CrateTypes
+1	proto:1798	@6659	CrateMaxStealDistance
+2	proto:1798	@6788	CrateSkipOccupied
+2	proto:1798	@6819	CrateSkipPopulatedBases
+1	proto:1798	@6871	CrateDetectionRadius
+46	proto:1798	@6980	HumanoidRootPart
+1	proto:1798	@7211	CrateBasePlayerLimit
+1	proto:2704	@7417	TKVoidWhenIdle
+1	proto:736	@7846	[Targets] 
+3	proto:736	@8044	NobulemTargetSpectate
+1	proto:8186	@8279	EnemyBoxColor
+1	proto:8186	@8311	Corner
+2	proto:8186	@8336	boxOutline
+7	proto:8186	@8349	Square
+3	proto:8186	@8444	box
+2	proto:8186	@8708	cornerA
+2	proto:8186	@8734	cornerB
+1	proto:8186	@8760	cornerC
+1	proto:8186	@8786	cornerD
+32	proto:7793	@9217	quest
+3	proto:7793	@9471	finalCF
+6	proto:7793	@9553	drone
+17	proto:7793	@9576	Drone
+2	proto:7793	@9600	Quest Status: Completed
+23	proto:7793	@9630	Title
+4	proto:7793	@9636	Auto Quest
+23	proto:7793	@9649	Description
+2	proto:7793	@9670	 quest completed
+22	proto:7793	@9689	Time
+1	proto:7793	@9738	Quest Status: Progress confirmed - finding the next target
+1	proto:7793	@9800	Quest Status: Waiting for server-confirmed quest progress
+266	proto:13137	@10228	table
+1	proto:13137	@10611	Countermeasures: 
+2	proto:13137	@10635	 - 
+2	proto:2060	@11249	Controllers
+1	proto:2060	@11263	PlayerIconController
+4	proto:231	@11607	TargetList
+47	proto:8724	@12657	tycoon
+2	proto:8724	@12929	BuyPadsAfterFarm
+1	proto:8724	@13111	Farm error: 
+1	proto:8724	@13144	Error; retry in 5s
+3	proto:8724	@13171	[Farming/
+4	proto:8724	@13187	] 
+46	proto:6840	@13480	Vector3
+8	proto:9251	@13865	Helicopter
+1	named:MP	@13897	MP
+16	proto:5460	@14344	Downed
+2	proto:6937	@14775	InterfaceController
+2	proto:6937	@14827	Loadouts
+1	proto:6527	@15050	HitChamsOnlyLast
+1	proto:6527	@15249	HitChamsType
+1	proto:6527	@15264	Neon
+1	proto:6527	@15274	HitChamsFillColor
+1	proto:6527	@15320	HitChamsOutlineColor
+1	proto:6527	@15394	NobulemHitChams
+99	proto:6527	@15531	BasePart
+1	proto:6527	@15568	Part
+15	proto:6527	@15674	Head
+14	proto:6527	@15754	ForceField
+1	proto:6527	@15801	Glass
+7	proto:6527	@15872	Outline
+2	proto:6527	@16069	HitChamsThroughWalls
+4	proto:6527	@16112	Highlight
+1	proto:6527	@16386	HitChamsDuration
+1	proto:6527	@16460	HitChamsFade
+1	proto:6527	@16475	Fade
+13	proto:6527	@16489	None
+3	proto:6527	@16600	Transparency
+1	proto:6527	@16622	Expand
+1	proto:6527	@16663	Rise
+1	proto:6527	@16768	FillTransparency
+1	proto:6527	@16787	OutlineTransparency
+1	named:dP	@16882	dP
+1	proto:4954	@86866	TKRampageIgnore
+5	proto:4954	@87056	[^,]+
+6	proto:4954	@87079	^%s*(.-)%s*$
+1	named:h	@87199	h
+11	proto:7344	@87950	PlayerGui
+5	proto:7344	@87994	UI
+5	proto:7344	@88026	Container
+2	proto:7344	@88065	Overlay
+1	proto:7344	@88105	Tutorial
+2	proto:7344	@88116	Notification
+6	proto:7344	@88131	Loading
+3	proto:7344	@88253	GuiButton
+5	proto:6871	@88455	VL_Cannon
+6	proto:6871	@88472	VL_InstantCharge
+4	proto:6871	@88496	VL_MGOverdrive
+3	proto:6871	@88518	VL_FastTraverse
+6	proto:6871	@88541	VL_MissileInstantLock
+6	proto:6871	@88570	VL_MissileLockAny
+1	proto:4523	@89109	Missile incoming
+1	proto:4523	@89212	Locked on
+1	proto:4523	@89252	Countermeasures: Re-enter vehicle to arm
+1	proto:4523	@89311	Countermeasures: Armed (
+27	proto:4523	@89342	)
+1	proto:4523	@89366	Countermeasures: Unavailable
+1	proto:4523	@89417	Countermeasures: Off
+6	proto:3650	@89727	Essentials
+3	proto:3650	@89772	BaseSpawn
+6	proto:3650	@89832	Pos
+1	proto:3650	@89847	Exact
+5	proto:14423	@90702	CFrame
+4	proto:14423	@90807	overrideAim
+2	proto:14049	@91749	 Workspace$
+7	proto:14049	@91880	Team
+5	proto:14049	@92052	MainPart
+9	proto:14049	@92122	part
+12	proto:14049	@92129	position
+1	proto:15579	@92343	oil
+4	proto:15579	@92367	Oil & Gas
+1	proto:15579	@92393	gas
+1	proto:15579	@92443	drill
+1	proto:15579	@92495	pump
+1	proto:15579	@92546	door
+3	proto:15579	@92571	Doors & Gates
+1	proto:15579	@92601	gate
+1	proto:15579	@92656	hatch
+1	proto:15579	@92712	shield
+6	proto:15579	@92739	Defenses
+3	proto:15579	@92764	cram
+1	proto:15579	@92814	turret
+1	proto:15579	@92866	uav
+1	proto:15579	@92915	ugv
+1	proto:15579	@92964	bunker
+3	proto:15579	@93012	Other
+3	proto:6497	@93257	Bullets
+4	proto:6497	@93288	Rockets
+6	proto:6497	@93532	player
+7	proto:6497	@93548	humanoid
+1	proto:6497	@93969	Searching
+1	proto:6497	@94022	No usable weapon
+1	proto:6497	@94838	Shots Fired: %d  •  ~%d dmg
+1	proto:6497	@94925	Vehicle weapon
+1	proto:6497	@95015	%s → %d target%s • %.0f studs
+5	proto:6497	@95087	s
+1	proto:6497	@95154	[Ragebot DBG] loop error: 
+2	proto:5346	@95378	job
+2	proto:5346	@95384	reason
+6	proto:5346	@95407	time
+1	proto:1386	@95559	Frame
+6	proto:1386	@95700	Circle
+1	proto:1386	@95734	UICorner
+1	proto:1386	@95803	UIStroke
+17	proto:1386	@95898	Visible
+2	proto:1386	@95912	Radius
+2	proto:1386	@96152	__index
+1	proto:1386	@96179	Remove
+1	proto:1386	@96211	Destroy
+1	proto:1386	@96254	__newindex
+16	proto:1386	@96411	ZIndex
+5	proto:1386	@96445	Color
+6	proto:1386	@96532	Filled
+21	proto:1386	@96609	Line
+3	proto:1386	@96777	Position
+12	proto:1386	@96839	Thickness
+1	proto:1386	@96883	From
+1	proto:1386	@96895	To
+2	proto:9072	@97258	MunitionController
+1	named:IP	@97301	IP
+2	proto:15048	@98237	Someone
+4	proto:15048	@98325	Nuke
+1	proto:15048	@98350	 launched a NUKE
+9	proto:15048	@98375	error
+1	named:pj	@98408	pj
+6	proto:8015	@98568	__mode
+7	proto:8015	@98575	k
+5	proto:8015	@98652	ACS_Client
+4	proto:8015	@98698	FireModuleClient
+10	proto:104	@99174	Torso
+1	proto:104	@99472	Default Spawn
+1	proto:104	@99542	SpawnLocation
+1	named:D	@99868	D
+1	named:O	@99927	O
+3	proto:13986	@100665	Submarine
+1	proto:13986	@100811	could not take the 
+1	proto:13986	@100842	 controls
+1	proto:13986	@100895	no open water near your submarine bay
+17	proto:13986	@100942	role
+14	proto:13986	@100955	partner
+12	proto:13986	@100965	task
+9	proto:13986	@100970	target
+7	proto:13986	@100979	types
+5	proto:13986	@100995	park
+1	proto:13986	@101192	Taking the 
+1	proto:13986	@101215	 out to open water
+22	proto:13986	@101314	Health
+1	proto:13986	@101372	Waiting for the helper's target on the water
+2	proto:13986	@101469	the 
+1	proto:13986	@101485	 has no cruise missiles
+1	proto:13986	@101649	Reloading cruise missiles
+5	proto:13986	@101816	expires
+1	proto:13986	@101868	Cruise missile at 
+16	proto:13986	@101898	 (
+5	proto:12239	@102061	cash
+3	proto:12239	@102148	Travel
+1	proto:10273	@102340	script_key
+1	proto:10273	@102400	^%w+$
+1	proto:4784	@103415	Modifiers
+1	proto:4784	@103427	Requirement
+1	proto:4784	@103513	_
+13	proto:4784	@103517	 
+8	proto:4784	@103621	category
+2	proto:4784	@103630	Limited
+1	proto:4784	@103640	limited
+2	proto:4784	@103676	def
+1	proto:4784	@103681	RewardId
+1	proto:4784	@103721	Requirements
+1	proto:4784	@103737	data
+1	proto:4784	@103743	Progress
+1	proto:4784	@103754	Locked
+2	proto:4784	@103763	Completed
+6	proto:11776	@105013	root
+3	proto:11776	@105020	previous
+2	proto:8357	@115576	Wait for your character to spawn
+1	proto:8357	@115731	Base location unavailable for 
+1	named:_P	@115974	_P
+2	proto:6730	@116853	RocketController
+85	proto:6730	@116916	function
+1	proto:6730	@118274	TorpedoControl
+1	proto:6730	@118320	DepthCharge
+1	proto:6730	@118451	FireForget
+1	proto:6730	@118488	GuidedBomb
+1	proto:6730	@118525	SetFireMissile
+1	proto:6730	@118584	RocketSimulationShared
+1	proto:6730	@118635	Behaviors
+1	proto:6730	@119357	WireGuided
+1	proto:6730	@119494	tracks
+49	proto:6730	@119696	number
+3	proto:6730	@120906	RaycastParams
+2	proto:6730	@121074	RocketService
+2	proto:6730	@122631	Direction
+1	proto:6730	@122797	TVGuided
+7	proto:6730	@123298	Crosshair
+4	proto:6730	@125140	TurretSystem
+2	proto:6730	@125181	TurretController
+1	proto:6730	@125227	LockOnControl
+5	proto:6730	@125540	ObjectValue
+1	named:yP	@126044	yP
+1	named:bj	@126928	bj
+1	named:cP	@127222	cP
+1	proto:14095	@127677	PlaneCrosshair
+55	proto:4550	@128600	Humanoid
+7	proto:4550	@128979	Body
+1	proto:4550	@129022	Limbs
+2	proto:15822	@130041	drawings
+1	proto:15822	@130053	parts
+1	proto:15822	@130062	tags
+1	proto:15822	@130070	nextRefresh
+2	named:VP	@130280	VP
+13	proto:10363	@131077	Settings
+21	proto:10363	@131101	ModuleScript
+1	proto:10025	@131576	mouse1press
+3	proto:10025	@131674	VirtualInputManager
+1	proto:10796	@132081	AnimBase
+6	proto:10796	@132134	Arms
+1	proto:10796	@132355	Lens
+6	proto:10796	@132395	Gun
+11	proto:482	@133033	Backpack
+1	proto:5052	@133468	LayerCollector
+2	proto:5052	@133497	GuiObject
+1	proto:5052	@133607	ScreenGui
+4	proto:7683	@133892	Remotes
+2	proto:7683	@133934	KillCamSkipEvent
+1	proto:6314	@134434	dir
+4	proto:3378	@134649	TurretGui
+3	proto:13882	@135453	Player
+6	proto:3600	@135726	CapturePoint
+1	named:sj	@135760	sj
+22	proto:2133	@136746	ProximityPrompt
+4	proto:2133	@136792	revive
+2	proto:12868	@137479	Stay at Point
+4	proto:12868	@137505	captured
+2	proto:9281	@137734	Own Launcher
+4	proto:9281	@137754	Vehicle Turret
+2	proto:12571	@138125	Reloading
+2	proto:12571	@138177	ChargesLeft
+2	proto:12571	@138374	BodyAttach
+1	proto:12571	@138472	Cook
+2	proto:12571	@138621	Throw
+3	proto:16281	@139811	sub
+1	proto:16281	@139927	stay
+1	proto:16281	@140051	Waiting for the helper's 
+4	proto:16281	@140402	needs an RPG Giver in your base
+2	proto:16281	@140458	Destroying 
+1	proto:16281	@140481	 in its hangar (
+7	proto:16281	@140567	rpg
+1	proto:16281	@140811	Waiting for the helper's target vehicle
+2	proto:16281	@141333	Finding the vehicle's gun
+2	proto:16281	@141547	point
+1	proto:16281	@141696	Gun line is blocked
+1	proto:16281	@141867	Waiting for a target on the gun line
+2	proto:16281	@142050	the current gun has no settings
+1	proto:16281	@142090	Firing 
+1	proto:16281	@142109	 at 
+1	named:xj	@154918	xj
+3	proto:15774	@155638	SwappedOut
+6	proto:15774	@155893	origin
+3	proto:15774	@155924	speed
+3	proto:15774	@155947	gravity
+9	proto:15774	@155987	range
+16	proto:15774	@156025	name
+3	proto:15774	@156041	muzzle
+2	proto:15774	@156059	aimDepth
+1	proto:12787	@157222	WeaponBinds
+1	proto:12787	@157424	customGuns
+2	proto:12787	@157449	CustomGuns
+2	proto:7250	@174035	WC_Gun
+2	proto:7250	@174049	WC_Arms
+1	proto:2327	@174623	%.0f studs  |  %s  |  %s
+2	proto:2327	@174695	no gun
+3	proto:2327	@174791	 (@
+1	proto:2327	@174826	%.0f studs  |  %.0f hp  |  %s
+1	proto:2327	@175215	%.0f dmg/shot
+1	proto:2327	@175263	%d to kill
+1	proto:2327	@175332	x pellet
+1	proto:2327	@175481	%s %.0f/%.0fr
+1	proto:2327	@175536	no rocket source
+1	proto:2327	@175600	 hits
+1	proto:2327	@175630	  |  
+8	proto:2327	@175767	Plane
+3	proto:2327	@175773	plane
+8	proto:2327	@175795	APC
+13	proto:2327	@175807	Vehicle
+1	proto:2327	@175815	car
+1	named:eP	@177128	eP
+1	named:AP	@177735	AP
+5	proto:551	@178272	leaderstats
+6	proto:551	@178335	IntValue
+11	proto:551	@178379	NumberValue
+1	proto:9340	@178563	Armor: 
+1	named:rP	@178589	rP
+4	proto:16080	@179331	Folder
+5	proto:4287	@179717	|
+3	proto:10522	@180059	RocketsLeft
+7	proto:2230	@180609	Keys
+9	proto:2230	@180625	turretGui
+2	proto:2230	@180663	LerpAlpha
+2	proto:2230	@180675	AngularSpeed
+7	proto:2230	@180716	FireGun
+4	proto:2230	@180726	OverheatMonitor
+2	proto:2230	@180770	seeker
+1	proto:8253	@181102	CollectionService
+1	proto:8253	@181148	ManualPump
+1	proto:8255	@181814	%D
+1	proto:15624	@182119	LocalPartStorage
+1	proto:6660	@183072	Skins unavailable on this executor.
+6	proto:6660	@183123	SK_Enable
+1	proto:6660	@183147	Skins off (real camos).
+1	proto:6660	@183232	Pick a primary or secondary camo.
+1	proto:6660	@183331	Stock
+1	proto:6660	@183402	%s / %s on %d weapons%s
+1	proto:6660	@183462	 · camo VFX
+1	named:Kj	@184793	Kj
+4	proto:7496	@185303	MaxHealth
+1	proto:7496	@185393	ValueBase
+3	proto:4048	@185764	Animations
+1	proto:7618	@186464	points
+1	proto:7618	@186475	held
+1	proto:7618	@186484	ours
+1	proto:7618	@186493	pos
+2	proto:7618	@186501	source
+1	proto:7618	@186875	module
+1	proto:7618	@187001	FlagStand
+2	proto:7618	@187157	Captured Team
+2	proto:7618	@187198	StringValue
+2	proto:7618	@187426	flag
+1	named:l	@187466	l
+7	proto:6452	@188081	RocketSettings
+2	proto:6452	@188626	radius
+2	proto:6452	@188649	damage
+2	proto:6452	@188658	generic
+3	proto:6452	@188673	hdm
+2	proto:6452	@188711	amount
+1	proto:7721	@188945	RevivePart
+1	proto:7721	@188999	RevivePrompt
+1	named:aj	@189220	aj
+1	proto:12624	@189752	rbxassetid://
+8	proto:12624	@189882	Accessory
+11	proto:249	@190889	Tycoon
+10	proto:249	@190953	Tycoons
+6	proto:9080	@191478	S
+3	proto:9080	@191523	SK_World
+1	proto:8377	@192691	Cannot supply a target: 
+1	proto:8377	@192782	Getting into 
+2	proto:8377	@192839	Target 
+1	proto:8377	@192858	 waiting where it spawned
+1	proto:8377	@193031	 parked
+6	proto:46	@193315	Configurations
+2	proto:46	@193364	ACS_Guns
+5	proto:2916	@194826	FireRate
+1	proto:2916	@195082	VPunchBase
+1	proto:2916	@195099	HPunchBase
+1	proto:2916	@195116	DPunchBase
+6	proto:4632	@195633	BulletCount
+4	proto:4632	@195748	Cooling
+5	proto:3695	@196241	Hat
+1	proto:15970	@196847	ACS_Engine
+1	proto:15970	@196893	ServerConfigs
+1	proto:15970	@196947	Config
+11	proto:15970	@197367	Fire
+1	proto:15970	@197732	OxygenService
+1	named:Rj	@198056	Rj
+1	named:LP	@198565	LP
+1	proto:8309	@199836	BackAccessory
+1	proto:8309	@199852	FaceAccessory
+1	proto:8309	@199868	FrontAccessory
+1	proto:8309	@199885	HairAccessory
+1	proto:8309	@199901	HatAccessory
+1	proto:8309	@199916	NeckAccessory
+1	proto:8309	@199932	ShouldersAccessory
+1	proto:8309	@199953	WaistAccessory
+1	proto:8309	@200046	%d+
+2	proto:16101	@200188	Sound
+1	proto:16101	@200207	rbxasset://sounds/electronicpingshort.wav
+1	proto:3748	@200579	SendNotification
+1	proto:3748	@200605	Auto Spin
+7	proto:3748	@200617	Text
+1	proto:3748	@200624	Duration
+1	proto:3748	@200647	[Auto Spin]:
+2	proto:3748	@200803	[Auto Spin]: Could not find Knit Package. Auto Spin will not work.
+1	proto:3748	@201080	SpinnerService
+2	proto:3748	@201114	PlayerDataController
+1	proto:3748	@201187	Won: Unknown reward
+4	proto:3748	@201333	Screen
+2	proto:3748	@201342	Spinner
+1	proto:3748	@201352	Spin
+1	proto:3748	@201366	SpinFrames
+1	proto:3748	@201526	SuperSpinList
+1	proto:3748	@201543	NormalList
+1	proto:3748	@201599	Slot
+1	proto:3748	@201651	DataFrame
+1	proto:3748	@201690	MainText
+1	proto:3748	@201744	ERROR
+1	proto:3748	@201804	Skin
+1	proto:3748	@201813	Limited Skin
+1	proto:3748	@201833	VehicleOrWeapons
+1	proto:3748	@201854	Limited Vehicle or Weapon
+1	proto:3748	@201898	Limited reward
+5	proto:3748	@201942	?
+9	proto:3748	@202002	%.0f
+2	proto:3748	@202027	(%d%d%d)
+2	proto:3748	@202038	%1,
+2	proto:3748	@202060	^,
+1	proto:3748	@202107	 (reward type unavailable)
+1	proto:3748	@202145	Green
+2	proto:3748	@202151	Common
+1	proto:3748	@202160	Blue
+1	proto:3748	@202165	Rare
+1	proto:3748	@202172	Gold
+1	proto:3748	@202177	Legendary
+1	proto:3748	@202263	Won: 
+3	proto:600	@202916	Servers.JSON
+5	proto:2721	@203421	#
+2	proto:76	@203761	defer
+2	proto:12301	@203995	Auto Give Up
+1	proto:12301	@204022	Downed! Giving up so Auto Respawn can redeploy you.
+2	proto:12301	@204551	callback
+1	proto:12301	@204587	gui
+1	proto:12301	@204774	Could not trigger the give-up action this life; give up manually.
+3	proto:6396	@205068	Riot Shield
+1	proto:6396	@205123	SRiot Shield
+2	proto:6396	@205240	riot shield
+1	proto:11075	@205464	mouse1release
+1	named:WP	@205693	WP
+1	proto:14881	@206864	Teleport failed
+1	proto:14881	@206897	Looking for a new server...
+1	proto:14881	@207431	Joining server (attempt 
+1	proto:14881	@207462	)...
+1	proto:14881	@207807	Teleport did not respond. Try Join New Server again.
+1	proto:14881	@208156	Could not join a server: 
+1	proto:14881	@208207	No available servers within Max Players. Increase it and try again.
+2	named:DP	@208310	DP
+5	proto:11153	@222379	Status: 
+1	named:ij	@223021	ij
+1	named:XP	@223300	XP
+1	proto:10206	@224068	No rocket weapon available
+1	proto:10206	@224166	Reloading 
+1	proto:10206	@224190	launcher
+1	proto:10206	@224210	Launcher busy
+1	proto:10206	@224321	KillAllVehicles
+7	proto:10206	@224412	Waiting for respawn
+1	proto:10206	@224722	no enemies
+1	proto:10206	@224737	No targets (
+2	proto:10206	@224863	too fast
+2	proto:10206	@224941	check
+1	proto:10206	@224985	Fired at %s · %d studs · %.1fs flight
+3	proto:10206	@225127	blocked
+2	proto:10206	@225191	behind terrain
+1	proto:10206	@225328	No shot (
+1	named:SP	@226507	SP
+1	proto:277	@226995	Weapons: 
+3	proto:12083	@227676	Workspace
+1	proto:12083	@227776	MountType
+14	proto:12083	@227801	UAV
+3	proto:12083	@227829	LargeDrone
+1	proto:12083	@227865	Exploded
+1	proto:12083	@227899	Removing
+2	proto:12083	@227932	CurrentPilot
+3	proto:12083	@227970	Pilot
+1	proto:12083	@228003	Passengers
+3	proto:12853	@228954	normal
+1	proto:12853	@229033	bhop
+1	proto:12853	@229184	minecraft
+10	proto:11525	@229949	Attachment
+1	proto:11525	@229970	NobulemHit
+1	proto:11525	@230050	HitEffectColor
+2	proto:11525	@230105	ParticleEmitter
+1	proto:11525	@230134	rbxassetid://1084991215
+2	proto:12008	@231593	%.1fB
+2	proto:12008	@231664	%.1fM
+2	proto:12008	@231729	%.1fK
+9	proto:7235	@232064	UpperTorso
+2	proto:6359	@233700	Seeker
+1	proto:15159	@235979	%.2f
+1	proto:15159	@236060	Damage Dealt  
+1	proto:15159	@236140	Damage Taken  
+1	proto:15159	@236228	Hits  %s dealt · %s taken
+1	proto:15159	@236360	Kills %s · Deaths %s · K/D %s
+1	proto:15159	@236505	Biggest hit  %s dealt · %s taken
+1	proto:15159	@236670	Last 10s  %s/s out · %s/s in
+3	proto:15159	@236727	%.1f
+1	proto:15159	@236830	Session  %dm %02ds
+1	proto:15159	@236896	TOP ATTACKERS (damage taken)
+1	proto:15159	@236951	TOP VICTIMS (damage dealt)
+1	proto:15159	@237107	No combat logged yet. Hits you deal and take will show up here.
+11	proto:7308	@237299	SmokePart
+6	proto:7308	@237331	SmokePart1
+2	proto:7461	@237550	TKStrafeDistance
+2	proto:7461	@237575	TKStrafeHeight
+2	proto:7461	@237601	TKStrafeMode
+3	proto:7461	@237616	Orbit
+4	proto:7461	@237626	Random
+1	proto:7461	@237877	TKStrafeSpeed
+11	proto:15945	@238231	dead
+1	proto:13041	@239433	 box is missing
+1	proto:13041	@239775	Running the 
+1	proto:13041	@239807	 farm for this objective
+2	proto:6389	@240080	Cannot require a non-RobloxScript module from a RobloxScript
+1	proto:6389	@240170	Requested module experienced an error while loading
+1	proto:6389	@240485	.FireModuleClient
+3	proto:3301	@241032	nobulem/duo
+10	proto:3301	@241047	/
+2	proto:3301	@241060	.json
+1	proto:11159	@241644	StreamerMaskESP
+1	named:rj	@241701	rj
+2	proto:12203	@242243	Waiting until alive and on foot
+2	proto:12203	@242326	Waiting for the carried item to be delivered
+1	proto:12203	@242416	ArmorData
+1	proto:12203	@242431	AutoArmorLoadout
+2	proto:12203	@242450	Current Loadout
+2	proto:12203	@242522	EquippedSlot
+2	proto:12203	@242553	(%d+)$
+1	proto:12203	@242622	ArmorSlot
+2	proto:12203	@242667	Armor
+2	proto:12203	@242711	Empty
+1	proto:12203	@242737	Save armor in loadout 
+2	proto:12203	@242766	 first
+1	proto:12203	@242809	ArmorLoadoutApplied
+3	proto:12203	@242899	Loadout 
+2	proto:12203	@242914	 equipped
+3	proto:12203	@242980	Waiting for your tycoon
+17	proto:12203	@243047	PurchasedObjects
+1	proto:12203	@243098	ArmorLocker
+1	proto:12203	@243139	PromptArmor
+1	proto:12203	@243326	Waiting for your Armor Locker
+1	proto:12203	@243419	AutoArmorVisitLocker
+1	proto:12203	@243532	Waiting near your Armor Locker
+6	proto:12203	@243592	character
+1	proto:12203	@243622	slot
+2	proto:12203	@243629	index
+3	proto:12203	@243637	armor
+2	proto:12203	@243645	locker
+4	proto:12203	@243661	prompt
+2	proto:10230	@272909	Scale Zoom
+1	named:Hj	@273498	Hj
+1	proto:9792	@273973	TKStrafeReturn
+1	proto:7573	@274461	WaterPart
+1	proto:15422	@274774	Glow
+10	proto:6494	@275690	Base Shield
+2	proto:11897	@276045	Owned$
+3	proto:11897	@276073	cost
+3	proto:11897	@276117	needs a 
+1	proto:11897	@276177	owns no UAV
+1	proto:11897	@276345	waiting for Air Parts
+2	proto:12114	@276467	Objects
+1	proto:4262	@276956	Metro
+1	proto:4262	@276964	Pick a station first
+1	proto:4262	@277158	Metro: Unavailable
+1	proto:4262	@277547	Metro: No free station
+1	proto:4262	@277645	Metro: %s cooldown %ds
+1	proto:4262	@277753	Metro: Going to 
+1	proto:4262	@277855	MetroService
+1	proto:4262	@278011	Metro: 
+1	proto:4262	@278056	Metro: Train called
+1	proto:4262	@278412	Metro: Train not seen
+1	proto:4262	@278895	Metro: Boarding %ds
+1	proto:4262	@279040	Metro: Riding to 
+1	proto:4262	@279083	Metro: Missed the train
+1	proto:4262	@279142	Metro: Error
+1	proto:4262	@279163	[Metro] 
+2	proto:8174	@279325	Handle
+2	proto:8174	@279595	AccessoryWeld
+2	proto:8174	@279631	JointInstance
+2	proto:8174	@279891	Weld
+1	proto:8174	@279907	Motor6D
+1	proto:8174	@279926	WeldConstraint
+2	proto:36	@280474	P
+1	proto:36	@280500	\xce
+1	proto:36	@280536	\xda
+1	proto:36	@280575	\x12 \x0b
+1	proto:36	@280619	 χ\x93I
+9	proto:16103	@280988	weapon
+1	proto:16103	@281024	rocket
+1	proto:16103	@281033	guided
+1	proto:16103	@281048	score
+2	proto:16103	@281158	owned
+4	named:n	@281425	n
+1	named:N	@282903	N
+3	proto:4291	@284242	Gunfire
+2	proto:4291	@284679	gunCaster
+2	proto:4291	@284719	ClientValues
+1	named:QP	@285223	QP
+2	proto:8962	@285830	Shirt
+2	proto:8962	@285847	Pants
+2	proto:8962	@285864	ShirtGraphic
+2	proto:8962	@285888	BodyColors
+2	proto:8962	@285910	CharacterMesh
+4	proto:8962	@286499	MeshPart
+2	proto:8962	@286843	Decal
+2	proto:8962	@286860	SpecialMesh
+1	proto:8962	@287144	BodyDepthScale
+1	proto:8962	@287161	BodyHeightScale
+1	proto:8962	@287179	BodyWidthScale
+1	proto:8962	@287196	HeadScale
+1	proto:8962	@287208	BodyProportionScale
+1	proto:8962	@287230	BodyTypeScale
+1	proto:4831	@288452	cframe
+1	proto:4831	@288461	hidden
+2	proto:4831	@288470	velocity
+1	proto:4831	@288504	angular
+3	proto:5308	@288722	giveUp
+2	proto:5308	@288794	EnumItem
+2	proto:5308	@288927	keys
+1	proto:9441	@289141	t0
+1	named:Qj	@290219	Qj
+1	proto:4122	@291961	NameTag
+3	proto:4122	@292006	Rank
+3	proto:4122	@292034	TextLabel
+1	named:lP	@293548	lP
+2	proto:7916	@295153	Off
+4	proto:7916	@295212	TKRampage
+1	proto:7916	@295399	No Target
+1	proto:7916	@295617	Target Loading
+4	proto:7916	@295835	TKPlayerSpectate
+3	proto:7916	@295865	TKSpectate
+1	proto:7916	@296228	TKStreamGuard
+2	proto:7916	@296351	Respawning
+1	proto:7916	@296424	TKStreamKeep
+1	proto:7916	@296491	Target Down
+1	proto:7916	@296618	TKNotifyKill
+1	proto:7916	@296645	Target eliminated
+1	proto:7916	@296759	TKAutoNext
+2	proto:7916	@296884	TKAutoDeselect
+2	proto:7916	@297140	Local Dead
+3	proto:7916	@298014	No Weapon
+1	proto:7916	@298080	TKShieldSpeed
+1	proto:7916	@298179	Breaking Shield
+1	proto:7916	@298318	Shield Rejected
+1	proto:7916	@298444	Void: 
+3	proto:7916	@298534	TKVoidWhileKilling
+1	proto:7916	@298591	TKMaxDistance
+1	proto:7916	@298696	Out Of Range
+1	proto:7916	@298852	TKStrafe
+1	proto:7916	@299098	TKFireSpeed
+1	proto:7916	@299156	TKFireDelay
+2	proto:7916	@299215	Engaging
+1	proto:7916	@299376	Rejected
+1	named:gP	@299454	gP
+1	named:K	@299975	K
+1	proto:14975	@300566	TKAutoEquip
+2	proto:14975	@301150	Recovering Weapon
+4	proto:14975	@301276	Equipping
+3	proto:11684	@302036	MountInfoService
+1	named:sP	@302599	sP
+1	proto:15648	@303304	Shared
+1	proto:15648	@303345	Data
+1	proto:15648	@303385	WarehouseConfig
+2	proto:15011	@304271	value
+5	proto:8044	@304689	Destroyed
+4	proto:8044	@304756	InDrone
+1	proto:8044	@304842	ControlGui
+2	proto:8044	@304985	ControllingLargeDrone
+2	proto:8044	@305603	MountController
+1	named:EP	@306363	EP
+1	named:uP	@308050	uP
+1	named:Q	@308363	Q
+2	proto:6023	@309200	airdrop
+1	proto:539	@309740	HitlogFormat
+1	proto:539	@309829	Prefix
+1	proto:539	@309840	HitlogPrefix
+1	proto:539	@309855	[HIT]
+1	proto:539	@309867	Player Name
+1	proto:539	@309891	Damage
+1	proto:539	@309922	-%.0f
+2	proto:539	@309955	 x
+1	proto:539	@309978	Body Part
+8	proto:539	@310000	Distance
+4	proto:539	@310035	%.0f studs
+1	proto:539	@310094	%.0f HP left
+1	proto:539	@310151	  
+6	proto:15741	@310469	BulletHit
+5	proto:15741	@310620	FireServer
+1	proto:15741	@310772	slack
+1	proto:15741	@310911	[SilentAim DBG] teleport hit %s x%d travel=%.0f
+7	proto:6566	@312131	PersonalFactionData
+7	proto:6566	@312221	PersonalFaction
+2	proto:7998	@313091	Left Leg
+1	proto:7998	@313122	Right Leg
+1	proto:10674	@313667	LeftFoot
+1	proto:3165	@314370	Kill All: %s · %d fired · %d hit · %d down
+2	proto:10647	@314643	Mount
+4	proto:10647	@314661	Base
+2	proto:10647	@314712	Other Vehicles
+1	proto:10647	@314811	TankNames
+2	proto:10647	@314834	Tanks
+1	proto:10647	@314851	HelicopterNames
+2	proto:10647	@314880	Helicopters
+1	proto:10647	@314903	PlaneNames
+3	proto:10647	@314927	Planes
+1	proto:10647	@314945	UAVNames
+1	proto:10647	@314985	HovercraftNames
+1	proto:10647	@315014	Hovercrafts
+1	proto:10647	@315037	shipNames
+2	proto:10647	@315060	Ships
+1	proto:10647	@315077	boatNames
+1	proto:10647	@315117	SubmarineNames
+1	proto:10647	@315145	Submarines
+1	proto:10647	@315167	droneNames
+4	proto:10647	@315191	Drones
+1	proto:12654	@315355	ClickVisual
+1	proto:12654	@315409	Ejection
+1	proto:12654	@315515	ConfigName
+1	proto:12654	@315557	VehicleType
+1	proto:8736	@328590	Ignore
+2	proto:2203	@329021	TouchTransmitter
+1	proto:3379	@329771	Loading the repair zone
+2	proto:3379	@330042	shoot
+1	proto:3379	@330050	zone
+4	proto:3379	@330060	stand
+1	proto:3379	@330071	minHealth
+1	proto:3379	@330083	DuoMinHealth
+1	proto:3379	@330145	Taking fire in 
+3	proto:3379	@330208	 HP)
+1	proto:2466	@330682	machine
+1	proto:2466	@330711	minigun
+1	proto:2466	@330760	coax
+1	proto:2466	@330806	12.7
+1	proto:2466	@330852	7.62
+1	proto:2466	@330898	50 cal
+1	proto:2466	@330947	^mg
+1	proto:2466	@330989	125
+1	proto:2466	@331033	120
+1	proto:2466	@331077	cannon
+1	proto:2466	@331124	main gun
+6	proto:9519	@331464	All
+11	proto:8440	@332029	RPG
+1	proto:8440	@332147	RPG Giver
+1	proto:15547	@333061	#OwnerOnly, #MeshNet
+1	proto:7922	@333529	Protected
+1	proto:7922	@333551	God Mode: 
+1	proto:7922	@333570	Paused
+1	named:xP	@333610	xP
+1	named:PP	@333894	PP
+2	proto:8113	@334464	reloading
+1	named:Dj	@336908	Dj
+3	proto:14051	@340490	VisualRockets
+2	proto:2782	@340788	research
+1	named:nP	@340881	nP
+1	named:mP	@341199	mP
+2	proto:4258	@342226	TKStreamGunfire
+1	named:Mj	@342716	Mj
+2	proto:11053	@345449	ModDetector
+1	proto:11053	@345473	ModDetectorLeaveAlert
+1	proto:11053	@345511	Staff left
+1	proto:11053	@345537	%s (@%s) · %s
+1	proto:202	@346191	Interaction
+1	proto:2423	@347645	Waiting for the hand pump
+1	proto:2423	@347921	Operator
+1	proto:2423	@347976	Hand pumping oil
+1	proto:2423	@348449	Hand pump did not accept you as operator
+1	proto:2423	@348914	Hand pumping oil | $
+1	proto:2423	@348958	 at collector
+1	proto:1514	@349317	nobulem_hitsound
+1	proto:1265	@349559	TKRampagePriority
+2	proto:1265	@349579	Closest
+2	proto:1265	@349596	Lowest Health
+1	proto:1265	@349658	Most Kills
+2	proto:1265	@349681	Kills
+1	proto:1265	@349709	Richest
+6	proto:1265	@349729	Cash
+1	proto:1265	@349838	Farthest
+2	proto:4505	@376543	Turret
+1	named:fP	@376699	fP
+1	proto:6535	@377249	Detonated %d studs away
+3	proto:5616	@377656	Seen
+1	proto:9462	@377856	TKStreamVehicles
+1	proto:9462	@378022	TKStreamMemory
+2	proto:9462	@378234	Last Seen
+2	proto:9462	@378286	Owns 
+1	proto:12186	@378580	No carried item; looking for a pickup
+1	proto:12186	@378776	Carried item disappeared or no longer matches the delivery
+1	proto:12186	@378912	Item no longer carried; looking for a pickup
+2	proto:12186	@379250	Deposit 
+1	proto:12186	@379287	No supported deposit available; check loading, cooldowns and deposit options
+1	proto:12186	@379378	Waiting for an available deposit
+3	proto:12186	@379437	OilBarrel
+1	proto:12186	@379489	No Cash Depot yet; dropping 
+4	proto:12186	@379596	CollectibleService
+2	proto:12186	@379851	Buy the Cash Depot first
+1	proto:12186	@380431	FastDelivery
+8	proto:12186	@380497	lost
+2	proto:12186	@380530	ready
+1	proto:12186	@380584	Delivering 
+7	proto:12186	@380653	carrying
+6	proto:12186	@380667	teleport
+8	proto:12186	@380705	shouldRun
+1	proto:12186	@380809	Deposit travel interrupted; trying another destination
+1	proto:12186	@380878	Delivery interrupted; checking another deposit
+3	proto:12186	@381115	ActionType
+3	proto:12186	@381160	DepositPrompt
+8	proto:12186	@381253	Touch
+1	proto:12186	@381414	Deposit prompt disabled, missing or destination unloaded
+1	proto:12186	@381972	 | +$
+1	proto:12186	@382001	 | stored
+1	proto:12186	@382039	 | sent to factory
+2	proto:12186	@382082	DepositHandlerId
+5	proto:12186	@382103	Collector
+1	proto:12186	@382117	 | added to collector
+1	proto:12186	@382156	Delivered
+7	proto:12186	@382175	: 
+1	proto:12186	@382300	Deposit interaction did not remove the item from inventory
+1	proto:12186	@382377	Deposit refused; keeping the item for retry
+1	named:B	@385029	B
+1	named:t	@385366	t
+1	proto:7349	@402548	Ejected
+1	proto:820	@403327	charged
+1	proto:4461	@403868	loading
+1	proto:4461	@404085	 hp
+1	proto:14684	@404693	Mobile
+2	proto:15984	@404851	Prompt
+1	proto:15984	@404892	Weapon Giver
+1	proto:10907	@405365	RemoteFunction
+1	proto:10907	@405400	remote unavailable
+10	proto:10907	@405454	cancelled
+1	proto:10907	@405495	previous request still pending
+2	proto:10907	@405541	done
+1	proto:10907	@405921	request timed out
+3	proto:4653	@406116	Functionality
+3	proto:4653	@406150	Seats
+6	proto:4653	@406189	TargetPart
+4	proto:4653	@406261	Engine
+3	proto:4653	@406297	DriversSeat
+2	proto:4653	@406396	BoatPivot
+2	proto:8240	@407429	Farming
+1	named:T	@407460	T
+1	named:o	@408408	o
+1	proto:14882	@409606	Airstrike: Pick a type
+1	proto:14882	@409717	Airstrike: %s cooldown %ds
+1	proto:14882	@409819	Airstrike: Need %d munitions (have %d)
+1	proto:14882	@409919	Airstrike: No valid target
+1	proto:14882	@409985	AirstrikeService
+1	proto:14882	@410050	Airstrike: Unavailable
+1	proto:14882	@410240	Airstrike: 
+1	proto:14882	@410258	 on 
+1	proto:14882	@410276	Airstrike
+1	proto:14882	@410291	 called on 
+6	proto:14882	@410319	success
+1	proto:14882	@410385	Airstrike: Refused (
+1	proto:14882	@410416	locked or cooldown
+1	proto:9565	@411404	Airstrike: Cooldown %ds | Munitions %d
+1	proto:9565	@411461	Airstrike: Ready | Munitions 
+2	proto:9565	@411741	Nuke: Cooldown %dm %ds
+1	proto:9565	@411788	Nuke: Ready | Munitions 
+1	proto:9565	@411821	/200
+1	proto:9112	@412088	Friends
+1	proto:9112	@412121	Friend
+2	proto:9112	@412143	Faction
+1	proto:9112	@412639	In Vehicle
+1	proto:9112	@412665	Void
+1	proto:9112	@412732	In Void
+24	proto:12748	@413078	kind
+1	proto:12748	@413175	CanTouch
+1	proto:12748	@413186	CanCollide
+1	named:vj	@414565	vj
+1	proto:13149	@415194	ResearchController
+1	proto:13149	@415216	mountInfo
+1	proto:13149	@415259	upgrades
+4	proto:3290	@415490	VehicleSeat
+4	proto:3290	@415523	Seat
+1	proto:11171	@416784	Grabbing tutorial cash pile
+6	proto:9305	@418632	Plane Workspace
+5	proto:9305	@418650	Helicopter Workspace
+3	proto:9305	@418673	Drone Workspace
+1	proto:9305	@418835	Mid Turret
+1	named:Wj	@419680	Wj
+1	named:kP	@420013	kP
+2	proto:3194	@420656	MountService
+1	proto:3194	@420685	PartsService
+4	proto:3194	@420729	MountInfoController
+2	proto:3194	@420770	OperationService
+1	proto:3194	@420816	LimitedController
+2	proto:3194	@420857	ToolService
+1	proto:16156	@421493	Quest Status: Queued
+1	proto:16156	@421608	Quest Status: Waiting for your character
+1	proto:16156	@421829	Quest Status: Operation service unavailable
+1	proto:16156	@422092	Quest Status: Already completed
+1	proto:16156	@422160	Quest Status: Activating 
+1	proto:16156	@422198	 quest
+1	proto:16156	@422239	Quest Status: Could not activate quest
+3	proto:16156	@422623	Parts Found: %d/%d
+1	proto:16156	@422758	Quest Status: Retrying 
+1	proto:16156	@422835	Quest Status: Failed to collect 
+1	proto:16156	@423529	Quest Status: Parts done - 
+1	proto:16156	@423610	All parts found! 
+2	proto:16156	@423653	.
+1	proto:16156	@423685	Quest Status: Incomplete
+5	proto:988	@424290	model
+1	proto:988	@424298	typeKey
+1	proto:988	@424320	box3dLines
+3	proto:988	@424336	fill
+1	proto:988	@424343	outline
+1	proto:988	@424353	main
+1	proto:988	@424360	box3d
+1	proto:988	@424368	text
+3	proto:988	@424375	arrow
+3	proto:988	@424814	Center
+3	proto:988	@424853	OutlineColor
+4	proto:988	@425289	Triangle
+1	proto:15332	@426895	RaycastResult
+2	proto:15332	@427478	hitPart
+2	proto:15332	@427488	hitPoint
+2	proto:15332	@427540	direction
+2	proto:15332	@427690	Normal
+5	proto:15332	@427706	Material
+1	named:tj	@427788	tj
+1	proto:16295	@428724	Collection
+1	proto:16295	@428770	CollectOperation
+1	proto:16295	@428892	Quest Status: Collecting 
+1	proto:16295	@428958	Collect 
+1	proto:16295	@429398	confirmTimeout
+9	proto:7165	@430159	 · 
+1	proto:7165	@430184	[%s] FEED %s
+1	proto:7165	@430215	%s  %s  %s
+1	proto:7165	@430250	☰ feed
+1	proto:15064	@432122	Equip a gun to apply mods.
+1	proto:15064	@432152	All weapon mods off.
+1	proto:15064	@432235	settings mods only (
+1	proto:15064	@432355	 RPM
+3	proto:15064	@432367	RG_NoRecoil
+3	proto:15064	@432396	RG_RecoilPct
+1	proto:15064	@432421	% recoil
+3	proto:15064	@432441	RG_NoSpread
+3	proto:15064	@432470	RG_SpreadPct
+1	proto:15064	@432495	% spread
+2	proto:15064	@432515	RG_InfAmmo
+1	proto:15064	@432541	inf ammo
+3	proto:14102	@433165	BulletFireSystem
+4	proto:3362	@433530	 Giver
+1	proto:14663	@434367	EnemyArrowColor
+1	proto:11045	@434896	Waiting for the 
+1	proto:11045	@434919	 console
+2	proto:11045	@434956	Launching a 
+1	proto:11045	@435168	Finding the 
+1	proto:11045	@435187	's rockets
+1	proto:11045	@435254	Reloading the 
+1	proto:13853	@436058	RG_RapidFire
+1	proto:13853	@436103	RG_RPM
+1	proto:13853	@436184	v21
+1	proto:13853	@436205	v22
+1	proto:13853	@436313	v17
+1	proto:13853	@436319	v18
+2	proto:13853	@436330	HP
+1	proto:13853	@436473	v20
+5	proto:9823	@436723	Watchlist
+3	proto:9823	@436898	Roblox Staff
+1	proto:9823	@437064	rank lookup failed
+5	proto:9823	@437175	rank
+5	proto:1257	@437674	disabled
+2	proto:1257	@439010	VL_ChargeRate
+2	proto:1257	@439043	VL_CannonRate
+2	proto:1257	@439531	VL_MGRate
+1	proto:1257	@440685	 · %s%s %d RPM · %d shells%s
+1	proto:1257	@440762	 (instant charge)
+2	proto:1257	@440807	 · FIRING
+1	proto:1257	@440912	 · select the railgun
+1	proto:1257	@440944	 · select the main cannon
+1	proto:1257	@441087	click
+1	proto:1257	@441135	right click
+1	proto:1257	@441174	 · %s [%s] %d RPM · %d rounds%s
+1	proto:1257	@441325	 · no machine gun
+1	proto:1257	@441441	 · missile lock%s%s
+1	proto:1257	@441507	 instant
+1	proto:1257	@441547	 any target
+1	proto:1257	@441567	 · no guided missiles
+6	proto:1921	@441865	Any
+1	proto:1921	@441929	OpsFilterAmount
+1	proto:1921	@441950	OpsFilterDistance
+1	proto:1921	@442491	req
+1	proto:14279	@443083	[Auto Repair] 
+1	proto:14279	@443109	Recovered from error
+1	proto:14279	@443154	AutoRepairInterval
+4	proto:14279	@443186	Idle
+1	named:q	@443347	q
+1	proto:13548	@444257	Matches: %d / %d
+1	proto:13548	@444349	%s  [%s]  %s %s%s
+1	proto:13548	@444440	  (done)
+1	proto:13548	@444486	No operations match
+3	proto:9720	@446406	Color3
+1	proto:1905	@446703	Gunner Seat
+1	proto:1905	@446837	Seated elsewhere, leave your seat first
+1	proto:1905	@446998	C-RAM seat taken
+1	proto:1905	@447069	C-RAM seat unavailable (destroyed or disabled)
+2	proto:1905	@447185	Boarding C-RAM gunner seat
+1	named:Zj	@448272	Zj
+2	proto:6859	@452257	health
+1	proto:6859	@452273	lowest
+1	proto:6859	@452289	shots
+1	proto:6859	@452303	since
+1	proto:6859	@452420	 · hit -%d
+1	proto:6859	@452511	 · no damage dealt
+1	proto:13526	@465421	Oil 1
+1	proto:13526	@465462	CB1
+1	proto:13526	@465593	Pump1
+1	proto:6515	@465948	tool
+1	proto:6515	@465963	entry
+2	proto:6515	@465971	acs
+1	proto:6515	@466067	ACS client not found
+1	proto:6515	@466091	executor lacks debug APIs
+1	proto:6515	@466192	weapon layout not recognised
+1	proto:6515	@466262	Ammo
+1	named:Nj	@478465	Nj
+1	proto:9102	@489051	SeenAt
+1	proto:3056	@489908	spot
+2	proto:3056	@489924	y
+1	proto:167	@490733	CramAuraInfiniteDistance
+1	proto:167	@490779	CramAuraRadius
+1	proto:15415	@491288	TKStreamMode
+2	proto:15415	@491303	Smart
+1	proto:15415	@491330	TKStreamParallel
+1	proto:15415	@491368	TKStreamTimeout
+1	proto:15415	@491458	Teleport
+1	proto:15415	@492189	Loading: 
+1	proto:15415	@492218	 +
+1	proto:15415	@492311	TKStreamHeight
+1	proto:14151	@493102	CollectibleController
+1	named:jj	@493477	jj
+1	named:Vj	@494232	Vj
+1	named:zP	@494704	zP
+1	proto:12786	@495422	WeaponStealerSkipOwnTycoon
+1	proto:12786	@495473	Status: Taking 
+1	proto:12786	@495495	...
+1	proto:12786	@495555	Status: Timed out on 
+1	proto:12786	@495617	 not found
+1	proto:12786	@495717	Status: Done
+1	proto:12786	@495754	Weapon Stealer
+1	proto:12786	@495783	Took: 
+1	named:d	@496283	d
+1	named:Gj	@496527	Gj
+1	proto:7095	@496731	DeathScreen
+1	proto:7095	@496745	Bottombar
+1	proto:7095	@496757	Respawn
+1	proto:7095	@496767	Button
+2	proto:6766	@497337	thread
+1	proto:6766	@497656	FireModuleClient clone unavailable
+1	proto:6766	@497701	NobulemACSFireModule
+5	proto:6766	@497744	original
+1	proto:6766	@497755	replacement
+1	proto:6766	@497809	FireModuleClient returned no weapon module
+1	proto:6766	@497878	character changed during ACS recovery
+2	proto:6766	@498026	ACS recovery cancelled
+1	proto:6766	@498320	ACS did not finish restarting
+1	proto:6766	@498476	[War Tycoon] Delta weapon recovery failed: 
+1	proto:13826	@499094	Skins
+2	proto:1659	@499451	PromptPart
+1	proto:5217	@514930	TKBaitDistance
+1	proto:5217	@514967	TKBaitCooldown
+1	proto:5217	@515003	TKBaitTime
+1	proto:1883	@515553	State: 
+2	proto:1883	@515593	Target: 
+1	proto:1883	@515720	Health: %d / %d
+2	proto:1883	@515803	Health: -
+1	proto:1883	@515830	Guard: 
+4	proto:1883	@515977	Range: -
+1	proto:1883	@516013	Range: %d studs
+1	proto:1883	@516162	Intel: Loaded
+1	proto:1883	@516234	live
+1	proto:1883	@516251	now
+2	proto:1883	@516282	s ago
+1	proto:1883	@516309	Intel: %s (%s)
+1	proto:1883	@516433	 | %d studs
+1	proto:1883	@516507	Intel: None
+1	proto:1883	@516545	Target: None
+1	proto:1883	@516594	Guard: -
+1	proto:1883	@516638	Intel: -
+1	proto:1883	@516673	Shots %d | Hits %d | Kills %d
+1	proto:1883	@516749	Damage: %d
+1	proto:1883	@516853	Rampage: %d done | %d left
+1	proto:1883	@516936	Rampage: %d done | nobody left
+1	proto:1883	@517004	Rampage: Off
+1	proto:11320	@517638	TKStreamReturn
+1	proto:2409	@533229	RootPart
+1	proto:2409	@533461	airborne
+3	proto:2932	@533980	the helper is on your team
+5	proto:2932	@534091	victim
+2	proto:2932	@534122	keepDowned
+1	proto:2932	@534427	Waiting for the revive prompt
+1	proto:2932	@534567	Reviving 
+1	proto:2932	@534904	Waiting for the helper's spawn protection to end
+3	proto:2932	@534999	Waiting for the helper in the field
+4	proto:2932	@535145	Rocketing 
+1	proto:2932	@535162	 to down them
+1	named:Pj	@535211	Pj
+2	proto:15337	@536025	status
+1	proto:15337	@536099	=
+1	proto:15337	@536151	;
+3	proto:10383	@536451	Misc
+2	proto:10383	@536490	Turrets
+1	proto:5811	@537197	Airdrop: Pick a vehicle
+1	proto:5811	@537294	Airdrop: Cooldown %ds
+1	proto:5811	@537366	Airdrop: Need 10 munitions
+1	proto:5811	@537467	Me
+1	proto:5811	@537478	Airstrike Target
+2	proto:5811	@537553	Mouse
+1	proto:5811	@537687	Airdrop: No drop point
+1	proto:5811	@537728	AirdropVehicleService
+1	proto:5811	@537777	Airdrop: Unavailable
+2	proto:5811	@537912	Airdrop: 
+1	proto:5811	@538069	 incoming
+1	proto:5811	@538097	Airdrop: Refused (
+1	proto:613	@539835	Swapping
+2	proto:613	@539965	SequenceNum
+4	proto:8232	@541690	DepotStation1
+1	proto:7170	@542028	ActiveVelocity
+1	proto:7170	@542045	CloseVelocity
+1	proto:7170	@542061	CruiseVelocity
+1	proto:7170	@542078	MaxVelocity
+2	proto:10903	@542781	shielded
+1	proto:8166	@543088	DownedUI
+1	proto:8166	@543286	give
+1	named:mj	@543538	mj
+1	proto:8527	@544170	NoMovement
+3	proto:4900	@544329	FieldOfView
+20	proto:2553	@545059	munition
+1	proto:2553	@545070	Waiting for munition data
+10	proto:2553	@545132	MunitionBackpack
+1	proto:2553	@545194	MunitionCarryHop
+1	proto:2553	@545307	MunitionStoreAt
+1	proto:2553	@545799	Stored 
+1	proto:2553	@545813	 | Session: 
+1	proto:2553	@545847	 | Total: 
+1	proto:2553	@546092	Recovering dropped backpack
+1	proto:2553	@546227	Waiting for an unshielded enemy Munition Factory
+1	proto:2553	@546320	MunitionStealer
+1	proto:2553	@546383	Steal Munitions
+1	proto:2553	@546422	Travelling to 
+1	proto:2553	@546657	Factory travel interrupted
+1	proto:2553	@546881	Steal prompt did not load
+1	proto:2553	@546990	MunitionService
+1	proto:2553	@547069	Munition service unavailable
+1	proto:2553	@547147	MunitionStealInterval
+2	proto:2553	@547277	Stealing from 
+1	proto:2553	@547619	 | Backpack: 
+1	proto:2553	@547639	/25
+1	proto:2553	@547886	Factory gave no munitions; trying another
+1	proto:11182	@549139	Claim a base first
+1	proto:11182	@549205	Buy or stream in your C-RAM
+2	proto:11182	@549304	Turret remotes unavailable
+6	proto:11182	@549580	Broken
+1	proto:11182	@549969	CramAuraRateMult
+1	proto:11182	@549997	CramAuraRPM
+1	proto:11182	@550203	C-RAM destroyed or not streamed in
+1	proto:11182	@550252	Firing at 
+1	proto:11182	@550297	 shots
+1	proto:11182	@550321	No enemies in range or in line of sight
+1	proto:2531	@550579	UserInputType
+2	proto:2531	@550621	UserInputState
+1	proto:2531	@550638	KeyCode
+1	named:jP	@551348	jP
+1	proto:9101	@553035	Teammates
+1	proto:9101	@553048	Enemies
+1	proto:9101	@553123	Only In Vehicles
+2	proto:9101	@553304	Visibility
+1	proto:9101	@553781	Team Color
+1	proto:9101	@553985	Display Name
+1	proto:9101	@554038	Both
+1	proto:9101	@554330	DOWNED
+2	proto:9101	@554363	ForceFieldCustom
+2	proto:9101	@554395	PROTECTED
+1	proto:9101	@554521	IN DRONE
+2	proto:9101	@554567	R
+2	proto:9101	@554578	Rebirths
+1	proto:9101	@554600	K/D
+2	proto:9101	@554628	%d / %d
+1	proto:9101	@554655	Deaths
+2	proto:9101	@554693	$
+1	proto:9101	@554954	DeviceType
+1	named:Bj	@555141	Bj
+3	proto:16147	@555743	Spawn
+1	proto:16147	@555812	no 
+1	proto:16147	@555830	 spawner in your base
+3	proto:16147	@555883	no character
+3	proto:16147	@556274	spawn of 
+3	proto:16147	@556295	 was not confirmed
+1	proto:16338	@557843	TKHitPart
+1	proto:7851	@558641	Low Health
+1	proto:7851	@558701	Best Bone
+2	proto:7851	@558851	Players
+1	proto:7851	@558864	Vehicles
+1	proto:7851	@558878	APCs
+3	proto:7851	@559471	Vehicle Workspace
+3	proto:7851	@559509	Hovercraft Workspace
+3	proto:7851	@559560	Tank Workspace
+1	proto:7851	@559699	Gunship Workspace
+2	proto:7851	@559747	Boat Workspace
+2	proto:7851	@559782	Submarine Workspace
+1	proto:7851	@561892	retryAt
+4	proto:12292	@564791	nobulem.wtf
+4	proto:12292	@564826	BigIcon
+4	proto:12292	@564834	rbxassetid://138831083704120
+1	proto:14804	@566590	TurretBulletHit
+1	proto:14804	@566887	KillMoney
+3	proto:14804	@566922	RemoteEvent
+1	proto:14804	@566967	KillSoundEnabled
+1	proto:14804	@567006	KillSoundSelect
+1	proto:14804	@567024	Call of Duty
+2	proto:14804	@567045	HitSoundVolume
+9	proto:14804	@567082	kill
+4	proto:10998	@568801	Tank
+9	proto:10998	@568808	Hovercraft
+1	proto:10998	@568923	Obstacle
+1	proto:10998	@569067	AlreadyHit
+1	proto:10998	@569131	ObstaclePowerRequirement
+1	proto:10998	@569430	Looking for obstacles (area 
+1	proto:10998	@570105	ObstacleRemotes
+1	proto:10998	@570160	HitObstacleRemote
+1	proto:10998	@570201	obstacle remote missing
+1	proto:10998	@570251	Knocking over 
+2	proto:12950	@570871	Partner: 
+2	proto:12950	@570921	online
+2	proto:12950	@570937	offline
+1	proto:12950	@570991	Operation: 
+1	proto:12950	@571012	 (progress shows on the quest account)
+1	proto:12950	@571287	Downed, waiting to be revived
+1	proto:12950	@571613	Standing by: 
+1	proto:12950	@571643	quest account is working alone
+2	proto:12950	@571706	Waiting for 
+1	proto:12950	@571726	Pick the quest account as partner
+1	proto:12950	@571837	helper
+1	named:v	@571870	v
+1	named:Oj	@572274	Oj
+1	proto:13033	@572783	AllPlayerMounts
+1	named:qP	@573125	qP
+1	named:dj	@573725	dj
+1	proto:5056	@574665	hadValue
+1	proto:6529	@575435	Spectating
+1	proto:6529	@575496	Waiting for player to load or respawn
+1	proto:6529	@575537	Select a player to spectate
+1	proto:8529	@575920	TycoonTurnLimit
+1	proto:14190	@576822	Stages
+1	proto:14190	@576858	Stage0
+1	proto:14190	@576946	ProximityPart
+1	proto:2754	@577969	No unlocked vehicles yet. New unlocks appear automatically.
+1	proto:2754	@578039	 unlocked vehicles. Uses your base spawn pads.
+1	named:Xj	@578101	Xj
+4	proto:12070	@579495	Shield
+3	proto:12070	@579537	Dome
+1	proto:12070	@579599	Active
+4	proto:12070	@580309	BoolValue
+1	named:GP	@580825	GP
+6	proto:1757	@581693	idle
+1	proto:1757	@581732	ragebot • locked 
+1	proto:1757	@581782	ragebot • searching
+1	proto:1757	@581840	  +
+1	proto:1757	@581855	 active
+3	proto:1757	@581960	TextTransparency
+1	proto:9690	@582875	Water
+1	proto:13288	@583823	capture point not found
+1	proto:13288	@584075	Standing on the capture point (held by 
+1	proto:13288	@584124	nobody
+2	proto:1800	@584714	Dyno_Enable
+1	proto:1800	@584771	[Vehicle tuning] 
+5	proto:8760	@585094	Operations
+1	proto:8760	@585107	This executor has no file access or HTTP requests, so the two accounts cannot coordinate.
+1	proto:8760	@585282	nobulem
+1	proto:8760	@585750	Retrying after error
+1	proto:8760	@585779	[Operations Duo] 
+1	named:J	@585867	J
+2	proto:16231	@587181	Pickup 
+1	proto:16231	@587503	AirDropMaxAttempts
+1	proto:16231	@587799	Pickup prompt missing or target unloaded
+1	proto:16231	@587871	Collecting 
+1	proto:16231	@588091	Pickup travel interrupted; item not confirmed
+1	proto:16231	@588463	Pickup prompt did not become ready
+1	proto:16231	@588692	Pickup not confirmed in carried inventory
+1	proto:16231	@588779	Pickup unconfirmed; target cooling down
+1	proto:1246	@589644	TycoonFloor
+1	proto:826	@590528	NUKE [%d studs from impact]
+1	proto:826	@590793	Escaped the blast radius
+1	proto:826	@590975	Nuke: Missile in flight
+1	proto:826	@591034	Nuke: Launched by 
+1	proto:826	@591098	NukeCooldown
+1	proto:826	@591197	Nuke: Silo cooldown %dm %ds
+1	proto:826	@591249	Nuke: Silo ready
+1	named:Z	@592234	Z
+1	proto:10	@592883	[War Tycoon worker] 
+2	proto:10	@592957	delay
+1	named:f	@593463	f
+1	proto:4818	@594514	HitLogsEnabled
+1	proto:4818	@594558	HitlogColor
+1	proto:4818	@594606	HitChamsEnabled
+2	proto:5912	@596577	Modules
+2	proto:5912	@596603	Tables
+1	proto:330	@596827	CoreGui
+1	proto:330	@596853	RobloxPromptGui
+1	proto:330	@596903	promptOverlay
+1	proto:330	@596946	ErrorPrompt
+1	proto:16359	@597220	does not own a 
+2	proto:16359	@597282	owns no 
+1	proto:16359	@597565	not enough Parts for a 
+1	proto:13212	@598102	TKRampageCooldown
+2	proto:13212	@598129	TKRampageSkipProtected
+1	proto:13212	@598162	TKRampageUnloaded
+1	named:Tj	@598853	Tj
+1	named:JP	@599069	JP
+2	proto:14546	@613787	Per Shot
+1	proto:7244	@614007	TKVoidType
+1	proto:7244	@614036	Bait
+1	proto:7244	@614093	Vertical
+2	proto:7244	@614128	TKVoidOffset
+1	proto:2805	@615062	Texture
+1	proto:2805	@615084	PrimaryCamo
+1	proto:2805	@615108	SecondaryCamo
+1	proto:2805	@615196	ColorGroup
+1	named:c	@615572	c
+1	proto:16167	@616188	[Farming] 
+1	proto:11881	@621473	character unavailable
+2	proto:9086	@622173	Boat
+1	proto:9086	@622185	Hover
+1	proto:2228	@622398	Engine error: 
+1	proto:2228	@622427	[Weapon Engine] 
+2	proto:2644	@622615	CashPile
+2	proto:2644	@622670	OwnerUserId
+1	proto:5295	@623131	Reward: None
+1	proto:5295	@623203	Reward: 
+1	proto:5295	@623256	 (done)
+1	proto:5295	@623287	 | ends in %dd
+1	proto:5295	@623568	locked
+12	proto:5295	@623620	duo
+1	proto:5295	@623627	solo
+1	proto:5295	@623648	%d. %s: %d/%d [%s]
+3	proto:6552	@624742	grenade
+1	proto:6552	@624888	needs a Frag, Stick or Sticky Grenade Giver in your base
+1	proto:6552	@625273	 to respawn
+1	proto:6552	@625327	Grenades reloading
+1	proto:6552	@625374	Grenading 
+1	proto:6552	@626057	Finding the gun's muzzle
+1	proto:6552	@626372	no dry land in the boat's arc
+1	proto:6552	@626625	Waiting for the helper on the gun line
+1	proto:6552	@626777	Firing %s at %s from %d studs (%d HP)
+4	proto:7372	@627568	Auto
+1	named:tP	@627652	tP
+1	named:YP	@628252	YP
+6	proto:8291	@629428	 | 
+1	proto:8291	@629454	 purchases | $
+1	proto:8291	@629493	 spent | 
+7	proto:13334	@631770	capture
+1	proto:13334	@631839	Capture Status: Queued (farming active)
+2	proto:13334	@631984	\n
+2	proto:13334	@632116	preempted
+1	proto:13334	@632142	Capture Status: Preempted - retrying
+4	proto:13334	@632296	Auto Capture Point
+1	proto:13334	@632341	Point captured - staying at the point
+1	proto:13334	@632382	Point captured - returned to your position
+3	proto:13334	@632439	already
+1	proto:13334	@632502	Point is already held by your team
+3	proto:13334	@632551	timeout
+1	proto:13334	@632627	Capture timed out - point contested?
+3	proto:13334	@632678	died
+1	proto:13334	@632751	Died while capturing
+2	proto:13334	@632905	respawned
+2	proto:13334	@632922	no-point
+4	proto:13334	@632938	no-character
+1	proto:13334	@633190	Guarding point
+1	proto:12421	@634214	NobulemWeaponGlow
+1	proto:6473	@634709	Trail
+3	proto:6473	@634726	Beam
+1	proto:6473	@634742	Smoke
+1	proto:6473	@634775	Sparkles
+1	proto:6473	@634795	PostEffect
+2	proto:6473	@634823	Enabled
+5	proto:6473	@634839	graphics
+1	named:X	@634867	X
+1	proto:9512	@636730	SK_Primary
+1	proto:9512	@636762	SK_Link
+1	proto:9512	@636785	SK_Secondary
+1	proto:5318	@637924	 that costs Parts
+1	proto:5318	@637965	Waiting for %s Parts (%d of %d for the cheapest %s)
+1	proto:5318	@638206	Spent %d Parts spawning %s
+2	proto:3603	@638589	launcher gone
+6	proto:3603	@638715	not streamed in
+1	proto:3603	@638865	rocket controller missing
+1	proto:3603	@639082	could not equip
+2	proto:3603	@639184	no aim point
+2	proto:3603	@639315	too close
+2	proto:3603	@639401	out of range
+1	proto:3603	@640199	Origin
+9	proto:3603	@640240	Rocket
+1	proto:3603	@640249	RocketName
+1	proto:3603	@640292	Weapon
+1	proto:3603	@640301	PlrFired
+1	proto:3603	@640402	fire rejected
+4	proto:14020	@641476	Name
+1	proto:14020	@641483	Live
+1	proto:14020	@641490	Wide
+1	proto:14020	@641754	Around 
+1	proto:14020	@641818	TKStreamSweep
+1	proto:14020	@641980	Sweep 
+1	proto:14020	@642057	Sweep Grid 
+1	proto:8226	@643060	Waiting for the loadout menu to close
+1	proto:8226	@643136	AutoWeaponLoadout
+1	proto:8226	@643156	Loadout 1
+1	proto:8226	@643208	LoadoutData
+1	proto:8226	@643254	LoadoutSlot
+1	proto:8226	@643301	Waiting for loadout data
+1	proto:8226	@643362	LoadoutSlotOwned
+1	proto:8226	@643423	 is locked
+2	proto:8226	@643495	ToolSlot
+1	proto:8226	@643543	Owned
+1	proto:8226	@643677	Save weapons in loadout 
+1	proto:8226	@643851	key
+1	proto:8226	@643857	failures
+1	proto:8226	@643983	Could not equip loadout 
+1	proto:8226	@644014	, retrying after respawn
+1	proto:8226	@644319	GunsLocker
+1	proto:8226	@644542	Waiting for your Weapon Locker
+1	proto:8226	@644636	AutoWeaponVisitLocker
+1	proto:8226	@644751	Waiting near your Weapon Locker
+4	proto:8226	@644850	weapons
+1	proto:8226	@644860	missing
+1	proto:8226	@644870	life
+1	proto:31	@646103	[War Tycoon UI] 
+3	proto:6615	@646608	OnVehicleType
+2	proto:6615	@646624	FromVehicleType
+2	proto:6615	@646642	FromVehicleId
+3	proto:6615	@646658	ItemType
+1	proto:6615	@646669	FromWeaponType
+1	proto:6615	@646697	WithinDistance
+1	named:W	@646928	W
+5	proto:14144	@647741	Mode
+2	proto:14144	@647759	MinZoom
+2	proto:14144	@647791	MaxZoom
+2	proto:14144	@647823	MouseBehavior
+2	proto:14144	@647853	FOV
+2	proto:14144	@649562	NobulemStrafeThirdPerson
+1	proto:8659	@652405	BSpeed
+1	proto:8659	@652421	Magnitude
+1	proto:8659	@652463	MaxSpread
+1	proto:8659	@652485	MaxRecoilPower
+1	proto:8659	@652596	packed
+1	proto:8659	@652605	unit
+1	proto:16161	@652795	Client
+1	proto:16161	@652842	Views
+1	proto:16161	@652850	HUD
+1	proto:16161	@652856	Map
+1	proto:12812	@653164	VL_TraverseMult
+1	named:OP	@653286	OP
+1	proto:6671	@654105	timed out
+1	proto:1894	@654622	enabled
+1	proto:1894	@655225	SeatWeld
+1	named:L	@667358	L
+1	proto:4347	@668001	[^,%s]+
+1	proto:9642	@668146	Repair Status: 
+1	named:G	@668185	G
+1	proto:2668	@669202	Repairs Done: 
+1	proto:2668	@669251	Spent On Repairs: $
+2	proto:7316	@682032	mark
+3	proto:11227	@683338	Equip
+2	proto:11227	@683730	FireTurret
+2	proto:11227	@684042	RegisterTurretHit
+2	proto:11227	@684285	SendAFK
+1	proto:11227	@684435	FDMG
+1	proto:11227	@684572	SuffocatePlayer
+1	proto:14213	@685177	^oil %d+$
+1	proto:14213	@685206	^pump%s*%d+$
+1	proto:14213	@685238	^large oil %d+$
+1	proto:14213	@685273	^oil drill %d+$
+1	proto:14213	@685308	^oil derrick machine %d+$
+1	proto:14213	@685348	speedy oil extractor
+1	proto:1645	@685560	%d hr %d min
+1	proto:1645	@685623	%d min %d sec
+1	proto:1645	@685675	%d sec
+1	proto:5088	@685817	Worker error: 
+1	named:nj	@686077	nj
+1	named:Ej	@686489	Ej
+1	proto:7853	@687123	Weapon: equip a gun / select a cannon
+1	proto:7853	@687177	Weapon: 
+1	proto:1996	@690104	upgrade
+1	proto:1996	@690114	display
+1	proto:1996	@690141	stage
+2	proto:8890	@693143	Cars
+2	proto:8890	@693296	Boats
+1	proto:8890	@694639	IsVehicle
+1	proto:8890	@694666	DisplayName
+1	proto:8890	@694693	TargetType
+1	proto:13279	@695387	IsUsed
+1	proto:13279	@695469	CollectibleTypes
+1	proto:13279	@695688	CollectibleStore
+3	proto:13279	@695724	factory
+1	proto:13279	@695768	AllowWarehouseStore
+1	proto:13279	@695817	AllowFactoryDeposit
+1	proto:13279	@695892	Munitions
+3	proto:13279	@695908	MunitionSellForCash
+1	proto:13279	@695976	TycoonOwned
+1	proto:13279	@696253	inst
+1	proto:13279	@696280	action
+1	proto:13279	@696289	storage
+2	proto:6034	@697028	VehicleGunRapidFire
+1	proto:6034	@697057	VehicleGunFireRateMult
+2	proto:6034	@697098	BulletSpread
+2	proto:6034	@697115	VehicleGunNoSpread
+1	proto:6034	@697142	LockOnTime
+1	proto:6034	@697157	VehicleGunInstantLock
+1	proto:6034	@697322	VehicleGunNoOverheat
+3	proto:11195	@698833	down
+1	proto:11195	@699023	Downed 
+1	proto:11195	@699113	Hit %s -%d
+1	proto:11195	@699178	Missed 
+1	proto:13317	@700744	CastAimRay
+1	proto:765	@702772	off
+1	proto:765	@702809	stopped
+1	proto:8045	@703544	Flag
+1	proto:14379	@703950	Banking vehicle time
+1	proto:3435	@706255	EnemyBoxFillColor
+2	proto:3435	@706455	barBack
+1	proto:3435	@706506	bar
+1	proto:3435	@706719	EnemyNameColor
+3	proto:3435	@707023	distance
+1	proto:3435	@707128	tag
+2	proto:3435	@707254	Top
+2	proto:3435	@707304	Middle
+1	proto:3435	@707372	tracer
+1	proto:3435	@707400	EnemyTracerColor
+1	proto:1960	@708430	Delorean
+1	named:x	@709677	x
+2	proto:15092	@710500	PlayerScripts
+1	proto:15092	@710548	PlayerModule
+1	proto:109	@712233	^%x+$
+1	proto:8934	@713751	SeatPart
+1	proto:3092	@714569	GlobalShadows
+1	proto:3092	@714656	QualityLevel
+1	proto:3092	@714763	Graphics quality controls unavailable
+1	proto:3092	@715010	ParticleEmitter, Trail, Beam, Smoke, Fire, Sparkles, PostEffect
+1	proto:15109	@715638	pellets
+1	proto:15109	@715666	rpm
+1	proto:15109	@715672	class
+1	proto:15109	@715694	perBullet
+1	proto:4169	@715865	%.1fT
+1	proto:4597	@716653	MunitionExcludePlayers
+2	proto:4597	@716868	Munition Factory
+1	proto:4597	@716982	MunitionSkipShielded
+2	proto:4597	@717029	ShieldActive
+1	proto:4597	@717065	MunitionSkipTeammates
+1	proto:4597	@717175	MunitionSkipFriends
+1	proto:4597	@717472	base
+3	proto:5420	@717870	BaseService
+1	proto:7153	@718508	plain
+1	proto:7153	@718516	rich
+1	proto:3636	@719115	msg
+1	proto:3636	@719148	Url
+1	proto:3636	@719154	Method
+1	proto:3636	@719161	POST
+1	proto:3636	@719189	Headers
+1	proto:3636	@719199	Content-Type
+1	proto:3636	@719215	application/json
+1	proto:3636	@719235	X-Nobulem-Key
+1	proto:9846	@721022	Pump Multiplier: Buy the hand pump first
+1	proto:9846	@721114	Pump Multiplier: Maxed (x1.5)
+1	proto:9846	@721186	Pump Multiplier: Level %d/10 | Next $%s
+1	proto:9846	@721472	PumpMultiplier
+1	named:KP	@722203	KP
+2	proto:2347	@723390	Scoped
+1	proto:2347	@723438	Zoomed
+1	proto:2347	@723563	Aiming
+1	proto:520	@724002	Broken: %d | Damaged: %d
+1	proto:520	@724127	Broken objects are filtered out
+1	proto:520	@724162	Nothing to repair
+1	proto:520	@724208	AutoRepairReserve
+1	proto:520	@724233	AutoRepairMaxCost
+1	proto:520	@724262	AutoRepairSpacing
+1	proto:520	@724319	AutoRepairBatch
+2	proto:520	@724404	has no repair prompt yet
+1	proto:520	@724527	is over the cost limit
+1	proto:520	@724577	costs more than you can spend
+1	proto:520	@724722	%s %s ($%s spendable)
+1	proto:520	@724769	cannot be repaired
+1	proto:520	@724848	Cooling down (%ds)
+1	proto:520	@724930	 objects
+1	proto:520	@724952	Repairing %s ($%s)
+1	proto:520	@725206	Repaired %s
+1	proto:520	@725229	AutoRepairNotify
+1	proto:520	@725267	Auto Repair
+1	proto:520	@725302	Repaired %s for $%s
+1	proto:520	@725416	AutoRepairWalk
+1	proto:520	@725551	Server refused %s; retrying
+1	named:I	@726603	I
+3	proto:13090	@727368	Silent
+6	proto:13090	@727689	Center of Screen
+1	proto:6843	@788765	Research Status: Waiting for game
+1	proto:6843	@788906	Research Status: War Lab locked
+1	proto:6843	@788951	Next Action: Buy the Lab Terminal Screen
+1	proto:6843	@789264	Research Status: %d active, %d points
+1	proto:6843	@789372	Next Action: Need %d points for %s %s
+1	proto:6843	@789461	Next Action: Nothing left to research
+1	proto:6843	@789528	Next Action: Researching %s %s (%d -> %d)
+1	proto:6843	@789779	Next Action: Skipped 
+1	named:Lj	@790294	Lj
+2	named:Lj	@790445	LPH:
+1	named:Lj	@790607	[:][^%d%D]-([0-9]+)[^%a%A]*[\n\r:][^%d%D]?
+1	proto:13018	@790968	Quest Status: Waiting for the carried item to be delivered
+1	proto:13018	@791084	Quest Status: Waiting for collectible inventory
+1	proto:13018	@791214	Quest Status: Waiting for a crashed drone
+1	proto:13018	@791286	Quest Status: Collecting a crashed drone
+3	proto:4573	@791546	unloaded
+1	proto:4573	@791613	in vehicle
+1	proto:4573	@791680	firing
+1	proto:594	@792481	Vector2
+1	proto:594	@792975	Hexagon
+1	proto:594	@793152	Octagon
+1	proto:594	@793240	Pentagon
+1	proto:594	@793329	Dot Circle
+1	proto:4500	@793638	^Button
+1	proto:4500	@793669	^DPad
+1	proto:4500	@793698	^Thumbstick
+1	named:V	@794237	V
+1	named:E	@794572	E
+1	proto:15218	@795594	Waiting for the helper's vehicle next to the 
+1	proto:15218	@795971	Target has no parts yet
+1	proto:15218	@796069	) from the 
+2	proto:5767	@796509	RShieldArmor
+1	named:RP	@812214	RP
+1	named:zj	@812653	zj
+1	proto:10681	@815598	 · +$%s
+1	proto:10681	@815637	[%s] KILL%s
+2	proto:10681	@815667	%s  %s%s
+1	proto:10681	@815701	☠ Kill
+1	proto:6337	@816170	Loading cash collector
+1	proto:6337	@816416	Waiting for cash collector
+1	proto:16260	@820710	no UAV Control Center in your base
+1	proto:14637	@824613	IsLargeDrone
+1	proto:14637	@824700	PartCost
+1	proto:14637	@824717	resource
+1	proto:14637	@824747	PartResourceType
+1	proto:4303	@825106	Javelin
+1	proto:4303	@825122	Explosive
+1	proto:4303	@825145	RG_FullAuto
+1	proto:4303	@825277	ChangeFiremode
+1	proto:4303	@825382	AimInaccuracyStepAmount
+1	proto:4303	@825422	WalkMultiplier
+1	proto:4303	@825518	RecoilPowerStepAmount
+1	proto:4303	@825556	RecoilPunch
+1	proto:4303	@825584	SwayBase
+1	proto:4303	@825603	RG_NoSway
+2	proto:4303	@825639	Cooldown
+1	proto:4303	@825664	RG_NoCooldown
+2	proto:4303	@825722	EquipDelay
+1	proto:4303	@825745	RG_InstantEquip
+2	proto:4303	@825819	RG_FastReload
+1	proto:4303	@825891	ReloadAnim
+1	named:p	@825980	p
+1	proto:15501	@828213	MasterVolume
+3	proto:15501	@828230	audio
+1	proto:15501	@828268	Audio mute unavailable
+1	proto:15501	@828476	Focused
+1	proto:15501	@828487	Background
+1	proto:15501	@828520	3D off
+1	proto:15501	@828530	3D on
+1	proto:15501	@828582	 FPS cap
+1	proto:15501	@828627	Low graphics
+1	proto:15501	@828669	Muted
+1	proto:15501	@828690	render
+1	proto:15501	@828699	fps
+2	proto:9606	@830570	AFKDetection
+2	proto:3183	@831289	BatteryPercent
+2	proto:8472	@887828	[%w_]
+1	named:u	@889246	u
+1	proto:591	@889431	AutoSkipTutorials
+1	proto:591	@889474	AutoPressTutorialButtons
+1	proto:7800	@889662	CashToCollect
+1	proto:8514	@890018	 · last hit by 
+1	proto:8514	@890047	 (likely)
+1	proto:8514	@890074	[%s] DIED%s
+1	proto:8514	@890138	☠ You died
+1	named:z	@890797	z
+1	proto:4858	@903605	config
+1	proto:13889	@903805	HitlogPosition
+1	proto:13889	@903822	Under Crosshair
+1	proto:13889	@903842	Top Left
+1	named:hP	@920372	hP
+1	proto:2306	@921137	DroneControllerSeat
+2	proto:13768	@921367	(none)
+2	proto:13768	@921386	(loading)
+1	proto:5272	@921683	Ragebot • 
+1	proto:341	@923706	TutorialController
+2	proto:341	@924027	BuggyCashRun
+2	proto:341	@924047	TutorialCashRun
+1	proto:341	@924071	AutoCompleteTycoon
+2	proto:341	@924185	^TutorialCash%d+$
+2	proto:341	@924239	getthreadidentity
+2	proto:341	@924264	getidentity
+2	proto:341	@924281	setthreadidentity
+2	proto:341	@924306	setidentity
+1	proto:341	@924443	Skip
+3	proto:2998	@926303	mount
+3	proto:2998	@926530	 by hand
+3	proto:2998	@926709	Grenade
+1	proto:2998	@926874	unknown vehicle 
+1	named:_j	@927554	_j
+2	proto:13142	@928714	could not get in the 
+1	proto:1571	@928921	TKMaxShots
+1	proto:1571	@928941	TKKillMethod
+2	proto:1571	@928956	Until Dead
+1	proto:1571	@929023	Single
+1	proto:1571	@929210	Overkill
+1	proto:14645	@929540	CramAuraEnabled
+1	proto:14645	@929746	[C-RAM Defense] 
+1	proto:611	@930117	FPS cap unsupported by this executor
+1	proto:611	@930558	Executor rejected FPS cap
+1	proto:4819	@930949	Checking point
+1	proto:4819	@931516	cf
+1	proto:4819	@932472	Captured
+1	proto:4819	@932540	Capturing (contested?)
+2	proto:4819	@932568	Capturing
+1	proto:4819	@932625	Timed out
+1	proto:3411	@934911	TKStreamLoad
+1	proto:3411	@935015	TKStreamNear
+1	proto:12721	@940366	MobileControls
+1	proto:12721	@940397	Fire2
+1	proto:2225	@941640	Interior
+2	proto:2225	@941678	DriveSeat
+1	proto:2225	@941994	PilotSeat
+1	named:ZP	@943963	ZP
+2	proto:1824	@945244	BrandService
+1	proto:1824	@945342	Quests: Data unavailable
+1	proto:1824	@945581	ClaimReward
+1	proto:1824	@945639	Quest Reward
+1	proto:1824	@945654	Claimed 
+1	proto:1824	@945781	Quests: %d claimed | %d in progress | %d done
+1	proto:1824	@945866	Quests: Error - retrying
+1	proto:1824	@945899	[Rewards/quests] 
+2	proto:15784	@946548	 Rocket
+2	proto:15784	@946611	 G-Rocket
+1	proto:15784	@946670	RPG Rocket
+3	proto:15784	@946824	G-Rocket
+3	proto:15784	@946844	TV-Rocket
+1	proto:15784	@946909	TV Rockets
+1	proto:15784	@947229	 Rocket H
+1	proto:15784	@947269	 G-Rocket H
+11	proto:15885	@949111	repair
+1	proto:15885	@949403	Walking to 
+1	proto:15885	@949475	Repair 
+1	proto:15885	@949822	AutoRepairReturn
+1	proto:8873	@950289	AutoStealOnSpawn
+1	proto:8873	@950355	WeaponStealerList
+1	proto:6608	@951415	FindFirstChild
+1	proto:6608	@951541	WaitForChild
+2	proto:6608	@951572	Attachments
+1	proto:979	@953056	Claim a base before spawning vehicles.
+1	proto:979	@953225	This vehicle is no longer unlocked.
+1	proto:979	@953322	Not enough parts to spawn 
+1	proto:979	@953428	Spawn requested: 
+1	proto:979	@953452	. Check your base spawn pad and game notifications.
+1	proto:979	@953560	Spawn cancelled.
+1	proto:979	@953597	Spawn failed. Refresh vehicles and try again.
+1	named:r	@953714	r
+1	named:gj	@954106	gj
+1	proto:3656	@954427	Parts
+1	named:C	@955652	C
+1	proto:3843	@956684	trigger
+1	proto:3843	@956694	switch
+1	proto:3843	@956703	cap
+1	named:uj	@958102	uj
+2	proto:9616	@959276	HP %.0f
+1	proto:9616	@959357	[%s] DEALT +%.0f to %s%s
+2	proto:9616	@959404	%s  %s  %s%s
+1	proto:9616	@959452	▲ +%.0f
+1	proto:14285	@961138	ItemPriority
+2	proto:14285	@961153	Economy Boosts First
+1	proto:14285	@961188	BuffsFirstWhileFarming
+1	proto:14285	@961226	BarrelAutofarm
+1	proto:14285	@961243	CrateStealerToggle
+1	proto:14285	@961264	CrashedDroneAutofarm
+1	proto:14285	@961287	AirDropAutofarm
+1	proto:14285	@961446	ButtonType
+1	proto:14285	@961485	Price
+1	proto:14285	@961512	RebirthRequirement
+2	proto:14285	@961601	Rebirth
+1	proto:14285	@961616	AutoBuyRebirthPads
+1	proto:14285	@961686	Dependencies
+1	proto:14285	@961898	MoneyGiver
+1	proto:14285	@961983	Gamepass
+1	proto:14285	@962028	Clothing
+1	proto:14285	@962065	Skip Oil Extractors
+1	proto:14285	@962505	dependencies
+1	proto:14285	@962520	names
+3	proto:14285	@962548	object
+1	proto:14285	@962557	price
+1	proto:14285	@962594	Oil Extractors First
+4	proto:14285	@962638	reward
+1	proto:14285	@962647	random
+1	proto:14285	@962857	CashDepotFirst
+1	proto:14285	@963255	ItemPurchasePriority
+1	proto:14285	@963278	Lowest Cash First
+1	proto:14285	@963431	Random Order
+2	proto:14285	@963553	Highest Cash First
+1	proto:14285	@963925	Retrying purchase pads (%d cooling down)
+1	proto:14285	@964009	No eligible purchase pads
+1	proto:14285	@964389	NotifyOnFarmingCompletion
+1	proto:14285	@964457	Tycoon complete
+1	proto:14285	@964497	AutoRebirth
+1	proto:14285	@964824	RebirthEVT
+1	proto:14285	@965064	CollectWhileWaiting
+1	proto:14285	@965157	Next Buy: 
+1	proto:14285	@965186	 | $
+1	proto:14285	@965241	TutorialCashFarm
+1	proto:14285	@965343	BaseIncome
+1	proto:14285	@965522	Collecting cash for 
+1	proto:14285	@965792	Waiting for purchase pad to load: 
+1	proto:14285	@965939	Leaving seat; retrying purchase
+1	proto:14285	@966532	PurchaseTimeout
+1	proto:14285	@966704	Purchased 
+1	proto:14285	@966731	NotifyOnSuccessfulPurchase
+1	proto:14285	@966779	Purchased
+1	proto:14285	@966860	NotifyOnMilestone
+1	proto:14285	@966899	Farming milestone
+1	proto:14285	@966950	 confirmed purchases
+1	proto:14285	@967083	Purchase unconfirmed; retrying pad
+1	proto:3281	@967852	dist
+1	proto:3925	@968667	kills? with the (.+)$
+1	proto:3925	@968702	kills? with an? (.+)$
+1	proto:3925	@968737	^(.+)_Kills$
+2	proto:3925	@968788	Kill
+1	proto:3925	@968827	^collect
+2	proto:3925	@968900	Collect
+1	proto:3925	@968948	^destroy
+1	proto:3925	@968974	 with 
+2	proto:3925	@969054	DestroyVehicle
+2	proto:3925	@969170	Manual
+1	proto:12940	@969914	folder
+1	proto:12940	@969923	items
+1	proto:12940	@969932	connections
+1	proto:3268	@973398	Standing on the gun line
+1	proto:6407	@976702	Flow
+1	named:U	@977660	U
+1	named:NP	@978499	NP
+1	named:iP	@979005	iP
+1	proto:1378	@980070	LocalScript
+1	proto:13743	@982404	Unknown
+1	proto:13743	@982686	likely
+1	proto:13743	@982696	env/vehicle/explosive?
+1	proto:13743	@982859	[%s] TAKEN -%.0f from %s%s
+1	proto:13743	@982956	▼ -%.0f
+1	proto:13743	@983054	Hit Taken
+1	proto:13743	@983087	-%.0f from %s
+1	proto:7127	@997578	&sortOrder=Asc&excludeFullGames=
+1	proto:7127	@997636	&cursor=
+1	proto:7127	@997888	invalid server-list response
+1	proto:7127	@997964	Server list unavailable: 
+2	proto:3838	@998721	Streaming
+1	proto:3838	@998742	%s loaded in %.1fs
+1	proto:3838	@998812	Could not find 
+1	named:A	@998876	A
+3	proto:10149	@999722	target not available
+1	proto:10149	@999941	no rocket weapon
+1	proto:10149	@1000027	reload failed
+1	proto:10149	@1000240	fired · %.1fs flight
+1	proto:11342	@1000492	firesignal
+1	proto:11342	@1000569	getconnections
+1	named:b	@1004706	b
+1	proto:4669	@1006366	CrateWeld
+1	proto:4669	@1007066	basePart
+1	proto:4669	@1007077	offset
+1	proto:4669	@1007110	size
+1	proto:4669	@1008499	arrowOutline
+1	proto:4669	@1011730	[%d studs]
+1	proto:15796	@1013377	ringOutline
+2	proto:15796	@1013405	ring
+1	proto:15796	@1013426	lineOutline
+1	proto:15796	@1013452	line
+1	proto:11523	@1016588	RocketSystem
+1	proto:3782	@1017306	TKSpectateDistance
+1	proto:3782	@1020117	TKSpectateFollow
+1	proto:3782	@1020438	TKSpectateCollide
+1	proto:3782	@1021023	TKSpectateSmooth
+1	proto:7716	@1021302	Gas Stations
+1	proto:7716	@1021407	RepairZone
+1	proto:8157	@1021905	Waiting for the console
+1	proto:8157	@1022075	Controlling the %s (battery %d%%)
+1	proto:8157	@1022358	Sitting in 
+1	proto:8157	@1022381	 (banks every 150s)
+1	proto:5093	@1022882	Priority
+1	proto:7331	@1024274	WC_GunRainbow
+1	proto:7331	@1024295	WC_ArmsRainbow
+1	proto:6462	@1025482	Checking...
+1	proto:6462	@1025508	session
+1	proto:6462	@1025587	Error - retrying
+1	proto:6462	@1025612	[Rewards/
+1	proto:13765	@1027873	RepairCost
+1	proto:13765	@1028027	maxHealth
+1	proto:13765	@1028113	RepairPrompt
+4	proto:7996	@1044003	at
+1	proto:13424	@1045193	CrosshairPart
+1	proto:13424	@1045259	CrosshairGui
+2	proto:8939	@1133176	Raycast
+1	proto:8939	@1133701	BindAction
+1	named:g	@1133962	g
+1	proto:12417	@1134541	visible
+1	proto:10554	@1136163	 target] 
+1	proto:10554	@1136935	untilTime
+1	proto:3359	@1137808	Known Weapons: 
+1	proto:11091	@1138889	Waiting for the quest account at the repair zone
+1	proto:11091	@1138986	Needs an RPG Giver in this base
+1	proto:11091	@1139181	Letting 
+1	proto:11091	@1139201	 repair
+1	proto:11091	@1139237	Hitting 
+1	proto:10374	@1141550	SharedUtil
+1	named:j	@1141903	j
+1	proto:14126	@1143464	TKRampageTimeout
+1	proto:14126	@1143592	TKRampagePatience
+1	proto:14126	@1143785	TKRampageLoop
+2	proto:15514	@1144871	SK_Animated
+1	proto:15514	@1144899	Primary
+1	proto:15514	@1144909	Secondary
+3	proto:15514	@1144959	Camo
+2	proto:15514	@1144996	SK_
+1	proto:15514	@1145006	Tint
+1	proto:15514	@1145055	Animated
+1	proto:15514	@1145082	SK_VFX
+1	proto:10052	@1145989	Waiting for your base to load...
+1	proto:10052	@1146025	Could not refresh vehicles. Try Refresh Vehicles.
+1	proto:5611	@1203293	TextButton
+1	proto:5611	@1203429	<[^>]->
+1	proto:5611	@1203448	[!%.]
+1	proto:7839	@1203642	TKStrafeVisualizer
+1	proto:5265	@1205349	crosshairs
+1	named:UP	@1205579	UP
+1	proto:2559	@1206323	CamoGifts
+2	proto:2559	@1206360	Free Camo Spins: None
+1	proto:2559	@1206409	SkinService
+1	proto:2559	@1206461	CamoCaseSpin
+1	proto:2559	@1206551	^(.+)_(%d+)$
+1	proto:2559	@1206725	Camo Case
+1	proto:2559	@1206737	Used free 
+1	proto:2559	@1206886	Free Camo Spins: Used 
+1	proto:2559	@1206924	Free Camo Spins: Retrying
+1	proto:2559	@1207020	Free Camo Spins: Error
+1	proto:2559	@1207051	[Rewards/camo] 
+1	named:M	@1207133	M
+1	named:Ij	@1208483	Ij
+1	proto:11545	@1208881	^(%S+)
+1	proto:11545	@1208915	Nuke: Pick a base
+1	proto:11545	@1208983	Nuke: Claim a base first
+1	proto:11545	@1209046	MissileLaunching
+1	proto:11545	@1209087	Nuke: Already launching
+1	proto:11545	@1209268	Nuke: Need 200 munitions (have 
+1	proto:11545	@1209461	Nuke: Your shield is up
+1	proto:11545	@1209513	MissileSiloService
+1	proto:11545	@1209559	Nuke: Unavailable
+1	proto:11545	@1209695	Nuke: Launched at 
+1	proto:11545	@1209729	Launched at 
+1	proto:11545	@1209794	Nuke: Refused (
+1	proto:5292	@1210039	HitMarkerEnabled
+1	proto:5292	@1210121	HitMarkerColor
+1	proto:5292	@1210392	BackgroundTransparency
+1	proto:13378	@1211702	Pick an operation
+1	proto:13378	@1212107	Operation complete
+1	proto:13378	@1212147	 is complete.
+1	proto:13378	@1212590	waiting for helper
+1	proto:13378	@1212678	^Cannot supply
+1	proto:13378	@1212713	helper: 
+1	proto:13378	@1212739	^Cannot supply a target: 
+3	proto:13378	@1212805	spend
+2	proto:13378	@1212867	waiting for Parts
+3	proto:13378	@1212921	eject
+3	proto:13378	@1213039	hold
+3	proto:13378	@1213056	wait
+1	proto:13378	@1213536	Remaining objectives need to be done by hand
+1	proto:13378	@1213584	Waiting for the helper account
+7	proto:13378	@1213650	delegate
+6	proto:13378	@1213710	frag
+2	proto:13378	@1213873	soak
+2	proto:13378	@1213900	knock
+1	proto:13378	@1214201	Objective 
+1	named:Yj	@1216166	Yj
+1	named:fj	@1217569	fj
+1	named:Fj	@1217590	Fj
+1	proto:13963	@1218278	SettingsFolder
+1	proto:13963	@1218327	animatedGunSkins
+1	proto:97	@1218691	spawn
+1	proto:1626	@1218827	<font color="%s">%s</font>
+1	named:oj	@1219752	oj
+1	named:Y	@1220179	Y
+1	named:H	@1221020	H
+2	proto:15263	@1222536	Strafe
+1	named:pP	@1224322	pP
+1	named:BP	@1225980	BP
+1	proto:12488	@1226773	type
+1	proto:12488	@1226796	AirDropFarmRewards
+1	proto:12488	@1226847	ResearchPile
+1	proto:12488	@1226862	MedalBox
+1	proto:12488	@1226873	ResearchDocument
+1	proto:12488	@1226988	Airdrop_
+1	proto:12488	@1227161	Airdrop Workspace
+1	proto:12488	@1227194	AirDropFarmPallets
+1	proto:12488	@1227356	AirDropCollectAirborne
+1	proto:12488	@1227454	AirDropPrompt
+1	proto:12488	@1227482	Pallet
+1	proto:7424	@1227729	%s (@%s) · %s%s
+1	proto:7424	@1227814	 [rank %d]
+1	proto:7424	@1227862	Staff joined
+1	proto:7424	@1227878	Staff in server
+1	proto:7424	@1227925	ModDetectorSound
+2	proto:7424	@1228016	Notify Only
+1	proto:7424	@1228115	ModDetectorActOnLoad
+1	proto:7424	@1228174	Server Hop
+1	proto:7424	@1228205	Leave Game
+1	proto:7424	@1228229	Mod Detector: 
+1	proto:7424	@1228260	Unload Script
+1	proto:10513	@1228884	bone
+1	proto:10513	@1228902	EnemySkeletonColor
+1	proto:10513	@1229143	head
+1	proto:10513	@1229253	EnemyHeadDotColor
+1	proto:10513	@1229404	look
+1	proto:10513	@1229432	EnemyLookLineColor
+1	proto:10513	@1229690	edge
+1	proto:10513	@1229708	Enemy3DBoxColor
+1	proto:11631	@1229980	Vehicle weapons error: 
+1	named:wj	@1230138	wj
+1	proto:10064	@1231893	ObjectText
+1	proto:10064	@1231912	^(.-)|
+1	proto:10064	@1231922	ActionText
+1	proto:10064	@1231941	|(.*)$
+1	named:Aj	@1232973	Aj
+2	proto:10898	@1233826	Money
+1	proto:9875	@1235139	CollectorParts
+1	proto:9875	@1235176	CashCollectors
+1	proto:9875	@1235358	CashGiver
+1	proto:9875	@1235393	CashCollector
+1	proto:9875	@1235738	Bottom
+1	proto:2001	@1236090	TKBreakShield
+1	proto:2001	@1236172	TKRampageBreakShield
+1	named:m	@1238676	m
+1	proto:449	@1241194	Rainbow
+1	proto:449	@1241258	style
+1	proto:449	@1241269	Style
+2	proto:449	@1241289	material
+2	proto:449	@1241370	color
+2	proto:449	@1241378	transparency
+1	proto:16346	@1256093	CramAuraVisible
+2	proto:11973	@1257146	tuning
+2	proto:137	@1257762	UnpurchasedButtons
+1	proto:137	@1257965	Oil Collector
+1	proto:137	@1258014	Persistant
+1	proto:137	@1258047	Persistent
+1	proto:137	@1258095	CratePromptPart
+1	proto:137	@1258175	Floor
+1	proto:137	@1258360	Waiting for your base to load
+1	proto:137	@1258441	Load base
+1	proto:137	@1258472	Loading your base and purchase pads
+1	proto:137	@1258706	Could not return to your base to load purchase pads
+1	proto:137	@1258992	Base purchase pads still loading; retrying
+1	proto:137	@1259067	Purchase pads are streamed out; requested base loading
+1	named:F	@1259200	F
+1	proto:4083	@1316072	RayHit
+1	named:TP	@1317025	TP
+1	proto:1337	@1317670	Vehicle services are not loaded yet.
+1	proto:1337	@1317848	BaseController
+3	proto:6086	@1329557	Aimbot
+1	proto:6086	@1332052	mousemoverel
+1	proto:11437	@1333922	DropDelivery
+1	proto:11437	@1333979	Dropping 
+1	proto:11437	@1333995	 at deposit
+1	proto:11437	@1334712	Picking 
+1	proto:11437	@1334727	 back up
+3	proto:11437	@1335216	CollectCarrySpeed
+1	proto:11437	@1335526	BuyPadsWhileDelivering
+1	proto:11437	@1336180	Delivering %s in %ds
+1	proto:15417	@1342327	Capture Status: 
+1	proto:15417	@1342412	Capture Progress: %d%%
+1	proto:15417	@1342499	Capture Progress: ...
+1	proto:15417	@1342538	Held By: 
+1	proto:15417	@1342561	Nobody
+1	proto:15417	@1342583	  (your team)
+1	proto:5736	@1343416	^SmokePart
+4	proto:5736	@1343880	[^%w]
+1	proto:5736	@1343931	ModuleScript#Settings
+1	proto:5736	@1344438	clientValues
+1	proto:5736	@1344472	OverheatCount
+1	proto:5736	@1344502	CooldownTime
+1	proto:7453	@1345922	AutoQuestInstantTravel
+4	proto:7453	@1346080	CollectTweenSpeed
+1	proto:7453	@1346365	UnderMapDepth
+1	proto:7453	@1347029	FarmTravelAttachment
+1	proto:7453	@1347097	LinearVelocity
+1	proto:7453	@1347130	FarmTravelSupport
+1	proto:7453	@1347662	TweenTravel
+1	proto:7453	@1348671	FarmTravelGlide
+1	proto:7453	@1349650	[Farming movement] 
+1	named:bP	@1349815	bP
+1	proto:10524	@1350429	BodyVelocity
+1	proto:10524	@1350461	NobulemVehicleFlyVelocity
+1	named:oP	@1351115	oP
+1	proto:14185	@1387077	PadRetryInterval
+1	named:vP	@1388347	vP
+1	proto:7327	@1389923	Waiting for the helper next to the 
+1	proto:7327	@1390028	Finishing 
+1	proto:7327	@1390060	 from the 
+1	proto:10132	@1391178	RepairObject
+1	proto:14424	@1391553	DamageVehicle
+1	proto:14424	@1391875	drone kills are not credited yet
+5	proto:14424	@1392062	targets
+1	proto:14424	@1392093	inPlace
+1	proto:14424	@1392147	targets are aircraft or boats
+1	proto:14424	@1392459	submarine targets must float
+4	proto:14424	@1392611	remote
+1	proto:14424	@1392813	boat targets would sink
+2	proto:14424	@1392983	must be fired from a 
+2	proto:14424	@1393225	from
+1	proto:14424	@1393271	ReceiveDamage
+1	proto:14424	@1393461	repair zones do not fix that vehicle type
+1	proto:14424	@1393556	Knockdown
+1	proto:14424	@1393603	SpendTime
+1	proto:14424	@1393699	unknown vehicle type
+1	proto:14424	@1393762	land
+2	proto:14424	@1393816	Steal
+1	proto:14424	@1393967	collect 
+2	proto:14424	@1394305	must be done from a 
+1	proto:14424	@1394724	Revive
+1	proto:14424	@1394827	SpendParts
+1	proto:14424	@1394945	no spawner for 
+1	proto:14424	@1394990	vtype
+1	proto:14424	@1395018	Scavenger
+2	proto:14424	@1395152	toggle
+1	proto:14424	@1395159	AutoQuestEnabled
+1	proto:14424	@1395234	no Auto Quest route for this operation
+1	proto:14424	@1395285	Research
+1	proto:14424	@1395340	LabAutoResearch
+1	proto:14424	@1395362	Lab Research
+1	proto:14424	@1395389	AircraftEject
+1	proto:14424	@1395440	PlayTime
+1	proto:14424	@1395509	by hand
+1	proto:14424	@1395529	PlaneHoops
+1	proto:14424	@1395557	fly through the rings by hand
+1	proto:14424	@1395616	not automated (
+1	proto:4451	@1396573	FactionSysRS
+1	proto:4451	@1396620	FactionData
+1	proto:4451	@1396690	BasicFactionData
+1	proto:4451	@1396738	FactionTag
+1	proto:4451	@1396776	FactionName
+2	proto:4451	@1396894	[
+1	proto:4451	@1396943	]
+1	proto:10174	@1397108	TKWeaponPriority
+1	proto:10174	@1397127	DPS
+1	proto:3593	@1397774	HitSoundsEnabled
+1	proto:3593	@1397807	HitSoundSelect
+1	proto:3593	@1397824	Bubble
+1	proto:3593	@1397870	hit
+1	proto:3593	@1397955	HitEffectEnabled
+1	proto:3593	@1398132	Object / Vehicle
+1	proto:3593	@1398151	count
+1	proto:9531	@1398676	TKVoidMode
+1	proto:9531	@1398689	Desync
+1	proto:9531	@1398700	Hard
+1	proto:9531	@1398893	TKVoidRefresh
+1	proto:9531	@1399091	TKVoidSpam
+1	proto:9531	@1399150	TKVoidTime
+1	proto:9531	@1399183	TKVoidReturnTime
+1	proto:2750	@1399860	HitlogDisplay
+1	proto:2750	@1399915	Hit
+1	proto:2750	@1400351	HitlogDuration
+1	proto:2750	@1400466	TextStrokeTransparency
+1	named:a	@1401363	a
+1	named:wP	@1401398	wP
+1	proto:2386	@1401741	PromoService
+1	proto:2386	@1401790	RedeemPromoCode
+2	proto:2386	@1401900	Codes: 
+1	proto:2386	@1402043	Invalid
+1	proto:2386	@1402132	Codes
+1	proto:2386	@1402245	 new / 
+1	proto:2386	@1402260	 tried
+1	proto:2460	@1403403	Waiting for play time
+1	proto:9155	@1405653	TouchGui
+1	proto:9155	@1405691	JumpButton
+1	named:aP	@1406295	aP
+1	proto:11968	@1408508	KillAllRPG
+1	proto:11968	@1408569	Kill All: Recovering
+1	proto:11968	@1408624	[Kill All] 
+1	named:FP	@1409405	FP
+1	proto:2265	@1411520	Active: 
+2	proto:2265	@1411720	 studs
+1	proto:2265	@1411730	 | no longer loaded
+1	proto:2265	@1411776	 | attempt 
+1	proto:2265	@1411829	Travelling to position
+1	proto:2265	@1412577	 stale/unverified entries
+1	proto:2265	@1412615	Inventory not loaded
+1	proto:2265	@1412647	Held: 
+1	proto:2265	@1412995	 | hold 
+1	proto:2265	@1413143	Prompt: 
+1	proto:2265	@1413241	Last status: 
+1	proto:2265	@1413457	Retry: 
+1	proto:2265	@1413544	Last issue: 
+1	proto:144	@1414490	owns no plane with an ejection seat
+1	proto:144	@1414549	Waiting for %s Parts (%d of %d for the %s)
+1	proto:144	@1414779	no Planes spawner in your base
+1	proto:144	@1415262	Ejected from the 
+1	proto:10040	@1415623	  none yet
+2	proto:10040	@1415669	%s  %s
+1	named:kj	@1416875	kj
+1	named:CP	@1417286	CP
+1	proto:1868	@1418242	Camera
+1	proto:1868	@1418251	Raw
+1	proto:1868	@1418257	Applied
+1	proto:1868	@1418267	Ratio
+1	proto:5798	@1418997	TutorialService
+1	proto:5798	@1419163	Restarting tutorial cash run
+1	proto:5798	@1419882	Loading tutorial cash pile
+1	proto:13715	@1421288	Waiting for tycoon...
+1	proto:13715	@1421395	Found tycoon: 
+1	proto:13676	@1422494	[SilentAim DBG] turret magic hit target=%s travel=%.0f
+1	proto:4340	@1423326	Drones Collected
+1	proto:4340	@1423346	Parts Found
+1	proto:4340	@1423371	%s: %d/%d
+1	named:e	@1424489	e
+1	proto:12878	@1427852	^the%s+
+1	named:Jj	@1429873	Jj
+1	proto:12930	@1431136	Buy the Cash Depot or Munition Factory to drop off munitions
+1	proto:12930	@1431209	Buy the Munition Factory (or enable Sell To Cash Depot)
+1	named:w	@1432175	w
+1	proto:11208	@1432415	Collision
+1	proto:11208	@1432454	Ignorable
+1	proto:15974	@1432905	3D rendering control unavailable
+2	proto:4569	@1433380	Setup
+1	proto:4569	@1433615	filtergc
+1	proto:4569	@1433697	IgnoreExecutor
+1	proto:5557	@1434639	%H:%M:%S

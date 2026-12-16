@@ -1,0 +1,74 @@
+# Stage 2 string and constant inventory
+# Source: work/dumps/stage_2_plain.lua (1,157,290 bytes)
+# AST: work/ast/stage_2_plain.json
+
+## All string literals in stage 2 source (AST)
+- 0,21 - 0,22: 'N'
+- 0,25 - 0,28: '$'
+- 0,30 - 0,37: 'uN|-5'
+- 0,39 - 0,42: '#'
+- 0,44 - 0,51: 'pJk6m'
+- 0,53 - 0,56: "'"
+- 0,58 - 0,65: '5gNq4'
+- 0,67 - 0,70: ' '
+- 0,72 - 0,79: 'xED3@'
+- 0,81 - 0,84: '('
+- 0,86 - 0,93: '/],g:'
+- 0,95 - 0,99: '"'
+- 0,101 - 0,109: 'Iv\\PZ'
+- 0,111 - 0,114: ')'
+- 0,116 - 0,123: 'o:>21'
+- 0,125 - 0,128: '%'
+- 0,130 - 0,137: 's<C2f'
+- 0,139 - 0,142: '!'
+- 0,144 - 0,151: '[h``]'
+- 0,153 - 0,156: '&'
+- 0,158 - 0,165: '/MVY;'
+- 0,225 - 0,226: 'k'
+- 0,3040 - 0,3041: 'V'
+- 0,3316 - 0,3317: 'q'
+- 0,3318 - 0,805906: <large blob len=802580 head='LPH}~6YlaA2NlXp^Ir=mz8zG' tail='4AQ|i4h.J?6*,p**' sha256=6d2eac2ee47ffadc058f29d4989f5243c042573d59620b9363ca5ae1a9c03939>
+- 0,805907 - 0,805908: 'Q'
+- 0,806024 - 0,806025: 'U'
+- 0,806026 - 0,806033: '[ -)]'
+- 0,806055 - 0,806056: 'y'
+- 0,806057 - 0,1155254: <large blob len=349189 head='LPH})$%"@p,H_K:0[<;|*7qe' tail='e]|r.maGQXs+lj**' sha256=993cad571b98a92a99cb5777907c90b7dad9c65317bde5e6609586a1c83f55e9>
+- 0,1155288 - 0,1155289: 'T'
+- 0,1156624 - 0,1156632: 'Luraph'
+- 0,1156740 - 0,1156750: 'function'
+- 0,1156760 - 0,1156790: 'Luraph Decompression Error: '
+- 0,1156798 - 0,1156849: ' (does your environment support load/loadstring?)'
+
+## Decoded command literals inside T (from source slice)
+- "Luraph" (chunk name passed to loadstring)
+- "Luraph Decompression Error: " .. ...
+- " (does your environment support load/loadstring?)"
+
+## Substitution map N (used by string.gsub on char class [ -)])
+- '$' -> 'uN|-5'
+- '#' -> 'pJk6m'
+- "'" -> '5gNq4'
+- ' ' -> 'xED3@'
+- '(' -> '/],g:'
+- '"' -> 'Iv\\\\PZ'
+- ')' -> 'o:>21'
+- '%' -> 's<C2f'
+- '!' -> '[h``]'
+- '&' -> '/MVY;'
+
+## Large encoded blobs (AST string values)
+- q: len 802,580, first 4 chars "LPH}" stripped before gsub; used as input to decompressor k with output size 635,786 -> dump_chunk3_arg1.bin
+- y: len 349,189, first 4 chars "LPH}" stripped before gsub; used as input to decompressor k with output size 1,434,676 -> stage_3_plain.lua
+- Note: after strip+gsub both are converted with buffer.fromstring and fed to k(self, inputBuffer, outputSize).
+
+## Recovered artifacts (verified by sandboxed run of stage 2 with hooked loadstring)
+- decompressed chunk source: 1,434,676 bytes, sha256 310d777b53ae9f9cbd0280f9c6982f4e31ad10d7ff497dfd358c73deb05a5f99, equals work/dumps/stage_3_plain.lua byte-for-byte
+- decompressed arg buffer: 635,786 bytes, sha256 d0e06a8cbc233f11b009c23b52acf29a39ef6b83b7b7cb242572679cfed24b46, equals work/dumps/dump_chunk3_arg1.bin byte-for-byte
+- loadstring call: pcall(loadstring, source, "Luraph", nil) -> compiles as Luau
+- call into stage 3: chunk(buffer) with one buffer arg; returned function then called by stage 2 with the 4 outer args
+
+## URL / domain scan of stage 2 and its decoded data
+- stage_2_plain.lua raw text: no http/https/ws/wss/ftp URL, no domain-like token (only 33 short literals listed above).
+- stage_3_plain.lua decoded source: 0 URL matches, 0 domain-like matches (further scanning owned by String Mapper / URL Hunter).
+- dump_chunk3_arg1.bin: no ASCII "http", "https", "www.", ".com", ".net", ".ru", "roblox", "luarmor", "nobulem" substrings; entropy 7.9996, 37.1% printable; treated as opaque encrypted/packed VM bytecode.
+- dump_chunk2_arg4_2_src.lua: 634 hex chars = 317 bytes of hex (no URL). Not decoded by stage 2 decompression; passed as arg 4[2] with arg 4[1]=1797400820.

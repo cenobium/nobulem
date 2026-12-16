@@ -1,0 +1,1372 @@
+{
+ "source": {
+  "path": "work/dumps/stage_3_plain.lua",
+  "bytes": 1434676,
+  "lines": 1
+ },
+ "table_items_total": 1318,
+ "numeric_items": 1170,
+ "numeric_functions_total": 1077,
+ "vm_handler_functions": {
+  "count": 32,
+  "keys": [
+   615,
+   1028,
+   1078,
+   1240,
+   3694,
+   4713,
+   5786,
+   5855,
+   6283,
+   6364,
+   6814,
+   7919,
+   9168,
+   10186,
+   10269,
+   11937,
+   12072,
+   12081,
+   12160,
+   12466,
+   12684,
+   12980,
+   13668,
+   14253,
+   14467,
+   14715,
+   14722,
+   15205,
+   15219,
+   15447,
+   15605,
+   15878
+  ],
+  "bytes": 741912,
+  "source_file": "work/dumps/vm_450d986ceeb9678f3455_32.lua"
+ },
+ "proto_builders": {
+  "count": 1044,
+  "bytes_total": 625961,
+  "nested_return_function_counts": {
+   "2": 1044
+  },
+  "outer_arg_counts": {
+   "4": 406,
+   "3": 241,
+   "5": 298,
+   "6": 99
+  },
+  "outer_param_name_sets": {
+   "V": 961,
+   "V|y": 83
+  },
+  "special_non_vm_helpers": {
+   "9465": {
+    "bytes": 5001,
+    "outer_args": 18
+   }
+  },
+  "small_key_builders_le_127": [
+   10,
+   16,
+   23,
+   24,
+   25,
+   28,
+   31,
+   36,
+   37,
+   39,
+   41,
+   46,
+   47,
+   51,
+   53,
+   59,
+   64,
+   66,
+   67,
+   70,
+   75,
+   76,
+   90,
+   93,
+   94,
+   97,
+   104,
+   109,
+   113,
+   114,
+   116,
+   118
+  ],
+  "largest": [
+   {
+    "key": 6730,
+    "bytes": 9598
+   },
+   {
+    "key": 4669,
+    "bytes": 7698
+   },
+   {
+    "key": 14285,
+    "bytes": 6852
+   },
+   {
+    "key": 7851,
+    "bytes": 6506
+   },
+   {
+    "key": 7916,
+    "bytes": 5121
+   },
+   {
+    "key": 7453,
+    "bytes": 5025
+   },
+   {
+    "key": 3782,
+    "bytes": 4487
+   },
+   {
+    "key": 1257,
+    "bytes": 4380
+   },
+   {
+    "key": 14424,
+    "bytes": 4367
+   },
+   {
+    "key": 8890,
+    "bytes": 4135
+   },
+   {
+    "key": 12186,
+    "bytes": 4099
+   },
+   {
+    "key": 14144,
+    "bytes": 3764
+   },
+   {
+    "key": 657,
+    "bytes": 3675
+   },
+   {
+    "key": 6086,
+    "bytes": 3592
+   },
+   {
+    "key": 11437,
+    "bytes": 3576
+   }
+  ]
+ },
+ "numeric_non_functions": {
+  "count": 93,
+  "by_type": {
+   "AstExprIndexName": 68,
+   "AstExprGlobal": 19,
+   "AstExprConstantNumber": 5,
+   "AstExprGroup": 1
+  }
+ },
+ "named_entries": {
+  "count": 148,
+  "functions": [
+   "A",
+   "AP",
+   "Aj",
+   "B",
+   "BP",
+   "Bj",
+   "C",
+   "CP",
+   "D",
+   "DP",
+   "Dj",
+   "E",
+   "EP",
+   "Ej",
+   "F",
+   "FP",
+   "Fj",
+   "G",
+   "GP",
+   "H",
+   "HP",
+   "Hj",
+   "I",
+   "IP",
+   "Ij",
+   "JP",
+   "Jj",
+   "K",
+   "KP",
+   "Kj",
+   "L",
+   "LP",
+   "Lj",
+   "M",
+   "MP",
+   "Mj",
+   "N",
+   "NP",
+   "Nj",
+   "O",
+   "OP",
+   "Oj",
+   "P",
+   "PP",
+   "Pj",
+   "Q",
+   "QP",
+   "R",
+   "RP",
+   "Rj",
+   "S",
+   "SP",
+   "T",
+   "TP",
+   "Tj",
+   "U",
+   "UP",
+   "V",
+   "VP",
+   "Vj",
+   "W",
+   "WP",
+   "Wj",
+   "X",
+   "XP",
+   "Xj",
+   "Y",
+   "YP",
+   "Yj",
+   "Z",
+   "ZP",
+   "Zj",
+   "_P",
+   "_j",
+   "a",
+   "aP",
+   "aj",
+   "b",
+   "bP",
+   "bj",
+   "c",
+   "cP",
+   "d",
+   "dP",
+   "dj",
+   "e",
+   "eP",
+   "f",
+   "fP",
+   "g",
+   "gP",
+   "gj",
+   "h",
+   "hP",
+   "iP",
+   "ij",
+   "j",
+   "jP",
+   "jj",
+   "kP",
+   "kj",
+   "l",
+   "lP",
+   "m",
+   "mP",
+   "mj",
+   "nP",
+   "nj",
+   "o",
+   "oP",
+   "oj",
+   "p",
+   "pP",
+   "q",
+   "qP",
+   "r",
+   "rP",
+   "rj",
+   "s",
+   "sP",
+   "sj",
+   "t",
+   "tP",
+   "tj",
+   "u",
+   "uP",
+   "uj",
+   "v",
+   "vP",
+   "vj",
+   "w",
+   "wP",
+   "wj",
+   "x",
+   "xP",
+   "xj",
+   "y",
+   "yP",
+   "z",
+   "zP",
+   "zj"
+  ],
+  "tables": [
+   "Gj",
+   "J",
+   "k",
+   "n",
+   "pj"
+  ],
+  "other": [
+   "Qj",
+   "fj"
+  ],
+  "sizes": {
+   "A": 33,
+   "AP": 443,
+   "Aj": 199,
+   "B": 334,
+   "BP": 356,
+   "Bj": 153,
+   "C": 115,
+   "CP": 243,
+   "D": 56,
+   "DP": 310,
+   "Dj": 408,
+   "E": 502,
+   "EP": 507,
+   "Ej": 232,
+   "F": 338,
+   "FP": 323,
+   "Fj": 324,
+   "G": 370,
+   "GP": 287,
+   "Gj": 2,
+   "H": 369,
+   "HP": 345,
+   "Hj": 249,
+   "I": 315,
+   "IP": 381,
+   "Ij": 38,
+   "J": 93,
+   "JP": 355,
+   "Jj": 484,
+   "K": 283,
+   "KP": 312,
+   "Kj": 348,
+   "L": 462,
+   "LP": 173,
+   "Lj": 443,
+   "M": 435,
+   "MP": 314,
+   "Mj": 2541,
+   "N": 401,
+   "NP": 355,
+   "Nj": 76,
+   "O": 211,
+   "OP": 451,
+   "Oj": 38,
+   "P": 464,
+   "PP": 395,
+   "Pj": 640,
+   "Q": 147,
+   "QP": 249,
+   "Qj": 9,
+   "R": 375,
+   "RP": 435,
+   "Rj": 332,
+   "S": 259,
+   "SP": 357,
+   "T": 254,
+   "TP": 425,
+   "Tj": 212,
+   "U": 323,
+   "UP": 380,
+   "V": 332,
+   "VP": 224,
+   "Vj": 75,
+   "W": 324,
+   "WP": 354,
+   "Wj": 329,
+   "X": 156,
+   "XP": 457,
+   "Xj": 435,
+   "Y": 364,
+   "YP": 156,
+   "Yj": 503,
+   "Z": 293,
+   "ZP": 247,
+   "Zj": 3574,
+   "_P": 269,
+   "_j": 311,
+   "a": 32,
+   "aP": 381,
+   "aj": 402,
+   "b": 513,
+   "bP": 452,
+   "bj": 290,
+   "c": 368,
+   "cP": 224,
+   "d": 241,
+   "dP": 427,
+   "dj": 62,
+   "e": 333,
+   "eP": 259,
+   "f": 446,
+   "fP": 272,
+   "fj": 17,
+   "g": 421,
+   "gP": 517,
+   "gj": 69,
+   "h": 401,
+   "hP": 517,
+   "iP": 469,
+   "ij": 275,
+   "j": 163,
+   "jP": 451,
+   "jj": 751,
+   "k": 2,
+   "kP": 427,
+   "kj": 394,
+   "l": 421,
+   "lP": 420,
+   "m": 399,
+   "mP": 271,
+   "mj": 255,
+   "n": 2,
+   "nP": 314,
+   "nj": 408,
+   "o": 426,
+   "oP": 323,
+   "oj": 207,
+   "p": 341,
+   "pP": 239,
+   "pj": 2,
+   "q": 372,
+   "qP": 449,
+   "r": 389,
+   "rP": 215,
+   "rj": 231,
+   "s": 475,
+   "sP": 470,
+   "sj": 358,
+   "t": 241,
+   "tP": 413,
+   "tj": 239,
+   "u": 35,
+   "uP": 309,
+   "uj": 379,
+   "v": 401,
+   "vP": 235,
+   "vj": 343,
+   "w": 109,
+   "wP": 74,
+   "wj": 299,
+   "x": 370,
+   "xP": 280,
+   "xj": 345,
+   "y": 69,
+   "yP": 367,
+   "z": 305,
+   "zP": 357,
+   "zj": 253
+  }
+ },
+ "named_function_sizes_desc": [
+  {
+   "name": "Zj",
+   "bytes": 3574
+  },
+  {
+   "name": "Mj",
+   "bytes": 2541
+  },
+  {
+   "name": "jj",
+   "bytes": 751
+  },
+  {
+   "name": "Pj",
+   "bytes": 640
+  },
+  {
+   "name": "gP",
+   "bytes": 517
+  },
+  {
+   "name": "hP",
+   "bytes": 517
+  },
+  {
+   "name": "b",
+   "bytes": 513
+  },
+  {
+   "name": "EP",
+   "bytes": 507
+  },
+  {
+   "name": "Yj",
+   "bytes": 503
+  },
+  {
+   "name": "E",
+   "bytes": 502
+  },
+  {
+   "name": "Jj",
+   "bytes": 484
+  },
+  {
+   "name": "s",
+   "bytes": 475
+  },
+  {
+   "name": "sP",
+   "bytes": 470
+  },
+  {
+   "name": "iP",
+   "bytes": 469
+  },
+  {
+   "name": "P",
+   "bytes": 464
+  },
+  {
+   "name": "L",
+   "bytes": 462
+  },
+  {
+   "name": "XP",
+   "bytes": 457
+  },
+  {
+   "name": "bP",
+   "bytes": 452
+  },
+  {
+   "name": "OP",
+   "bytes": 451
+  },
+  {
+   "name": "jP",
+   "bytes": 451
+  },
+  {
+   "name": "qP",
+   "bytes": 449
+  },
+  {
+   "name": "f",
+   "bytes": 446
+  },
+  {
+   "name": "AP",
+   "bytes": 443
+  },
+  {
+   "name": "Lj",
+   "bytes": 443
+  },
+  {
+   "name": "M",
+   "bytes": 435
+  },
+  {
+   "name": "RP",
+   "bytes": 435
+  },
+  {
+   "name": "Xj",
+   "bytes": 435
+  },
+  {
+   "name": "dP",
+   "bytes": 427
+  },
+  {
+   "name": "kP",
+   "bytes": 427
+  },
+  {
+   "name": "o",
+   "bytes": 426
+  },
+  {
+   "name": "TP",
+   "bytes": 425
+  },
+  {
+   "name": "g",
+   "bytes": 421
+  },
+  {
+   "name": "l",
+   "bytes": 421
+  },
+  {
+   "name": "lP",
+   "bytes": 420
+  },
+  {
+   "name": "tP",
+   "bytes": 413
+  },
+  {
+   "name": "Dj",
+   "bytes": 408
+  },
+  {
+   "name": "nj",
+   "bytes": 408
+  },
+  {
+   "name": "aj",
+   "bytes": 402
+  },
+  {
+   "name": "N",
+   "bytes": 401
+  },
+  {
+   "name": "h",
+   "bytes": 401
+  },
+  {
+   "name": "v",
+   "bytes": 401
+  },
+  {
+   "name": "m",
+   "bytes": 399
+  },
+  {
+   "name": "PP",
+   "bytes": 395
+  },
+  {
+   "name": "kj",
+   "bytes": 394
+  },
+  {
+   "name": "r",
+   "bytes": 389
+  },
+  {
+   "name": "IP",
+   "bytes": 381
+  },
+  {
+   "name": "aP",
+   "bytes": 381
+  },
+  {
+   "name": "UP",
+   "bytes": 380
+  },
+  {
+   "name": "uj",
+   "bytes": 379
+  },
+  {
+   "name": "R",
+   "bytes": 375
+  },
+  {
+   "name": "q",
+   "bytes": 372
+  },
+  {
+   "name": "G",
+   "bytes": 370
+  },
+  {
+   "name": "x",
+   "bytes": 370
+  },
+  {
+   "name": "H",
+   "bytes": 369
+  },
+  {
+   "name": "c",
+   "bytes": 368
+  },
+  {
+   "name": "yP",
+   "bytes": 367
+  },
+  {
+   "name": "Y",
+   "bytes": 364
+  },
+  {
+   "name": "sj",
+   "bytes": 358
+  },
+  {
+   "name": "SP",
+   "bytes": 357
+  },
+  {
+   "name": "zP",
+   "bytes": 357
+  },
+  {
+   "name": "BP",
+   "bytes": 356
+  },
+  {
+   "name": "JP",
+   "bytes": 355
+  },
+  {
+   "name": "NP",
+   "bytes": 355
+  },
+  {
+   "name": "WP",
+   "bytes": 354
+  },
+  {
+   "name": "Kj",
+   "bytes": 348
+  },
+  {
+   "name": "HP",
+   "bytes": 345
+  },
+  {
+   "name": "xj",
+   "bytes": 345
+  },
+  {
+   "name": "vj",
+   "bytes": 343
+  },
+  {
+   "name": "p",
+   "bytes": 341
+  },
+  {
+   "name": "F",
+   "bytes": 338
+  },
+  {
+   "name": "B",
+   "bytes": 334
+  },
+  {
+   "name": "e",
+   "bytes": 333
+  },
+  {
+   "name": "Rj",
+   "bytes": 332
+  },
+  {
+   "name": "V",
+   "bytes": 332
+  },
+  {
+   "name": "Wj",
+   "bytes": 329
+  },
+  {
+   "name": "Fj",
+   "bytes": 324
+  },
+  {
+   "name": "W",
+   "bytes": 324
+  },
+  {
+   "name": "FP",
+   "bytes": 323
+  },
+  {
+   "name": "U",
+   "bytes": 323
+  },
+  {
+   "name": "oP",
+   "bytes": 323
+  },
+  {
+   "name": "I",
+   "bytes": 315
+  },
+  {
+   "name": "MP",
+   "bytes": 314
+  },
+  {
+   "name": "nP",
+   "bytes": 314
+  },
+  {
+   "name": "KP",
+   "bytes": 312
+  },
+  {
+   "name": "_j",
+   "bytes": 311
+  },
+  {
+   "name": "DP",
+   "bytes": 310
+  },
+  {
+   "name": "uP",
+   "bytes": 309
+  },
+  {
+   "name": "z",
+   "bytes": 305
+  },
+  {
+   "name": "wj",
+   "bytes": 299
+  },
+  {
+   "name": "Z",
+   "bytes": 293
+  },
+  {
+   "name": "bj",
+   "bytes": 290
+  },
+  {
+   "name": "GP",
+   "bytes": 287
+  },
+  {
+   "name": "K",
+   "bytes": 283
+  },
+  {
+   "name": "xP",
+   "bytes": 280
+  },
+  {
+   "name": "ij",
+   "bytes": 275
+  },
+  {
+   "name": "fP",
+   "bytes": 272
+  },
+  {
+   "name": "mP",
+   "bytes": 271
+  },
+  {
+   "name": "_P",
+   "bytes": 269
+  },
+  {
+   "name": "S",
+   "bytes": 259
+  },
+  {
+   "name": "eP",
+   "bytes": 259
+  },
+  {
+   "name": "mj",
+   "bytes": 255
+  },
+  {
+   "name": "T",
+   "bytes": 254
+  },
+  {
+   "name": "zj",
+   "bytes": 253
+  },
+  {
+   "name": "Hj",
+   "bytes": 249
+  },
+  {
+   "name": "QP",
+   "bytes": 249
+  },
+  {
+   "name": "ZP",
+   "bytes": 247
+  },
+  {
+   "name": "CP",
+   "bytes": 243
+  },
+  {
+   "name": "d",
+   "bytes": 241
+  },
+  {
+   "name": "t",
+   "bytes": 241
+  },
+  {
+   "name": "pP",
+   "bytes": 239
+  },
+  {
+   "name": "tj",
+   "bytes": 239
+  },
+  {
+   "name": "vP",
+   "bytes": 235
+  },
+  {
+   "name": "Ej",
+   "bytes": 232
+  },
+  {
+   "name": "rj",
+   "bytes": 231
+  },
+  {
+   "name": "VP",
+   "bytes": 224
+  },
+  {
+   "name": "cP",
+   "bytes": 224
+  },
+  {
+   "name": "rP",
+   "bytes": 215
+  },
+  {
+   "name": "Tj",
+   "bytes": 212
+  },
+  {
+   "name": "O",
+   "bytes": 211
+  },
+  {
+   "name": "oj",
+   "bytes": 207
+  },
+  {
+   "name": "Aj",
+   "bytes": 199
+  },
+  {
+   "name": "LP",
+   "bytes": 173
+  },
+  {
+   "name": "j",
+   "bytes": 163
+  },
+  {
+   "name": "X",
+   "bytes": 156
+  },
+  {
+   "name": "YP",
+   "bytes": 156
+  },
+  {
+   "name": "Bj",
+   "bytes": 153
+  },
+  {
+   "name": "Q",
+   "bytes": 147
+  },
+  {
+   "name": "C",
+   "bytes": 115
+  },
+  {
+   "name": "w",
+   "bytes": 109
+  },
+  {
+   "name": "Nj",
+   "bytes": 76
+  },
+  {
+   "name": "Vj",
+   "bytes": 75
+  },
+  {
+   "name": "wP",
+   "bytes": 74
+  },
+  {
+   "name": "gj",
+   "bytes": 69
+  },
+  {
+   "name": "y",
+   "bytes": 69
+  },
+  {
+   "name": "dj",
+   "bytes": 62
+  },
+  {
+   "name": "D",
+   "bytes": 56
+  },
+  {
+   "name": "Ij",
+   "bytes": 38
+  },
+  {
+   "name": "Oj",
+   "bytes": 38
+  },
+  {
+   "name": "u",
+   "bytes": 35
+  },
+  {
+   "name": "A",
+   "bytes": 33
+  },
+  {
+   "name": "a",
+   "bytes": 32
+  }
+ ],
+ "stage3_tail": "];return function()local V=y.date;return V(\"%H:%M:%S\");end;end;end},{}):jj(...);",
+ "architecture": {
+  "entry_expression": "return setmetatable({...},{}):jj(...);",
+  "table_key_namespace": "numeric keys are mixed: builtin refs/constants (0..127 partially and 11069, 11222) plus proto IDs (up to 16379); named keys hold VM helper functions/tables",
+  "jj_bootstrap": {
+   "initial_state_fn": "gj returns true, 15, nil*10 (running=true, state Y=15)",
+   "state_helpers": {
+    "0..3": "oj (operand/varint decoding)",
+    "4..5": "Hj",
+    "6..8": "Fj",
+    "9..12": "Xj (unpacks varargs via Ij, stores buffer into V.i, uses V[87]=0 as PC, buffer.readu8 via V[22])",
+    "13..14": "Ej",
+    "15..17": "Wj (15/16 initialize V.Gj/V.pj 256-entry PRNG/S-box tables)",
+    "18..21": "Yj (calls Pj / invokes inner VMs)",
+    "22..23": "tj",
+    "24..26": "Tj",
+    "27..31": "xj",
+    "32..35": "Rj"
+   },
+   "calls": [
+    "oj",
+    "Hj",
+    "Fj",
+    "Xj",
+    "Ej",
+    "Wj",
+    "Yj",
+    "tj",
+    "Tj",
+    "xj",
+    "Rj",
+    "Ij",
+    "gj"
+   ]
+  },
+  "named_dispatchers": {
+   "jj": {
+    "bytes": 751,
+    "calls": 13
+   },
+   "Zj": {
+    "bytes": 3574,
+    "handler_calls": 61,
+    "initial_state_fn": "wP -> (true,153,...)"
+   },
+   "Mj": {
+    "bytes": 2541,
+    "handler_calls": 43,
+    "initial_state_fn": "w -> (true,52,...)"
+   },
+   "Pj": {
+    "bytes": 640,
+    "handler_calls": 8,
+    "initial_state_fn": "y -> (true,18,...)",
+    "init_fn": "y -> (true,18,...)"
+   },
+   "other_named": "141 named functions total (4 dispatcher loops, their handlers, helpers Lj/kP/Bj/Nj/JP/Vj/dj/D/u/A/a/Ij/Oj), 5 named tables (Gj,J,k,n,pj), 2 call-exprs (Qj=getfenv(), fj=buffer.create(16))"
+  },
+  "closure_instantiators": {
+   "count": 32,
+   "source": "work/dumps/vm_450d986ceeb9678f3455_32.lua",
+   "keys": [
+    615,
+    1028,
+    1078,
+    1240,
+    3694,
+    4713,
+    5786,
+    5855,
+    6283,
+    6364,
+    6814,
+    7919,
+    9168,
+    10186,
+    10269,
+    11937,
+    12072,
+    12081,
+    12160,
+    12466,
+    12684,
+    12980,
+    13668,
+    14253,
+    14467,
+    14715,
+    14722,
+    15205,
+    15219,
+    15447,
+    15605,
+    15878
+   ],
+   "observation": "32 big numeric-key functions contain 2-7 while-true interpreter loops each; [12072] is invoked dynamically by the boot/main VM. Each call passes 17 args (some variants 18-20 with duplicate param names): (T, nregs, tbl3, nil, nil, arr6, variant=161, entryPC, {}, tbl10, tbl11, tbl12, arr13, arr14, nil, stateTbl16, arr17). Returns function(G,m,m,Q) which returns function(...) VM executor."
+  },
+  "proto_builders": {
+   "count": 1044,
+   "bytes": 625961,
+   "note": "one [9465] 5001 B 18-arg numeric helper has VM-like shape and is counted separately"
+  }
+ },
+ "runtime_trace": {
+  "command": "python3 agents/vm_probe.py trace --limit 150000 --loopmap-out agents/vm_loopmap.json --raw-out agents/vm_trace_raw.txt",
+  "sandbox": "Luau 0.750 CLI with inert Roblox/executor stubs; no fs/net; stage3 + dump_chunk3_arg1.bin decoded from hex in-process",
+  "boot_result": "CHUNK(b) returns function; first T[12072] call during boot: nregs=225, variant=161, entryPC=11781, array lengths 11814/11814/11814/11811; returned closure called once during boot (ENTER/LEAVE[11781])",
+  "entry_call": "res() instantiates 14 more closures via T[12072] (entryPC list: 22,6,1312,407,24,3,100,182,14,53,1,961,1,513), calls each once (all returned under stubs), then loops",
+  "loop_limit_finding": "__LOOP_LIMIT__ id=169 stack=nil B=513 pc=389 Hpc=10 ppc=56 gpc=30 Fpc=25",
+  "loop_note": "Loop id 169 is yk==74 interpreter inside [12072]; it stays around PCs 369-389 (opcode 100 at PC 369 jumps to g[P]=1053 in one run; later limit hit at PC 389) in proto instantiations with entryPC=513; consistent with a persistent main/worker/wait loop under inert stubs, not with a decoder failure.",
+  "missing_globals_first_run": [
+   "CFrame",
+   "Random",
+   "identifyexecutor",
+   "Path2DControlPoint"
+  ],
+  "protection_layers_observed": [
+   "Luarmor loader (stage 2) is a separate obfuscated chunk; passes stage 3 source + one buffer arg",
+   "Stage 3 source is Luraph VM chunk: table of constants+protos with jj state machine; arg buffer 635786 B high entropy (7.9996)",
+   "jj bootstrap decodes buffer into decoded byte buffer 164273 B (stateTbl16[6]), 928-entry offset table (stateTbl16[7]), 4 numeric bytecode arrays + wrapper tables",
+   "Closure instantiation via proto-12072 VM (variant A=161); nested closures each get their own arrays and bytecode (entryPC/nregs); functions are register-VM bytecode",
+   "1044 proto builder functions are embedded in table with nested closure binding upvalues from V[1..n]; bodies are plain Luau with renamed locals/flattened conditionals",
+   "32 big numeric-key VM instantiators (32nd? file vm_450...), 25+ references to Vj (coroutine.yield helper), 15+ dj (vararg packing) inside VM code"
+  ]
+ },
+ "boot_args_dump": {
+  "file": "agents/vm_boot_arrays.json",
+  "summary": {
+   "6": {
+    "length": 11814,
+    "min": 0,
+    "max": 535678834,
+    "distinct": 2206,
+    "top10": [
+     [
+      0,
+      78
+     ],
+     [
+      70,
+      74
+     ],
+     [
+      42,
+      71
+     ],
+     [
+      49,
+      70
+     ],
+     [
+      43,
+      68
+     ],
+     [
+      93,
+      66
+     ],
+     [
+      101,
+      65
+     ],
+     [
+      61,
+      65
+     ],
+     [
+      20,
+      64
+     ],
+     [
+      119,
+      64
+     ]
+    ]
+   },
+   "13": {
+    "length": 11814,
+    "min": 0,
+    "max": 520771706,
+    "distinct": 1096,
+    "top10": [
+     [
+      84,
+      110
+     ],
+     [
+      56,
+      108
+     ],
+     [
+      110,
+      108
+     ],
+     [
+      13,
+      105
+     ],
+     [
+      68,
+      102
+     ],
+     [
+      58,
+      101
+     ],
+     [
+      59,
+      101
+     ],
+     [
+      96,
+      100
+     ],
+     [
+      107,
+      100
+     ],
+     [
+      117,
+      99
+     ]
+    ]
+   },
+   "14": {
+    "length": 11814,
+    "min": 0,
+    "max": 505337499,
+    "distinct": 313,
+    "top10": [
+     [
+      104,
+      78
+     ],
+     [
+      53,
+      77
+     ],
+     [
+      38,
+      77
+     ],
+     [
+      13,
+      76
+     ],
+     [
+      21,
+      75
+     ],
+     [
+      51,
+      74
+     ],
+     [
+      64,
+      74
+     ],
+     [
+      80,
+      74
+     ],
+     [
+      82,
+      74
+     ],
+     [
+      100,
+      74
+     ]
+    ]
+   },
+   "17": {
+    "length": 11811,
+    "min": 0,
+    "max": 536870904,
+    "distinct": 2942,
+    "top10": [
+     [
+      28,
+      83
+     ],
+     [
+      73,
+      75
+     ],
+     [
+      68,
+      73
+     ],
+     [
+      65,
+      71
+     ],
+     [
+      0,
+      69
+     ],
+     [
+      102,
+      69
+     ],
+     [
+      52,
+      69
+     ],
+     [
+      56,
+      69
+     ],
+     [
+      37,
+      67
+     ],
+     [
+      34,
+      66
+     ]
+    ]
+   }
+  }
+ }
+}

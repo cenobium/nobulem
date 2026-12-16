@@ -1,0 +1,8 @@
+[01] https://raw.githubusercontent.com/notpoiu/lucide-roblox-direct/d64d9e669ba2b9aad9491dbbf6a8443b3ffd173d/ -> status=404 bytes=14 file=fetched/01_raw.githubusercontent.com_d64d9e669ba2b9aad9491dbbf6a8443b3ffd173d.txt err=None
+[02] https://raw.githubusercontent.com/Emplic/nobulem-v3/main/assets/nobulem-christmas.png -> status=200 bytes=256686 file=fetched/02_raw.githubusercontent.com_nobulem-christmas.png err=None
+[03] https://raw.githubusercontent.com/notpoiu/lucide-roblox-direct/refs/heads/main/source.lua -> status=200 bytes=113218 file=fetched/03_raw.githubusercontent.com_source.lua err=None
+[04] https://nobulem-configs.fazelsa3.workers.dev -> status=200 bytes=39 file=fetched/04_nobulem-configs.fazelsa3.workers.dev_root.json err=None
+[05] https://api.luarmor.net/files/v4/loaders/450d986ceeb9678f3455712371a99053.lua -> status=200 bytes=3739 file=fetched/05_api.luarmor.net_450d986ceeb9678f3455712371a99053.lua err=None
+[06] https://nobulem.wtf/ -> status=None bytes=0 file=None err=curl: (6) Could not resolve host: nobulem.wtf
+[07] https://luarmor.net/ -> status=403 bytes=20539 file=fetched/07_luarmor.net_root.html err=None
+done: fetched=7 limit_reached=False pending=0

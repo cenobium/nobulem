@@ -1,0 +1,149 @@
+VERIFY_RUN	utc=2026-12-16T07:40:06Z
+ENV	python=3.12.3	root=/workspace/chats/a75ae18e6febe2f51ea1ed0e
+NOTE	all runtime runs use tools/luau/luau in separate processes with timeout, restricted env, blocked require, stubbed Roblox globals
+== 1. SYNTAX / PARSE CHECKS (luau-compile --only-parse) ==
+PARSE	work/dumps/stage_1_plain.lua	OK	exit=0	stderr=''
+PARSE	work/dumps/stage_1_ui_library.lua	OK	exit=0	stderr=''
+PARSE	work/dumps/stage_2_plain.lua	OK	exit=0	stderr=''
+PARSE	work/dumps/stage_3_plain.lua	OK	exit=0	stderr=''
+PARSE	work/dumps/stage_4_plain.lua	OK	exit=0	stderr=''
+PARSE	work/dumps/vm_450d986ceeb9678f3455_32.lua	OK	exit=0	stderr=''
+PARSE	work/dumps/dump_args_pack.luau	OK	exit=0	stderr=''
+PARSE	work/dumps/dump_args_pack_1.luau	OK	exit=0	stderr=''
+PARSE	work/dumps/dump_args_pack_2.luau	OK	exit=0	stderr=''
+PARSE	script_clean.lua	OK	exit=0	stderr=''
+PARSE_SUMMARY	all_ok=True
+== 2. STRUCTURAL CHECKS ==
+FILE	dump_args.txt	bytes=1878	sha256=96ce26d3ab86514ba29197f334877c6ef0676bd1096550c198adb4738c09a3e1
+FILE	dump_args_pack.luau	bytes=2753	sha256=ebe16bc426ef43b500eb0b3c92453bf3e242bc4e15880013e061f35785c57ad5
+FILE	dump_args_pack_1.luau	bytes=437	sha256=1fc2529a17584bb233598282f3850c2f0cdf7d23b6ae9fa9517f3ce9c7aa91e3
+FILE	dump_args_pack_2.luau	bytes=2753	sha256=ebe16bc426ef43b500eb0b3c92453bf3e242bc4e15880013e061f35785c57ad5
+FILE	dump_chunk1_arg1_src.lua	bytes=18	sha256=db11712374a5f916e4e8deba17fc91ec560b4b70302b5bdb672d25ffcc551313
+FILE	dump_chunk2_arg1_Mode_src.lua	bytes=8	sha256=6b612d0f4a87e498ffd214160176f2191bb2d47f12a879921614c9442d73e560
+FILE	dump_chunk2_arg2_fn.lua	bytes=20	sha256=2b865b639063d02c03904b6b5058e5da2a7b28c646503996ffc427bf0fc62f53
+FILE	dump_chunk2_arg4_2_src.lua	bytes=634	sha256=7ac0c2a45b08291f7590611466e14a1f434099c2048bbe40e44453ac2d22e530
+FILE	dump_chunk3_arg1.bin	bytes=635786	sha256=d0e06a8cbc233f11b009c23b52acf29a39ef6b83b7b7cb242572679cfed24b46
+FILE	dump_keycheck.txt	bytes=36	sha256=cc3a97e11bbd215f60ea5dd312aef9938022bd3c9443ce475e67c54152a1ebb1
+FILE	hooked.txt	bytes=2195702	sha256=b77313e867a8792652b2bb692a2d4b24d38e02dcdd07b62860126b27a022daf9
+FILE	stage_1_plain.lua	bytes=113218	sha256=eb56e44212113ea60cdbd3bb04ff62eb7b7300aeb71c4fcce809acdd504f4643
+FILE	stage_1_ui_library.lua	bytes=232006	sha256=11a31b203150e248b04413bfcec72e0b2aeefffb32dd6af91274797885332c8b
+FILE	stage_2_plain.lua	bytes=1157290	sha256=3317bfc0dd8fae9f78f80eff7d3cceaf68f610bc49815feb3bc8b2758e50f61e
+FILE	stage_3_plain.lua	bytes=1434676	sha256=310d777b53ae9f9cbd0280f9c6982f4e31ad10d7ff497dfd358c73deb05a5f99
+FILE	stage_4_plain.lua	bytes=232006	sha256=11a31b203150e248b04413bfcec72e0b2aeefffb32dd6af91274797885332c8b
+FILE	vm_450d986ceeb9678f3455_32.lua	bytes=742855	sha256=34f62779c0dbbe049eaa92d7de651ee384990b4b5b60c027d19c822e4aa57955
+CHECK	stage_4_equals_stage_1_ui_library	PASS	sha256=11a31b203150e248b04413bfcec72e0b2aeefffb32dd6af91274797885332c8b
+HOOKED	lines=6006	sections=4
+HOOKED_SECTION	1	lines=235	bytes_joined=113217	header='---- https://api.luarmor.net/files/v4/loaders/450d986ceeb9678f3455712371a99053.lua ------'
+HOOKED_SECTION	2	lines=1	bytes_joined=1157290	header='---- https://api.luarmor.net/files/v4/loaders/450d986ceeb9678f3455712371a99053.lua · stage 2 ------'
+HOOKED_SECTION	3	lines=1	bytes_joined=692747	header='---- https://api.luarmor.net/files/v4/loaders/450d986ceeb9678f3455712371a99053.lua · vm -> dumps/vm_450d986cee...<+34 chars>'
+HOOKED_SECTION	4	lines=5765	bytes_joined=232003	header='---- https://api.luarmor.net/files/v4/loaders/450d986ceeb9678f3455712371a99053.lua · stage 4 ------'
+HOOKED_PREFIX	common_chars=17329	section3_len=692747	stage3_len=1434676	stub_handlers=32
+CHECK	section1_is_stage_1_plain	PASS
+CHECK	section2_is_stage_2_plain	PASS
+CHECK	section4_is_stage_4_plain	PASS
+CHECK	section3_has_32_stub_handlers	PASS
+CHECK	section3_is_prefix_of_stage_3_until_stub	PASS
+STAGE3_AST	{"builders": 1044, "duplicate_numeric_keys": [], "error": null, "items": 1318, "numeric_function_values": 1077, "numeric_nonfunction_types": {"AstExprConstantNumber": 5, "AstExprGlobal": 19, "AstExprGroup": 1, "AstExprIndexName": 68}, "numeric_nonfunction_values": 93, "root_stmts": 1, "string_keys": 148}
+VM_HANDLERS	count=32	keys=[615, 1028, 1078, 1240, 3694, 4713, 5786, 5855, 6283, 6364, 6814, 7919, 9168, 10186, 10269, 11937, 12072, 12081, 12160, 12466, 12684, 12980, 13668, 14253, 14467, 14715, 14722, 15205, 15219, 15447, 15605, 15878]
+VM_HANDLER_MATCH	exact=32/32
+CHECK	stage3_items_1318	PASS
+CHECK	stage3_numeric_function_values_1077	PASS
+CHECK	stage3_builders_1044	PASS
+CHECK	stage3_other_numeric_funcs_33	PASS
+CHECK	stage3_other_funcs_are_vm_handlers_plus_9465	PASS
+CHECK	stage3_string_keys_148	PASS
+CHECK	stage3_numeric_nonfunctions_93	PASS
+CHECK	stage3_nonfunc_breakdown_68_19_5_1	PASS
+CHECK	stage3_no_duplicate_numeric_keys	PASS
+CHECK	vm_32_handlers_exact_match_stage3	PASS
+BUFFER	bytes=635786	sha256=d0e06a8cbc233f11b009c23b52acf29a39ef6b83b7b7cb242572679cfed24b46	entropy=7.999602	head_hex=855082813a88fc448a8032879f5589fa0386f32889881681a43b89d37989874f
+CHECK	buffer_size_635786	PASS
+CHECK	buffer_high_entropy_gt_7.99	PASS
+CHECK	args_txt_contains_chunk_1	PASS
+CHECK	args_txt_contains_chunk_2	PASS
+CHECK	args_txt_contains_chunk_3	PASS
+CHECK	args_txt_contains_Luraph	PASS
+CHECK	args_txt_contains_buffer_635786_bytes	PASS
+CHECK	args_txt_contains_vm_split	PASS
+CHECK	args_txt_contains_1077_protos	PASS
+== 3. SANDBOXED RUNTIME TESTS - ORIGINAL STAGE 3 TABLE ==
+HARNESS_INPUT	original	source_bytes=1434667	mode=stripped_entry_tail
+HARNESS_RUN	original	exit=0	timedout=False	stderr=''
+ORIG	HARNESS	label=original	src_bytes=1434668
+ORIG	LOAD	OK	table
+ORIG	SNAPSHOT	total=1317	numfunc=1163	numnon=6	strkeys=148	otherkeys=0
+ORIG	KEYS	required_ok=21	required_bad=
+ORIG	BUILTINS	key89=nil	key60=function	key107=function	key113=function	key37=function
+ORIG	INSTANTIATE	numeric_funcs=1163	builders_ok=1044	nonbuilders_or_fail=0,1,2,3,4,5,6,7,11,12,14,15
+ORIG	TEST	5781_set_FieldOfView	PASS	r=nil FieldOfView=70
+ORIG	TEST	14235_set_Visible	PASS	Visible=true
+ORIG	TEST	10622_get_FilterType	PASS	r="Nearest"
+ORIG	TEST	11990_forward_arg	PASS	calls=42,"x" n=2
+ORIG	TEST	14793_get_CurrentCamera	PASS	r="camA"
+ORIG	TEST	8070_forward_true	PASS	args="x",true r=nil
+ORIG	TEST	128_clear_key	PASS	a=nil b=2
+ORIG	TEST	14653_call_queue_method	PASS	count=1
+ORIG	TEST	10924_nil_slot	PASS	slot=nil
+ORIG	TEST	7056_return_zero_args	PASS	r="ok"
+ORIG	TEST	8350_set_dirty	PASS	dirty=true
+ORIG	TEST	4197_assign_key	PASS	x=7
+ORIG	TEST	1259_nil_key	PASS	k=nil
+ORIG	TEST	3152_set_mouseHeld_false	PASS	mouseHeld=false
+ORIG	TEST	7809_direct_methods	PASS	r=true log=E:5,C:5
+ORIG	TEST	9251_attribute_helicopter	PASS	a=true b=false
+ORIG	TEST	10945_guard_callback	PASS	calls=1
+ORIG	TEST	946_remove_registered_objects	PASS	removed=2 slot=nil
+ORIG	TEST	5557_date_format	PASS	r="FMT:%H:%M:%S"
+ORIG	TEST	10614_rpgBusy_false	PASS	rpgBusy=false
+ORIG	TEST	11912_focus_apply	PASS	focused=true applied=1
+ORIG	TEST	1013_register_model	PASS	calls=3 [Crate Workspace,Collectibles Workspace,AnotherKey] hide=1
+ORIG	TEST	10629_wait_for_child_unpack	PASS	r="wrapped:knit"
+ORIG	SUMMARY	tests_passed=23	tests_failed=0	capture_print=0	capture_warn=0
+== 4. SANDBOXED ENTRY PROBE - ORIGINAL STAGE 3 + BUFFER (SAFE, TIMEOUT 20s) ==
+ENTRY_INPUT	stage3_bytes=1434676	buffer_bytes=635786	script_bytes=3981970
+ENTRY_RUN	exit=0	timedout=False	stderr=''
+ENTRY_OUT	ENTRY	loadstring=function	err=nil
+ENTRY_OUT	ENTRY	buffer_len=635786
+ENTRY_OUT	ENTRY	resume_ok=true	type=function	status=dead	value=function: 0x0000652a787b7720
+ENTRY_OUT	ENTRY_CALL	ok=false	type=string	status=dead	value=[string "return setmetatable({[1013]=function(V,V,V,V)return function(V,y,y)local y=V[1];local c=V[2];local F=V[3];local A=V[4];local B=V[5];return function(V,I)I=if V then if V.Parent then if V.Parent.Name=="PartCrate"then if V.Parent.Parent then if..."]:1: attempt to index nil with 'new'
+ENTRY_OUT	ENTRY_CAPTURE	print=0	warn=0
+ENTRY_OUT	ENTRY_MISSING_GLOBALS	Random,identifyexecutor,loadstring,Path2DControlPoint
+ORIGINAL_STRINGS	unique=2308	total=5580
+== 5. CANDIDATE CHECKS ==
+CANDIDATE	path=script_clean.lua	bytes=5889734	sha256=f3dea904fc5fcfc1f8cbcfa9500c9185c931fc4d604f4f5b7d49e6b9cbb93e34
+CANDIDATE_AST	exit=0	bytes=62839108	stderr=''
+CANDIDATE_STRINGS	orig_unique=2308	cand_unique=2308	orig_total=5580	cand_total=5580	missing=0	extra=0
+CANDIDATE_HARNESS_RUN	exit=0	timedout=False	stderr=''
+CAND	HARNESS	label=candidate	src_bytes=5889726
+CAND	LOAD	OK	table
+CAND	SNAPSHOT	total=1317	numfunc=1163	numnon=6	strkeys=148	otherkeys=0
+CAND	KEYS	required_ok=21	required_bad=
+CAND	BUILTINS	key89=nil	key60=function	key107=function	key113=function	key37=function
+CAND	INSTANTIATE	numeric_funcs=1163	builders_ok=1044	nonbuilders_or_fail=0,1,2,3,4,5,6,7,11,12,14,15
+CAND	TEST	5781_set_FieldOfView	PASS	r=nil FieldOfView=70
+CAND	TEST	14235_set_Visible	PASS	Visible=true
+CAND	TEST	10622_get_FilterType	PASS	r="Nearest"
+CAND	TEST	11990_forward_arg	PASS	calls=42,"x" n=2
+CAND	TEST	14793_get_CurrentCamera	PASS	r="camA"
+CAND	TEST	8070_forward_true	PASS	args="x",true r=nil
+CAND	TEST	128_clear_key	PASS	a=nil b=2
+CAND	TEST	14653_call_queue_method	PASS	count=1
+CAND	TEST	10924_nil_slot	PASS	slot=nil
+CAND	TEST	7056_return_zero_args	PASS	r="ok"
+CAND	TEST	8350_set_dirty	PASS	dirty=true
+CAND	TEST	4197_assign_key	PASS	x=7
+CAND	TEST	1259_nil_key	PASS	k=nil
+CAND	TEST	3152_set_mouseHeld_false	PASS	mouseHeld=false
+CAND	TEST	7809_direct_methods	PASS	r=true log=E:5,C:5
+CAND	TEST	9251_attribute_helicopter	PASS	a=true b=false
+CAND	TEST	10945_guard_callback	PASS	calls=1
+CAND	TEST	946_remove_registered_objects	PASS	removed=2 slot=nil
+CAND	TEST	5557_date_format	PASS	r="FMT:%H:%M:%S"
+CAND	TEST	10614_rpgBusy_false	PASS	rpgBusy=false
+CAND	TEST	11912_focus_apply	PASS	focused=true applied=1
+CAND	TEST	1013_register_model	PASS	calls=3 [Crate Workspace,Collectibles Workspace,AnotherKey] hide=1
+CAND	TEST	10629_wait_for_child_unpack	PASS	r="wrapped:knit"
+CAND	SUMMARY	tests_passed=23	tests_failed=0	capture_print=0	capture_warn=0
+CANDIDATE_TEST_COMPARE	common=23	same=23	diff=0	only_orig=0	only_cand=0
+CANDIDATE_VERDICT	PASS
+VERIFY_DONE	seconds=5.8	output=agents/verify_output.txt

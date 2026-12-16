@@ -1,0 +1,849 @@
+{
+ "generated": "2026-12-16T06:21:08Z",
+ "limit_reached": false,
+ "max_fetch": 50,
+ "results": [
+  {
+   "url": "https://raw.githubusercontent.com/notpoiu/lucide-roblox-direct/d64d9e669ba2b9aad9491dbbf6a8443b3ffd173d/",
+   "time": "2026-12-16T06:21:08Z",
+   "status": 404,
+   "bytes": 14,
+   "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+   "file": "fetched/01_raw.githubusercontent.com_d64d9e669ba2b9aad9491dbbf6a8443b3ffd173d.txt",
+   "content_type": "text/plain; charset=utf-8",
+   "effective_url": "https://raw.githubusercontent.com/notpoiu/lucide-roblox-direct/d64d9e669ba2b9aad9491dbbf6a8443b3ffd173d/",
+   "error": null,
+   "origin": "full",
+   "sources": [
+    {
+     "file": "work/dumps/stage_1_plain.lua",
+     "offset": 3553,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 131,
+       "col": 25,
+       "offset": 3553
+      },
+      {
+       "line": 131,
+       "col": 24,
+       "offset": 3552
+      }
+     ]
+    },
+    {
+     "file": "work/dumps/hooked.txt",
+     "offset": 3643,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 132,
+       "col": 25,
+       "offset": 3643
+      },
+      {
+       "line": 132,
+       "col": 24,
+       "offset": 3642
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Emplic/nobulem-v3/main/assets/nobulem-christmas.png",
+   "time": "2026-12-16T06:21:08Z",
+   "status": 200,
+   "bytes": 256686,
+   "sha256": "0d354f50bc62e2a5d3456151fb60cf6a0d0b9a795200233846e3611a73b65aef",
+   "file": "fetched/02_raw.githubusercontent.com_nobulem-christmas.png",
+   "content_type": "image/png",
+   "effective_url": "https://raw.githubusercontent.com/Emplic/nobulem-v3/main/assets/nobulem-christmas.png",
+   "error": null,
+   "origin": "full",
+   "sources": [
+    {
+     "file": "work/dumps/stage_1_ui_library.lua",
+     "offset": 8083,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 139,
+       "col": 29,
+       "offset": 8083
+      },
+      {
+       "line": 139,
+       "col": 28,
+       "offset": 8082
+      }
+     ]
+    },
+    {
+     "file": "work/dumps/stage_4_plain.lua",
+     "offset": 8083,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 139,
+       "col": 29,
+       "offset": 8083
+      },
+      {
+       "line": 139,
+       "col": 28,
+       "offset": 8082
+      }
+     ]
+    },
+    {
+     "file": "work/dumps/hooked.txt",
+     "offset": 1971775,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 380,
+       "col": 29,
+       "offset": 1971775
+      },
+      {
+       "line": 380,
+       "col": 28,
+       "offset": 1971774
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://raw.githubusercontent.com/notpoiu/lucide-roblox-direct/refs/heads/main/source.lua",
+   "time": "2026-12-16T06:21:08Z",
+   "status": 200,
+   "bytes": 113218,
+   "sha256": "eb56e44212113ea60cdbd3bb04ff62eb7b7300aeb71c4fcce809acdd504f4643",
+   "file": "fetched/03_raw.githubusercontent.com_source.lua",
+   "content_type": "text/plain; charset=utf-8",
+   "effective_url": "https://raw.githubusercontent.com/notpoiu/lucide-roblox-direct/refs/heads/main/source.lua",
+   "error": null,
+   "origin": "full",
+   "sources": [
+    {
+     "file": "work/dumps/stage_1_ui_library.lua",
+     "offset": 32671,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 828,
+       "col": 36,
+       "offset": 32671
+      },
+      {
+       "line": 828,
+       "col": 35,
+       "offset": 32670
+      }
+     ]
+    },
+    {
+     "file": "work/dumps/stage_4_plain.lua",
+     "offset": 32671,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 828,
+       "col": 36,
+       "offset": 32671
+      },
+      {
+       "line": 828,
+       "col": 35,
+       "offset": 32670
+      }
+     ]
+    },
+    {
+     "file": "work/dumps/hooked.txt",
+     "offset": 1996363,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 1069,
+       "col": 36,
+       "offset": 1996363
+      },
+      {
+       "line": 1069,
+       "col": 35,
+       "offset": 1996362
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://nobulem-configs.fazelsa3.workers.dev",
+   "time": "2026-12-16T06:21:08Z",
+   "status": 200,
+   "bytes": 39,
+   "sha256": "20feb031d88d85960280d31d5e305bed95a466c0a7dc4ed32dd28a599d4ee3bd",
+   "file": "fetched/04_nobulem-configs.fazelsa3.workers.dev_root.json",
+   "content_type": "application/json",
+   "effective_url": "https://nobulem-configs.fazelsa3.workers.dev/",
+   "error": null,
+   "origin": "full",
+   "sources": [
+    {
+     "file": "work/dumps/stage_1_ui_library.lua",
+     "offset": 140097,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 3493,
+       "col": 26,
+       "offset": 140097
+      },
+      {
+       "line": 3493,
+       "col": 25,
+       "offset": 140096
+      }
+     ]
+    },
+    {
+     "file": "work/dumps/stage_4_plain.lua",
+     "offset": 140097,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 3493,
+       "col": 26,
+       "offset": 140097
+      },
+      {
+       "line": 3493,
+       "col": 25,
+       "offset": 140096
+      }
+     ]
+    },
+    {
+     "file": "work/dumps/hooked.txt",
+     "offset": 2103789,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 3734,
+       "col": 26,
+       "offset": 2103789
+      },
+      {
+       "line": 3734,
+       "col": 25,
+       "offset": 2103788
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://api.luarmor.net/files/v4/loaders/450d986ceeb9678f3455712371a99053.lua",
+   "time": "2026-12-16T06:21:08Z",
+   "status": 200,
+   "bytes": 3739,
+   "sha256": "5b5e244524f5725f24bf95149444dd84fdfe476985976386f9d0c1728bbc2394",
+   "file": "fetched/05_api.luarmor.net_450d986ceeb9678f3455712371a99053.lua",
+   "content_type": "text/html",
+   "effective_url": "https://api.luarmor.net/files/v4/loaders/450d986ceeb9678f3455712371a99053.lua",
+   "error": null,
+   "origin": "full",
+   "sources": [
+    {
+     "file": "work/dumps/vm_450d986ceeb9678f3455_32.lua",
+     "offset": 82,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 3,
+       "col": 11,
+       "offset": 82
+      }
+     ]
+    },
+    {
+     "file": "work/dumps/hooked.txt",
+     "offset": 5,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 1,
+       "col": 6,
+       "offset": 5
+      },
+      {
+       "line": 237,
+       "col": 6,
+       "offset": 113313
+      },
+      {
+       "line": 239,
+       "col": 6,
+       "offset": 1270704
+      },
+      {
+       "line": 241,
+       "col": 6,
+       "offset": 1963597
+      }
+     ]
+    },
+    {
+     "file": "fetched/05_api.luarmor.net_450d986ceeb9678f3455712371a99053.lua",
+     "offset": 2208,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 3,
+       "col": 26,
+       "offset": 2208
+      },
+      {
+       "line": 3,
+       "col": 25,
+       "offset": 2207
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://nobulem.wtf/",
+   "time": "2026-12-16T06:21:08Z",
+   "status": null,
+   "bytes": 0,
+   "sha256": null,
+   "file": null,
+   "error": "curl: (6) Could not resolve host: nobulem.wtf",
+   "origin": "bare-domain",
+   "sources": [
+    {
+     "file": "work/dumps/stage_1_ui_library.lua",
+     "line": 4823,
+     "col": 10,
+     "offset": 195888,
+     "kind": "string-literal"
+    },
+    {
+     "file": "work/dumps/stage_3_plain.lua",
+     "line": 1,
+     "col": 564792,
+     "offset": 564791,
+     "kind": "string-literal"
+    },
+    {
+     "file": "work/dumps/stage_3_plain.lua",
+     "line": 1,
+     "col": 947902,
+     "offset": 947901,
+     "kind": "string-literal"
+    },
+    {
+     "file": "work/dumps/stage_3_plain.lua",
+     "line": 1,
+     "col": 948149,
+     "offset": 948148,
+     "kind": "string-literal"
+    },
+    {
+     "file": "work/dumps/stage_3_plain.lua",
+     "line": 1,
+     "col": 948269,
+     "offset": 948268,
+     "kind": "string-literal"
+    },
+    {
+     "file": "work/dumps/stage_4_plain.lua",
+     "line": 4823,
+     "col": 10,
+     "offset": 195888,
+     "kind": "string-literal"
+    },
+    {
+     "file": "work/dumps/hooked.txt",
+     "line": 240,
+     "col": 300791,
+     "offset": 1571634,
+     "kind": "string-literal"
+    },
+    {
+     "file": "work/dumps/hooked.txt",
+     "line": 240,
+     "col": 489398,
+     "offset": 1760241,
+     "kind": "string-literal"
+    },
+    {
+     "file": "work/dumps/hooked.txt",
+     "line": 240,
+     "col": 489645,
+     "offset": 1760488,
+     "kind": "string-literal"
+    },
+    {
+     "file": "work/dumps/hooked.txt",
+     "line": 240,
+     "col": 489765,
+     "offset": 1760608,
+     "kind": "string-literal"
+    },
+    {
+     "file": "work/dumps/hooked.txt",
+     "line": 5064,
+     "col": 10,
+     "offset": 2159580,
+     "kind": "string-literal"
+    }
+   ]
+  },
+  {
+   "url": "https://luarmor.net/",
+   "time": "2026-12-16T06:21:08Z",
+   "status": 403,
+   "bytes": 20539,
+   "sha256": "b3650a6255b04fd58ae7c1e2fc65dd28ea570565cad8ee37eede2d7ababe61f4",
+   "file": "fetched/07_luarmor.net_root.html",
+   "content_type": "text/html; charset=UTF-8",
+   "effective_url": "https://luarmor.net/",
+   "error": null,
+   "origin": "recursive",
+   "sources": [
+    {
+     "file": "fetched/05_api.luarmor.net_450d986ceeb9678f3455712371a99053.lua",
+     "offset": 2050,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 1,
+       "col": 2051,
+       "offset": 2050
+      }
+     ]
+    },
+    {
+     "file": "fetched/07_luarmor.net_root.html",
+     "line": 182,
+     "col": 694,
+     "offset": 18202,
+     "kind": "string-literal"
+    }
+   ]
+  }
+ ],
+ "found_urls": {
+  "https://raw.githubusercontent.com/notpoiu/lucide-roblox-direct/d64d9e669ba2b9aad9491dbbf6a8443b3ffd173d/": {
+   "url": "https://raw.githubusercontent.com/notpoiu/lucide-roblox-direct/d64d9e669ba2b9aad9491dbbf6a8443b3ffd173d/",
+   "kind": "full",
+   "sources": [
+    {
+     "file": "work/dumps/stage_1_plain.lua",
+     "offset": 3553,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 131,
+       "col": 25,
+       "offset": 3553
+      },
+      {
+       "line": 131,
+       "col": 24,
+       "offset": 3552
+      }
+     ]
+    },
+    {
+     "file": "work/dumps/hooked.txt",
+     "offset": 3643,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 132,
+       "col": 25,
+       "offset": 3643
+      },
+      {
+       "line": 132,
+       "col": 24,
+       "offset": 3642
+      }
+     ]
+    },
+    {
+     "file": "fetched/03_raw.githubusercontent.com_source.lua",
+     "offset": 3553,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 131,
+       "col": 25,
+       "offset": 3553
+      },
+      {
+       "line": 131,
+       "col": 24,
+       "offset": 3552
+      }
+     ]
+    }
+   ]
+  },
+  "https://raw.githubusercontent.com/Emplic/nobulem-v3/main/assets/nobulem-christmas.png": {
+   "url": "https://raw.githubusercontent.com/Emplic/nobulem-v3/main/assets/nobulem-christmas.png",
+   "kind": "full",
+   "sources": [
+    {
+     "file": "work/dumps/stage_1_ui_library.lua",
+     "offset": 8083,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 139,
+       "col": 29,
+       "offset": 8083
+      },
+      {
+       "line": 139,
+       "col": 28,
+       "offset": 8082
+      }
+     ]
+    },
+    {
+     "file": "work/dumps/stage_4_plain.lua",
+     "offset": 8083,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 139,
+       "col": 29,
+       "offset": 8083
+      },
+      {
+       "line": 139,
+       "col": 28,
+       "offset": 8082
+      }
+     ]
+    },
+    {
+     "file": "work/dumps/hooked.txt",
+     "offset": 1971775,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 380,
+       "col": 29,
+       "offset": 1971775
+      },
+      {
+       "line": 380,
+       "col": 28,
+       "offset": 1971774
+      }
+     ]
+    }
+   ]
+  },
+  "https://raw.githubusercontent.com/notpoiu/lucide-roblox-direct/refs/heads/main/source.lua": {
+   "url": "https://raw.githubusercontent.com/notpoiu/lucide-roblox-direct/refs/heads/main/source.lua",
+   "kind": "full",
+   "sources": [
+    {
+     "file": "work/dumps/stage_1_ui_library.lua",
+     "offset": 32671,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 828,
+       "col": 36,
+       "offset": 32671
+      },
+      {
+       "line": 828,
+       "col": 35,
+       "offset": 32670
+      }
+     ]
+    },
+    {
+     "file": "work/dumps/stage_4_plain.lua",
+     "offset": 32671,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 828,
+       "col": 36,
+       "offset": 32671
+      },
+      {
+       "line": 828,
+       "col": 35,
+       "offset": 32670
+      }
+     ]
+    },
+    {
+     "file": "work/dumps/hooked.txt",
+     "offset": 1996363,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 1069,
+       "col": 36,
+       "offset": 1996363
+      },
+      {
+       "line": 1069,
+       "col": 35,
+       "offset": 1996362
+      }
+     ]
+    }
+   ]
+  },
+  "https://nobulem-configs.fazelsa3.workers.dev": {
+   "url": "https://nobulem-configs.fazelsa3.workers.dev",
+   "kind": "full",
+   "sources": [
+    {
+     "file": "work/dumps/stage_1_ui_library.lua",
+     "offset": 140097,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 3493,
+       "col": 26,
+       "offset": 140097
+      },
+      {
+       "line": 3493,
+       "col": 25,
+       "offset": 140096
+      }
+     ]
+    },
+    {
+     "file": "work/dumps/stage_4_plain.lua",
+     "offset": 140097,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 3493,
+       "col": 26,
+       "offset": 140097
+      },
+      {
+       "line": 3493,
+       "col": 25,
+       "offset": 140096
+      }
+     ]
+    },
+    {
+     "file": "work/dumps/hooked.txt",
+     "offset": 2103789,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 3734,
+       "col": 26,
+       "offset": 2103789
+      },
+      {
+       "line": 3734,
+       "col": 25,
+       "offset": 2103788
+      }
+     ]
+    }
+   ]
+  },
+  "https://api.luarmor.net/files/v4/loaders/450d986ceeb9678f3455712371a99053.lua": {
+   "url": "https://api.luarmor.net/files/v4/loaders/450d986ceeb9678f3455712371a99053.lua",
+   "kind": "full",
+   "sources": [
+    {
+     "file": "work/dumps/vm_450d986ceeb9678f3455_32.lua",
+     "offset": 82,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 3,
+       "col": 11,
+       "offset": 82
+      }
+     ]
+    },
+    {
+     "file": "work/dumps/hooked.txt",
+     "offset": 5,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 1,
+       "col": 6,
+       "offset": 5
+      },
+      {
+       "line": 237,
+       "col": 6,
+       "offset": 113313
+      },
+      {
+       "line": 239,
+       "col": 6,
+       "offset": 1270704
+      },
+      {
+       "line": 241,
+       "col": 6,
+       "offset": 1963597
+      }
+     ]
+    },
+    {
+     "file": "fetched/05_api.luarmor.net_450d986ceeb9678f3455712371a99053.lua",
+     "offset": 2208,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 3,
+       "col": 26,
+       "offset": 2208
+      },
+      {
+       "line": 3,
+       "col": 25,
+       "offset": 2207
+      }
+     ]
+    }
+   ]
+  },
+  "https://luarmor.net/": {
+   "url": "https://luarmor.net/",
+   "kind": "full",
+   "sources": [
+    {
+     "file": "fetched/05_api.luarmor.net_450d986ceeb9678f3455712371a99053.lua",
+     "offset": 2050,
+     "decoded": null,
+     "occurrences": [
+      {
+       "line": 1,
+       "col": 2051,
+       "offset": 2050
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "bare_domains": {
+  "nobulem.wtf": {
+   "domain": "nobulem.wtf",
+   "sources": [
+    {
+     "file": "work/dumps/stage_1_ui_library.lua",
+     "line": 4823,
+     "col": 10,
+     "offset": 195888,
+     "kind": "string-literal"
+    },
+    {
+     "file": "work/dumps/stage_3_plain.lua",
+     "line": 1,
+     "col": 564792,
+     "offset": 564791,
+     "kind": "string-literal"
+    },
+    {
+     "file": "work/dumps/stage_3_plain.lua",
+     "line": 1,
+     "col": 947902,
+     "offset": 947901,
+     "kind": "string-literal"
+    },
+    {
+     "file": "work/dumps/stage_3_plain.lua",
+     "line": 1,
+     "col": 948149,
+     "offset": 948148,
+     "kind": "string-literal"
+    },
+    {
+     "file": "work/dumps/stage_3_plain.lua",
+     "line": 1,
+     "col": 948269,
+     "offset": 948268,
+     "kind": "string-literal"
+    },
+    {
+     "file": "work/dumps/stage_4_plain.lua",
+     "line": 4823,
+     "col": 10,
+     "offset": 195888,
+     "kind": "string-literal"
+    },
+    {
+     "file": "work/dumps/hooked.txt",
+     "line": 240,
+     "col": 300791,
+     "offset": 1571634,
+     "kind": "string-literal"
+    },
+    {
+     "file": "work/dumps/hooked.txt",
+     "line": 240,
+     "col": 489398,
+     "offset": 1760241,
+     "kind": "string-literal"
+    },
+    {
+     "file": "work/dumps/hooked.txt",
+     "line": 240,
+     "col": 489645,
+     "offset": 1760488,
+     "kind": "string-literal"
+    },
+    {
+     "file": "work/dumps/hooked.txt",
+     "line": 240,
+     "col": 489765,
+     "offset": 1760608,
+     "kind": "string-literal"
+    },
+    {
+     "file": "work/dumps/hooked.txt",
+     "line": 5064,
+     "col": 10,
+     "offset": 2159580,
+     "kind": "string-literal"
+    }
+   ]
+  },
+  "luarmor.net": {
+   "domain": "luarmor.net",
+   "sources": [
+    {
+     "file": "fetched/07_luarmor.net_root.html",
+     "line": 182,
+     "col": 694,
+     "offset": 18202,
+     "kind": "string-literal"
+    }
+   ]
+  }
+ },
+ "split_hits": []
+}
