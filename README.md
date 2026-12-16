@@ -10,6 +10,7 @@ Read this first if you are an AI agent writing or editing a script that uses thi
 - Entry points: `Blossom.new(options)` returns a native `Window`. `Blossom.Obsidian(defaults)` returns `Library, ThemeManager, SaveManager` and wraps the same window.
 - Module exports: `Blossom.new`, `Blossom.Obsidian`, `Blossom.Themes`, `Blossom.ThemeOrder`, `Blossom.Fonts`, `Blossom.Metrics`, `Blossom.Current`, `Blossom.SeasonalTheme`.
 - Icons on tabs, sections and notifications: `Icon = "home"` (built-in), `Icon = "settings"` (Lucide), `Icon = "rbxasset://..."` or `Icon = "rbxassetid://..."`. Unknown names fall back to `cube`.
+- ⚠️ **Strict icon rule:** never edit `ui/blossom.luau` for game icons. Pass `Icon` values from the game script. Edit the icon code only to add a new icon pack that the library cannot draw yet. Read "⚠️ Strict icon rule" below before you touch any icon code.
 - Event or theme logo: set `Logo` and `ThemeLogos = { ThemeName = "<url or rbxasset>" }` in `Blossom.new`, or call `Window:SetThemeLogo(theme, source)`. See "How to set an icon and an event logo".
 - Custom event theme: copy an existing theme into `Blossom.Themes`, edit its colors, add the name to `Blossom.ThemeOrder`, then use `Theme = "Name"` or `Window:ApplyTheme("Name")`.
 - Font: `Font = "Ubuntu"` in options, or `Window:SetFont(name)` and `Window:SetTextWeight(name)`. Casing: `Window:SetCasing(name)`.
@@ -71,6 +72,41 @@ local Group = Tab:AddLeftGroupbox("General", "gear")
 Group:AddToggle("MyToggle", { Text = "Enabled", Default = false, Callback = print })
 ```
 
+## ⚠️ Strict icon rule
+
+⚠️ **Do not edit `ui/blossom.luau` to add, change or replace icons for a game script. Icons belong in the game script through the `Icon` field.**
+
+⚠️ **One edit to `ui/blossom.luau` changes every game and script that loads the raw URL.** The library is shared. A game-specific icon name, image id or URL inside the library breaks other games.
+
+Use the `Icon` field for icons. The library already mixes built-in names, Lucide names and image assets in one window, per tab, per section and per notification:
+
+```lua
+Window:AddCategory("Main")
+local Combat = Window:AddTab("Combat", "swords")                 -- built-in name
+local Gear = Window:AddTab("Gear", "settings")                   -- Lucide name
+local Other = Window:AddTab("Other", "lucide:zap")               -- forced Lucide name
+local Custom = Window:AddTab("Custom", "rbxassetid://123456789")  -- game image, tinted by the theme
+
+Combat:AddLeftGroupbox("Combat Options", "gear")
+Other:AddRightGroupbox("Extras", "rbxasset://icons/custom.png")
+
+Window:Notify({ Text = "Done", Icon = "check" })
+```
+
+| You want | Pass as `Icon` | Edit `ui/blossom.luau`? |
+|---|---|---|
+| Built-in name | `"home"`, `"gear"`, `"swords"` | No |
+| Lucide outline icon | `"settings"`, `"zap"`, `"lucide:zap"` | No |
+| Your own game image | `"rbxassetid://..."` or `"rbxasset://..."` | No |
+| A new outline pack on a spritesheet | None | Yes, library icon code only |
+| A built-in name forced to stay vector while Lucide is loaded | None | Yes, library icon code only |
+
+⚠️ **Edit `ui/blossom.luau` icon code only when** a script needs a new icon pack that the library cannot render, or a built-in name must stay vector while Lucide is loaded. Keep that change generic. Do not hard-code game names, image ids or URLs into the library.
+
+⚠️ **Do not rename, remove or rewrite** `IconAliases`, `pickIcon`, `makeIcon`, `Icons`, `LucideIcons` or `blossomIcon`. Do not replace the Lucide loader or the vector fallback to fit one game. Those parts keep all icon kinds working together.
+
+⚠️ **Use white images for `rbxassetid://` icons.** The library tints each image with the current icon color.
+
 ## How to set an icon and an event logo
 
 There are two separate things:
@@ -79,6 +115,8 @@ There are two separate things:
 - An **event logo** is the image at the sidebar corner and on the watermark. It replaces the `Logo` image while a chosen theme is active. It uses `ThemeLogos` or `Window:SetThemeLogo`.
 
 ### 1. Set an icon on a tab, section or notification
+
+⚠️ Follow the strict icon rule above: pass `Icon` values from the game script. Do not edit `ui/blossom.luau` for game icons.
 
 ```lua
 Window:Category("Main")
