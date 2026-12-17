@@ -3,7 +3,7 @@
 -- Loads the hosted Nobulem copy and builds a window with the main UI elements.
 
 local REPO_RAW = "https://raw.githubusercontent.com/cenobium/nobulem/main/"
-local BLOSSOM_URL = REPO_RAW .. "ui/blossom.luau"
+local BLOSSOM_URL = REPO_RAW .. "ui/blossom.luau?v=" .. tostring(os.time())
 
 local fetched, source = pcall(function()
 	return game:HttpGet(BLOSSOM_URL)

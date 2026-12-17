@@ -6,7 +6,7 @@ Single-file Blossom UI library for Roblox and the Delta executor. This copy come
 
 Read this first if you are an AI agent writing or editing a script that uses this UI.
 
-- Load: `local Blossom = loadstring(game:HttpGet("https://raw.githubusercontent.com/cenobium/nobulem/main/ui/blossom.luau"))()`
+- Load: `local Blossom = loadstring(game:HttpGet("https://raw.githubusercontent.com/cenobium/nobulem/main/ui/blossom.luau?v=" .. os.time()))()`
 - Entry points: `Blossom.new(options)` returns a native `Window`. `Blossom.Obsidian(defaults)` returns `Library, ThemeManager, SaveManager` and wraps the same window.
 - Module exports: `Blossom.new`, `Blossom.Obsidian`, `Blossom.Themes`, `Blossom.ThemeOrder`, `Blossom.Fonts`, `Blossom.Metrics`, `Blossom.Current`, `Blossom.SeasonalTheme`.
 - Icons on tabs, sections and notifications: `Icon = "home"` (built-in), `Icon = "settings"` (Lucide), `Icon = "rbxasset://..."` or `Icon = "rbxassetid://..."`. Unknown names fall back to `cube`.
@@ -36,6 +36,8 @@ Raw URLs:
 - `https://raw.githubusercontent.com/cenobium/nobulem/main/assets/nobulem-eagle.png`
 - `https://raw.githubusercontent.com/cenobium/nobulem/main/assets/lucide.luau`
 
+Raw GitHub caches files for 5 minutes (`cache-control: max-age=300`). Add `?v=` plus a number (or use the full commit hash in place of `main`) to get the newest file at once. `example.luau` does this with `os.time()`.
+
 ## External loader content
 
 The original loader fetched two files from outside repositories. Both are copied into `assets/`, and `ui/blossom.luau` now points to this repository:
@@ -54,7 +56,7 @@ Other external values that stay live (not static files):
 ## Quick start (Delta executor)
 
 ```lua
-local Blossom = loadstring(game:HttpGet("https://raw.githubusercontent.com/cenobium/nobulem/main/ui/blossom.luau"))()
+local Blossom = loadstring(game:HttpGet("https://raw.githubusercontent.com/cenobium/nobulem/main/ui/blossom.luau?v=" .. os.time()))()
 
 -- Blossom window API
 local Window = Blossom.new({ Title = "Blossom", Script = "script.luau", Build = "v1.0", Theme = "Blossom" })
