@@ -743,7 +743,6 @@ local Icons = {
 		{ "h", 3.1, 10.6, 2.8, 2.8, FULL },
 	},
 	grip = { { "f", 5.5, 11.3, 11, 1.5, FULL, -45 }, { "f", 10.2, 12.7, 5.6, 1.5, FULL, -45 } },
-	["chevron-down"] = { { "f", 1.965, 7.5, 7.07, 2, FULL, 45 }, { "f", 6.965, 7.5, 7.07, 2, FULL, -45 } },
 	check = { { "f", 2, 8.4, 6.2, 2, FULL, 45 }, { "f", 5.2, 6.8, 10, 2, FULL, -45 } },
 	cross = { { "f", 1.6, 7, 12.8, 2, FULL, 45 }, { "f", 1.6, 7, 12.8, 2, FULL, -45 } },
 	alert = { { "f", 1, 1, 14, 14, FULL }, { "h", 7.1, 3.4, 1.8, 6, FULL }, { "h", 7.1, 10.8, 1.8, 1.8, FULL } },
@@ -852,7 +851,7 @@ local IconAliases = {
 
 local function pickIcon(name)
 	if type(name) ~= "string" then return name end
-	if string.find(name, "rbxasset", 1, true) or string.sub(name, 1, 7) == "lucide:" then return name end
+	if string.find(name, "rbxasset", 1, true) or string.sub(name, 1, 7) == "lucide:" or string.sub(name, 1, 7) == "vector:" then return name end
 	if lucideData(name) then return "lucide:" .. name end
 	local alias = IconAliases[name]
 	if alias and lucideData(alias) then return "lucide:" .. alias end
@@ -862,6 +861,7 @@ end
 local function makeIcon(parent, name, size, color, hole, props)
 	props = props or {}
 	name = pickIcon(name)
+	if type(name) == "string" and string.sub(name, 1, 7) == "vector:" then name = string.sub(name, 8) end
 	local root = new("Frame", { Name = "Icon", Size = Offset(size, size), Position = props.Position, AnchorPoint = props.AnchorPoint, ZIndex = props.ZIndex }, parent)
 	local icon = { Root = root, Parts = {} }
 	local sprite = type(name) == "string" and string.sub(name, 1, 7) == "lucide:" and lucideData(string.sub(name, 8))
@@ -1569,7 +1569,7 @@ local function buildDropdown(win, parent, options)
 	local stroke = new("UIStroke", { ApplyStrokeMode = Enum.ApplyStrokeMode.Border, Thickness = 1 }, input)
 	bind(stroke, "Color", function() return dropdown.Open and Current.Accent or Current.Outline end)
 	local value = label(input, { Fg = "InactiveText", TextSize = 13, X = 7, RowH = Metrics.InputH - 2, Right = 28, Truncate = Enum.TextTruncate.AtEnd })
-	local arrow = makeIcon(input, "chevron-down", 14, function() return dropdown.Open and Current.Accent or Current.InactiveText end, "Element", { AnchorPoint = Vec2(1, 0), Position = Dim2(1, -5, 0, 5) })
+	makeIcon(input, "vector:layout", 14, "InactiveText", "Element", { AnchorPoint = Vec2(1, 0), Position = Dim2(1, -5, 0, 5) })
 
 	local panel = new("TextButton", { Bg = "Background", BackgroundTransparency = 1, Radius = Metrics.Radius, Visible = false, Size = Offset(10, 0) }, win.Dropdowns)
 	local panelStroke = new("UIStroke", { ApplyStrokeMode = Enum.ApplyStrokeMode.Border, Thickness = 1, Transparency = 1 }, panel)
@@ -1751,7 +1751,6 @@ local function buildDropdown(win, parent, options)
 		if open == dropdown.Open then return end
 		dropdown.Open = open
 		refresh(stroke)
-		arrow.Update()
 		local width = input.AbsoluteSize.X
 		if open then
 			if win.OpenDropdown and win.OpenDropdown ~= dropdown then win.OpenDropdown:Toggle(false) end
@@ -4817,6 +4816,7 @@ local function blossomIcon(name)
 	if string.find(name, "rbxasset", 1, true) then return name end
 	local picked = pickIcon(name)
 	if string.sub(picked, 1, 7) == "lucide:" then return picked end
+	if string.sub(picked, 1, 7) == "vector:" then return Icons[string.sub(picked, 8)] and picked or "cube" end
 	if Icons[picked] then return picked end
 	return LucideIcons[name] or LucideIcons[string.lower(name)] or "cube"
 end
